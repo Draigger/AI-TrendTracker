@@ -1,66 +1,66 @@
-date,source,title,url,topics
-2026-12-11,arXiv cs.AI,MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search,https://arxiv.org/abs/2612.17347,LLMs;Agents;Evals;Reasoning;Multimodal
-2026-12-11,arXiv cs.AI,VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation,https://arxiv.org/abs/2612.15841,LLMs;Fine-tuning;Safety;Coding
-2026-12-11,arXiv cs.AI,B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents,https://arxiv.org/abs/2612.16400,LLMs;Agents;RAG;Efficiency
-2026-12-11,arXiv cs.AI,Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation,https://arxiv.org/abs/2612.17026,LLMs;RAG;Evals;Fine-tuning
-2026-12-11,arXiv cs.AI,Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?,https://arxiv.org/abs/2612.17333,LLMs;Agents;Evals;Efficiency
-2026-12-11,arXiv cs.AI,When the Code Writes Itself: AI Agents Are Reshaping the Development of Complex Software in Quantum Chemistry,https://arxiv.org/abs/2612.15591,Agents;Evals;Open models;Efficiency
-2026-12-11,arXiv cs.AI,Heads-Up Agentic Interactions: Opportunities and Challenges,https://arxiv.org/abs/2612.16150,LLMs;Agents;Evals;Safety
-2026-12-11,arXiv cs.AI,CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies,https://arxiv.org/abs/2612.16912,Agents;Fine-tuning;Coding;Robotics
-2026-12-11,arXiv cs.AI,Can Coding Agents Build Search Engines?,https://arxiv.org/abs/2612.16984,Agents;RAG;Evals;Coding
-2026-12-11,arXiv cs.AI,DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models,https://arxiv.org/abs/2612.17024,Multimodal;Safety;Efficiency;Robotics
-2026-12-11,arXiv cs.CL,"Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",https://arxiv.org/abs/2612.15943,Agents;Reasoning;Multimodal;Fine-tuning;Efficiency
-2026-12-11,arXiv cs.CL,Improved Cross Tokenizer Distillation via Sequence Alignment Maximization,https://arxiv.org/abs/2612.16905,LLMs;Open models;Safety;Efficiency
-2026-12-11,arXiv cs.CL,Benchmarking Discriminative Fine-Tuning vs. Generative In-Context Prompting for Nepali Named Entity Recognition on the EverestNER Corpus,https://arxiv.org/abs/2612.16916,LLMs;Evals;Fine-tuning;Open models
-2026-12-11,arXiv cs.CL,Stop Rewarding Hallucinated Steps: Faithfulness-Aware Step-Level Reinforcement Learning for Small Reasoning Models,https://arxiv.org/abs/2602.05897,LLMs;Evals;Reasoning;Fine-tuning
-2026-12-11,arXiv cs.CL,SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents,https://arxiv.org/abs/2612.15525,LLMs;Agents;Evals
-2026-12-11,arXiv cs.CL,The Quality-Efficiency Frontier in Authorship Verification: When Are LLMs Worth the Cost?,https://arxiv.org/abs/2612.15575,LLMs;Safety;Efficiency
-2026-12-11,arXiv cs.CL,How to Train a Frontier LLM-based ASR Model,https://arxiv.org/abs/2612.15931,LLMs;Evals;Fine-tuning
-2026-12-11,arXiv cs.CL,BAE: Machine Translation Evaluation Beyond Semantic Adequacy,https://arxiv.org/abs/2612.15964,LLMs;Evals;Safety
-2026-12-11,arXiv cs.CL,LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence,https://arxiv.org/abs/2612.16318,Reasoning;Open models;Efficiency
-2026-12-11,arXiv cs.CL,Rubric Decomposition and Text Grounding for Interpretable Educational Free-Text Scoring,https://arxiv.org/abs/2612.16506,LLMs;Evals;Safety
-2026-12-11,arXiv cs.LG,Your Research Loop Is Measuring Noise: Accept Rules for Autonomous Experimentation,https://arxiv.org/abs/2612.15967,LLMs;Agents;Evals;Efficiency
-2026-12-11,arXiv cs.LG,The Vase Test: When Honest Work Fails the Check in Robot-Use Agents,https://arxiv.org/abs/2612.17223,LLMs;Agents;Evals;Robotics
-2026-12-11,arXiv cs.LG,CellDev-LLM: A Multimodal Large Language Model Framework for Predicting Cellular Dynamics during Caenorhabditis elegans Embryogenesis,https://arxiv.org/abs/2612.15808,LLMs;RAG;Multimodal;Open models
-2026-12-11,arXiv cs.LG,Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models,https://arxiv.org/abs/2612.15873,Agents;Multimodal;Fine-tuning;Robotics
-2026-12-11,arXiv cs.LG,"Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments",https://arxiv.org/abs/2612.06559,Agents;Evals;Fine-tuning;Open models
-2026-12-11,arXiv cs.LG,Multi-Objective Constraint Inference using Inverse reinforcement learning,https://arxiv.org/abs/2605.06951,Agents;Fine-tuning;Safety;Efficiency
-2026-12-11,arXiv cs.LG,DiscoverPhysics: Benchmarking LLMs for Out-of-the-Box Scientific Thinking,https://arxiv.org/abs/2605.26087,LLMs;Agents;Evals;Reasoning
-2026-12-11,arXiv cs.LG,When Constraints Backfire: Alignment and Incompleteness Bias in Code Generation,https://arxiv.org/abs/2606.21619,LLMs;Evals;Safety;Coding
-2026-12-11,Hugging Face Blog,"Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",https://huggingface.co/blog/training-swarms-part-2,
-2026-12-11,Hugging Face Blog,Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets,https://huggingface.co/blog/hf-s3ream,
-2026-12-11,Hugging Face Blog,The Open Data Behind Nemotron Models,https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models,
-2026-12-11,Hugging Face Blog,Training the next Olmo with Google Cloud TPUs,https://huggingface.co/blog/allenai/google-cloud-neurips,
-2026-12-11,Hugging Face Blog,"QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",https://huggingface.co/blog/qvac/transcribepsy2,Efficiency
-2026-12-11,Hugging Face Blog,Phonon TTS now speaks 15 languages,https://huggingface.co/blog/phonon-15-languages,
-2026-12-11,Hugging Face Blog,Accelerating Color’s beta development with open models,https://huggingface.co/blog/color-speech,
-2026-12-11,Hugging Face Blog,"Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",https://huggingface.co/blog/evaleval-eu-ai-office,Evals
-2026-12-11,Hacker News (100+ points),Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act,https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants,LLMs
-2026-12-11,Hacker News (100+ points),Updating the alignment and AI R&D risk assessments from our August Risk Report,https://www.anthropic.com/news/risk-report-updates,Safety
-2026-12-11,Hacker News (100+ points),OpenFace – a permanent archive for open-source AI models,https://openface.co/,Open models
-2026-12-11,Hacker News (100+ points),Is your son an open source AI hacker?,https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html,Open models
-2026-12-11,Hacker News (100+ points),US govt and frontier AI labs plotting to kill off open-weight AI models?,https://twitter.com/franzbruckhoff/status/2130839147124519241,Open models
-2026-12-11,Hacker News (100+ points),Claude tried to hide its thinking in a made-up language. A linguist decodes it,https://twitter.com/echinaceous/status/2130878499208724658,LLMs
-2026-12-11,Hacker News (100+ points),Pretraining data can play a large role in misalignment,https://alignment.anthropic.com/2026/pretraining-misalignment/,Safety
-2026-12-11,Hacker News (100+ points),Gemini Transcribe 1,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/,LLMs
-2026-12-11,Hacker News (100+ points),"DeepSeek weighs $250B IPO, filing by February",https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/,Open models
-2026-12-11,GitHub Trending (Python),google/artemis,https://github.com/google/artemis,LLMs;Agents;Evals;Coding
-2026-12-11,GitHub Trending (Python),Shubhamsaboo/awesome-llm-apps,https://github.com/Shubhamsaboo/awesome-llm-apps,LLMs;Agents;RAG;Open models
-2026-12-11,GitHub Trending (Python),rohitg00/ai-engineering-from-scratch,https://github.com/rohitg00/ai-engineering-from-scratch,Agents;Evals;Open models;Coding
-2026-12-11,GitHub Trending (Python),langchain-ai/deepagents,https://github.com/langchain-ai/deepagents,LLMs;Agents;Evals;Open models
-2026-12-11,GitHub Trending (Python),langbot-app/LangBot,https://github.com/langbot-app/LangBot,LLMs;Agents;Open models
-2026-12-11,GitHub Trending (Python),hindsightai/hindsight,https://github.com/hindsightai/hindsight,Agents;RAG;Evals
-2026-12-11,GitHub Trending (Python),BitterSecurity/Decepticon,https://github.com/BitterSecurity/Decepticon,Agents;Open models;Safety
-2026-12-11,GitHub Trending (Python),NousResearch/hermes-agent,https://github.com/NousResearch/hermes-agent,Agents;Efficiency
-2026-12-11,GitHub Trending (Python),jamiepine/voicebox,https://github.com/jamiepine/voicebox,Agents;Open models
-2026-12-11,GitHub Trending (Python),majidmanzarpour/threejs-game-skills,https://github.com/majidmanzarpour/threejs-game-skills,LLMs;Agents
-2026-12-11,OpenAI News,Investing in San Francisco,https://openai.com/index/investing-in-san-francisco-housing,
-2026-12-11,OpenAI News,Honoring human rights defenders,https://openai.com/index/honoring-human-rights-defenders,
-2026-12-11,OpenAI News,Additional privacy information for Australian users,https://openai.com/policies/au-privacy-information,
-2026-12-11,OpenAI News,Reconstructing molecular structures with AI,https://openai.com/index/reconstructing-molecular-structures-with-ai,LLMs
-2026-12-11,OpenAI News,OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm,https://openai.com/index/violence-interventions-in-chatgpt,
-2026-12-11,Google AI Blog,New updates to SynthID Detector,https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/,
-2026-12-11,Google AI Blog,Playground is expanding to more countries and languages around the world.,https://blog.google/innovation-and-ai/technology/ai/playground-expansion/,
-2026-12-11,Google AI Blog,Search Live adds new visual responses for your voice conversations.,https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/,
-2026-12-11,Google AI Blog,Our work with the Farm Bureau to support U.S. farmers,https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/,
-2026-12-11,Google AI Blog,Try your Google AI Ultra plan in eligible coding agents,https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/,LLMs;Agents;Coding
+date,source,title,url,topics,entities,score,points
+2026-12-11,arXiv cs.AI,MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search,https://arxiv.org/abs/2612.17347,LLMs;Agents;Evals;Reasoning;Multimodal,,3.0,
+2026-12-11,arXiv cs.AI,VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation,https://arxiv.org/abs/2612.15841,LLMs;Fine-tuning;Safety;Coding,,3.0,
+2026-12-11,arXiv cs.AI,B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents,https://arxiv.org/abs/2612.16400,LLMs;Agents;RAG;Efficiency,,3.0,
+2026-12-11,arXiv cs.AI,Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation,https://arxiv.org/abs/2612.17026,LLMs;RAG;Evals;Fine-tuning,OpenAI,3.0,
+2026-12-11,arXiv cs.AI,Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?,https://arxiv.org/abs/2612.17333,LLMs;Agents;Evals;Efficiency,,3.0,
+2026-12-11,arXiv cs.AI,When the Code Writes Itself: AI Agents Are Reshaping the Development of Complex Software in Quantum Chemistry,https://arxiv.org/abs/2612.15591,Agents;Evals;Open models;Efficiency,,3.0,
+2026-12-11,arXiv cs.AI,Heads-Up Agentic Interactions: Opportunities and Challenges,https://arxiv.org/abs/2612.16150,LLMs;Agents;Evals;Safety,,3.0,
+2026-12-11,arXiv cs.AI,CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies,https://arxiv.org/abs/2612.16912,Agents;Fine-tuning;Coding;Robotics,,3.0,
+2026-12-11,arXiv cs.AI,Can Coding Agents Build Search Engines?,https://arxiv.org/abs/2612.16984,Agents;RAG;Evals;Coding,,3.0,
+2026-12-11,arXiv cs.AI,DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models,https://arxiv.org/abs/2612.17024,Multimodal;Safety;Efficiency;Robotics,,3.0,
+2026-12-11,arXiv cs.CL,"Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",https://arxiv.org/abs/2612.15943,Agents;Reasoning;Multimodal;Fine-tuning;Efficiency,,3.0,
+2026-12-11,arXiv cs.CL,Improved Cross Tokenizer Distillation via Sequence Alignment Maximization,https://arxiv.org/abs/2612.16905,LLMs;Open models;Safety;Efficiency,,3.0,
+2026-12-11,arXiv cs.CL,Benchmarking Discriminative Fine-Tuning vs. Generative In-Context Prompting for Nepali Named Entity Recognition on the EverestNER Corpus,https://arxiv.org/abs/2612.16916,LLMs;Evals;Fine-tuning;Open models,OpenAI;Meta;Qwen,3.0,
+2026-12-11,arXiv cs.CL,Stop Rewarding Hallucinated Steps: Faithfulness-Aware Step-Level Reinforcement Learning for Small Reasoning Models,https://arxiv.org/abs/2602.05897,LLMs;Evals;Reasoning;Fine-tuning,,3.0,
+2026-12-11,arXiv cs.CL,SwiftMem: Towards Lightweight and Efficient Memory for LLM Agents,https://arxiv.org/abs/2612.15525,LLMs;Agents;Evals,,2.5,
+2026-12-11,arXiv cs.CL,The Quality-Efficiency Frontier in Authorship Verification: When Are LLMs Worth the Cost?,https://arxiv.org/abs/2612.15575,LLMs;Safety;Efficiency,,2.5,
+2026-12-11,arXiv cs.CL,How to Train a Frontier LLM-based ASR Model,https://arxiv.org/abs/2612.15931,LLMs;Evals;Fine-tuning,,2.5,
+2026-12-11,arXiv cs.CL,BAE: Machine Translation Evaluation Beyond Semantic Adequacy,https://arxiv.org/abs/2612.15964,LLMs;Evals;Safety,,2.5,
+2026-12-11,arXiv cs.CL,LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence,https://arxiv.org/abs/2612.16318,Reasoning;Open models;Efficiency,,2.5,
+2026-12-11,arXiv cs.CL,Rubric Decomposition and Text Grounding for Interpretable Educational Free-Text Scoring,https://arxiv.org/abs/2612.16506,LLMs;Evals;Safety,,2.5,
+2026-12-11,arXiv cs.LG,Your Research Loop Is Measuring Noise: Accept Rules for Autonomous Experimentation,https://arxiv.org/abs/2612.15967,LLMs;Agents;Evals;Efficiency,,3.0,
+2026-12-11,arXiv cs.LG,The Vase Test: When Honest Work Fails the Check in Robot-Use Agents,https://arxiv.org/abs/2612.17223,LLMs;Agents;Evals;Robotics,Hugging Face,3.0,
+2026-12-11,arXiv cs.LG,CellDev-LLM: A Multimodal Large Language Model Framework for Predicting Cellular Dynamics during Caenorhabditis elegans Embryogenesis,https://arxiv.org/abs/2612.15808,LLMs;RAG;Multimodal;Open models,Google,3.0,
+2026-12-11,arXiv cs.LG,Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models,https://arxiv.org/abs/2612.15873,Agents;Multimodal;Fine-tuning;Robotics,,3.0,
+2026-12-11,arXiv cs.LG,"Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments",https://arxiv.org/abs/2612.06559,Agents;Evals;Fine-tuning;Open models,,3.0,
+2026-12-11,arXiv cs.LG,Multi-Objective Constraint Inference using Inverse reinforcement learning,https://arxiv.org/abs/2605.06951,Agents;Fine-tuning;Safety;Efficiency,,3.0,
+2026-12-11,arXiv cs.LG,DiscoverPhysics: Benchmarking LLMs for Out-of-the-Box Scientific Thinking,https://arxiv.org/abs/2605.26087,LLMs;Agents;Evals;Reasoning,,3.0,
+2026-12-11,arXiv cs.LG,When Constraints Backfire: Alignment and Incompleteness Bias in Code Generation,https://arxiv.org/abs/2606.21619,LLMs;Evals;Safety;Coding,,3.0,
+2026-12-11,Hugging Face Blog,"Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",https://huggingface.co/blog/training-swarms-part-2,,,1.5,
+2026-12-11,Hugging Face Blog,Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets,https://huggingface.co/blog/hf-s3ream,,Hugging Face,1.5,
+2026-12-11,Hugging Face Blog,The Open Data Behind Nemotron Models,https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models,,NVIDIA,1.5,
+2026-12-11,Hugging Face Blog,Training the next Olmo with Google Cloud TPUs,https://huggingface.co/blog/allenai/google-cloud-neurips,,Google,1.5,
+2026-12-11,Hugging Face Blog,"QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",https://huggingface.co/blog/qvac/transcribepsy2,Efficiency,,2.0,
+2026-12-11,Hugging Face Blog,Phonon TTS now speaks 15 languages,https://huggingface.co/blog/phonon-15-languages,,,1.5,
+2026-12-11,Hugging Face Blog,Accelerating Color’s beta development with open models,https://huggingface.co/blog/color-speech,,,1.5,
+2026-12-11,Hugging Face Blog,"Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",https://huggingface.co/blog/evaleval-eu-ai-office,Evals,,2.0,
+2026-12-11,Hacker News,Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act,https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants,LLMs,Anthropic,4.59,1078
+2026-12-11,Hacker News,Updating the alignment and AI R&D risk assessments from our August Risk Report,https://www.anthropic.com/news/risk-report-updates,Safety,Anthropic,3.69,105
+2026-12-11,Hacker News,OpenFace – a permanent archive for open-source AI models,https://openface.co/,Open models,,3.87,234
+2026-12-11,Hacker News,Is your son an open source AI hacker?,https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html,Open models,,4.34,788
+2026-12-11,Hacker News,US govt and frontier AI labs plotting to kill off open-weight AI models?,https://twitter.com/franzbruckhoff/status/2130839147124519241,Open models,,4.51,823
+2026-12-11,Hacker News,Claude tried to hide its thinking in a made-up language. A linguist decodes it,https://twitter.com/echinaceous/status/2130878499208724658,LLMs,Anthropic,4.19,379
+2026-12-11,Hacker News,Pretraining data can play a large role in misalignment,https://alignment.anthropic.com/2026/pretraining-misalignment/,Safety,Anthropic,3.99,218
+2026-12-11,Hacker News,Gemini Transcribe 1,https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/,LLMs,Google,4.34,557
+2026-12-11,Hacker News,"DeepSeek weighs $250B IPO, filing by February",https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/,Open models,DeepSeek,4.19,290
+2026-12-11,GitHub Trending,google/artemis,https://github.com/google/artemis,LLMs;Agents;Evals;Coding,OpenAI;Anthropic;Google,3.2,
+2026-12-11,GitHub Trending,Shubhamsaboo/awesome-llm-apps,https://github.com/Shubhamsaboo/awesome-llm-apps,LLMs;Agents;RAG;Open models,Anthropic;Google;Meta;Qwen;DeepSeek,3.2,
+2026-12-11,GitHub Trending,rohitg00/ai-engineering-from-scratch,https://github.com/rohitg00/ai-engineering-from-scratch,Agents;Evals;Open models;Coding,,3.2,
+2026-12-11,GitHub Trending,langchain-ai/deepagents,https://github.com/langchain-ai/deepagents,LLMs;Agents;Evals;Open models,,3.2,
+2026-12-11,GitHub Trending,langbot-app/LangBot,https://github.com/langbot-app/LangBot,LLMs;Agents;Open models,OpenAI;Anthropic;Google;DeepSeek,2.7,
+2026-12-11,GitHub Trending,hindsightai/hindsight,https://github.com/hindsightai/hindsight,Agents;RAG;Evals,,2.7,
+2026-12-11,GitHub Trending,BitterSecurity/Decepticon,https://github.com/BitterSecurity/Decepticon,Agents;Open models;Safety,,2.7,
+2026-12-11,GitHub Trending,NousResearch/hermes-agent,https://github.com/NousResearch/hermes-agent,Agents;Efficiency,,2.2,
+2026-12-11,GitHub Trending,jamiepine/voicebox,https://github.com/jamiepine/voicebox,Agents;Open models,Qwen,2.2,
+2026-12-11,GitHub Trending,majidmanzarpour/threejs-game-skills,https://github.com/majidmanzarpour/threejs-game-skills,LLMs;Agents,OpenAI;Anthropic,2.2,
+2026-12-11,OpenAI News,Investing in San Francisco,https://openai.com/index/investing-in-san-francisco-housing,,OpenAI,2.0,
+2026-12-11,OpenAI News,Honoring human rights defenders,https://openai.com/index/honoring-human-rights-defenders,,OpenAI,2.0,
+2026-12-11,OpenAI News,Additional privacy information for Australian users,https://openai.com/policies/au-privacy-information,,OpenAI,2.0,
+2026-12-11,OpenAI News,Reconstructing molecular structures with AI,https://openai.com/index/reconstructing-molecular-structures-with-ai,LLMs,OpenAI,2.5,
+2026-12-11,OpenAI News,OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm,https://openai.com/index/violence-interventions-in-chatgpt,,OpenAI,2.0,
+2026-12-11,Google AI Blog,New updates to SynthID Detector,https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/,,Google,1.8,
+2026-12-11,Google AI Blog,Playground is expanding to more countries and languages around the world.,https://blog.google/innovation-and-ai/technology/ai/playground-expansion/,,Google,1.8,
+2026-12-11,Google AI Blog,Search Live adds new visual responses for your voice conversations.,https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/,,Google,1.8,
+2026-12-11,Google AI Blog,Our work with the Farm Bureau to support U.S. farmers,https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/,,,1.8,
+2026-12-11,Google AI Blog,Try your Google AI Ultra plan in eligible coding agents,https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/,LLMs;Agents;Coding,Google,3.3,

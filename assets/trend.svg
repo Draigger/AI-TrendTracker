@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="264" viewBox="0 0 840 264" role="img" aria-label="Bar chart of topic share so far" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="0.0" y="20.0" fill="#1f2328" font-size="16" text-anchor="start" font-weight="600">Topic share so far</text>
+<text x="0.0" y="40.0" fill="#656d76" font-size="12" text-anchor="start" font-weight="normal">1 day of data · trend lines appear after 3 days</text>
+<text x="100.0" y="76.0" fill="#1f2328" font-size="12" text-anchor="end" font-weight="normal">LLMs</text>
+<rect x="110" y="65" width="600.0" height="14" rx="3" fill="#257de0"/>
+<text x="718.0" y="76.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">45%</text>
+<text x="100.0" y="100.0" fill="#1f2328" font-size="12" text-anchor="end" font-weight="normal">Agents</text>
+<rect x="110" y="89" width="537.9" height="14" rx="3" fill="#257de0"/>
+<text x="655.9" y="100.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">40%</text>
+<text x="100.0" y="124.0" fill="#1f2328" font-size="12" text-anchor="end" font-weight="normal">Evals</text>
+<rect x="110" y="113" width="455.2" height="14" rx="3" fill="#257de0"/>
+<text x="573.2" y="124.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">34%</text>
+<text x="100.0" y="148.0" fill="#1f2328" font-size="12" text-anchor="end" font-weight="normal">Open models</text>
+<rect x="110" y="137" width="331.0" height="14" rx="3" fill="#257de0"/>
+<text x="449.0" y="148.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">25%</text>
+<text x="100.0" y="172.0" fill="#1f2328" font-size="12" text-anchor="end" font-weight="normal">Safety</text>
+<rect x="110" y="161" width="248.3" height="14" rx="3" fill="#257de0"/>
+<text x="366.3" y="172.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">18%</text>
+<text x="100.0" y="196.0" fill="#1f2328" font-size="12" text-anchor="end" font-weight="normal">Efficiency</text>
+<rect x="110" y="185" width="248.3" height="14" rx="3" fill="#257de0"/>
+<text x="366.3" y="196.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">18%</text>
+<text x="100.0" y="220.0" fill="#1f2328" font-size="12" text-anchor="end" font-weight="normal">Fine-tuning</text>
+<rect x="110" y="209" width="206.9" height="14" rx="3" fill="#257de0"/>
+<text x="324.9" y="220.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">15%</text>
+<text x="100.0" y="244.0" fill="#1f2328" font-size="12" text-anchor="end" font-weight="normal">Coding</text>
+<rect x="110" y="233" width="144.8" height="14" rx="3" fill="#257de0"/>
+<text x="262.8" y="244.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">11%</text>
+</svg>

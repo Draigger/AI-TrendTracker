@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="418" viewBox="0 0 840 418" role="img" aria-label="Heatmap of weekly topic share" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="0.0" y="20.0" fill="#e6edf3" font-size="16" text-anchor="start" font-weight="600">Weekly topic heatmap</text>
+<text x="0.0" y="40.0" fill="#8b949e" font-size="12" text-anchor="start" font-weight="normal">Share of items per week · last 12 weeks</text>
+<text x="138.5" y="68.0" fill="#8b949e" font-size="10" text-anchor="middle" font-weight="normal">Sep 21</text>
+<text x="318.5" y="68.0" fill="#8b949e" font-size="10" text-anchor="middle" font-weight="normal">Oct 12</text>
+<text x="498.5" y="68.0" fill="#8b949e" font-size="10" text-anchor="middle" font-weight="normal">Nov 02</text>
+<text x="678.5" y="68.0" fill="#8b949e" font-size="10" text-anchor="middle" font-weight="normal">Nov 23</text>
+<text x="798.5" y="68.0" fill="#8b949e" font-size="10" text-anchor="middle" font-weight="normal">Dec 07</text>
+<text x="100.0" y="93.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">LLMs</text>
+<rect x="110.0" y="78" width="57.0" height="22" rx="3" fill="#161b22"><title>LLMs, week of Sep 21: no mentions</title></rect>
+<rect x="170.0" y="78" width="57.0" height="22" rx="3" fill="#161b22"><title>LLMs, week of Sep 28: no mentions</title></rect>
+<rect x="230.0" y="78" width="57.0" height="22" rx="3" fill="#161b22"><title>LLMs, week of Oct 05: no mentions</title></rect>
+<rect x="290.0" y="78" width="57.0" height="22" rx="3" fill="#161b22"><title>LLMs, week of Oct 12: no mentions</title></rect>
+<rect x="350.0" y="78" width="57.0" height="22" rx="3" fill="#161b22"><title>LLMs, week of Oct 19: no mentions</title></rect>
+<rect x="410.0" y="78" width="57.0" height="22" rx="3" fill="#161b22"><title>LLMs, week of Oct 26: no mentions</title></rect>
+<rect x="470.0" y="78" width="57.0" height="22" rx="3" fill="#161b22"><title>LLMs, week of Nov 02: no mentions</title></rect>
+<rect x="530.0" y="78" width="57.0" height="22" rx="3" fill="#161b22"><title>LLMs, week of Nov 09: no mentions</title></rect>
+<rect x="590.0" y="78" width="57.0" height="22" rx="3" fill="#161b22"><title>LLMs, week of Nov 16: no mentions</title></rect>
+<rect x="650.0" y="78" width="57.0" height="22" rx="3" fill="#161b22"><title>LLMs, week of Nov 23: no mentions</title></rect>
+<rect x="710.0" y="78" width="57.0" height="22" rx="3" fill="#161b22"><title>LLMs, week of Nov 30: no mentions</title></rect>
+<rect x="770.0" y="78" width="57.0" height="22" rx="3" fill="#84b9f3"><title>LLMs, week of Dec 07: 45% of 65 items</title></rect>
+<text x="100.0" y="118.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Agents</text>
+<rect x="110.0" y="103" width="57.0" height="22" rx="3" fill="#161b22"><title>Agents, week of Sep 21: no mentions</title></rect>
+<rect x="170.0" y="103" width="57.0" height="22" rx="3" fill="#161b22"><title>Agents, week of Sep 28: no mentions</title></rect>
+<rect x="230.0" y="103" width="57.0" height="22" rx="3" fill="#161b22"><title>Agents, week of Oct 05: no mentions</title></rect>
+<rect x="290.0" y="103" width="57.0" height="22" rx="3" fill="#161b22"><title>Agents, week of Oct 12: no mentions</title></rect>
+<rect x="350.0" y="103" width="57.0" height="22" rx="3" fill="#161b22"><title>Agents, week of Oct 19: no mentions</title></rect>
+<rect x="410.0" y="103" width="57.0" height="22" rx="3" fill="#161b22"><title>Agents, week of Oct 26: no mentions</title></rect>
+<rect x="470.0" y="103" width="57.0" height="22" rx="3" fill="#161b22"><title>Agents, week of Nov 02: no mentions</title></rect>
+<rect x="530.0" y="103" width="57.0" height="22" rx="3" fill="#161b22"><title>Agents, week of Nov 09: no mentions</title></rect>
+<rect x="590.0" y="103" width="57.0" height="22" rx="3" fill="#161b22"><title>Agents, week of Nov 16: no mentions</title></rect>
+<rect x="650.0" y="103" width="57.0" height="22" rx="3" fill="#161b22"><title>Agents, week of Nov 23: no mentions</title></rect>
+<rect x="710.0" y="103" width="57.0" height="22" rx="3" fill="#161b22"><title>Agents, week of Nov 30: no mentions</title></rect>
+<rect x="770.0" y="103" width="57.0" height="22" rx="3" fill="#84b9f3"><title>Agents, week of Dec 07: 40% of 65 items</title></rect>
+<text x="100.0" y="143.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Evals</text>
+<rect x="110.0" y="128" width="57.0" height="22" rx="3" fill="#161b22"><title>Evals, week of Sep 21: no mentions</title></rect>
+<rect x="170.0" y="128" width="57.0" height="22" rx="3" fill="#161b22"><title>Evals, week of Sep 28: no mentions</title></rect>
+<rect x="230.0" y="128" width="57.0" height="22" rx="3" fill="#161b22"><title>Evals, week of Oct 05: no mentions</title></rect>
+<rect x="290.0" y="128" width="57.0" height="22" rx="3" fill="#161b22"><title>Evals, week of Oct 12: no mentions</title></rect>
+<rect x="350.0" y="128" width="57.0" height="22" rx="3" fill="#161b22"><title>Evals, week of Oct 19: no mentions</title></rect>
+<rect x="410.0" y="128" width="57.0" height="22" rx="3" fill="#161b22"><title>Evals, week of Oct 26: no mentions</title></rect>
+<rect x="470.0" y="128" width="57.0" height="22" rx="3" fill="#161b22"><title>Evals, week of Nov 02: no mentions</title></rect>
+<rect x="530.0" y="128" width="57.0" height="22" rx="3" fill="#161b22"><title>Evals, week of Nov 09: no mentions</title></rect>
+<rect x="590.0" y="128" width="57.0" height="22" rx="3" fill="#161b22"><title>Evals, week of Nov 16: no mentions</title></rect>
+<rect x="650.0" y="128" width="57.0" height="22" rx="3" fill="#161b22"><title>Evals, week of Nov 23: no mentions</title></rect>
+<rect x="710.0" y="128" width="57.0" height="22" rx="3" fill="#161b22"><title>Evals, week of Nov 30: no mentions</title></rect>
+<rect x="770.0" y="128" width="57.0" height="22" rx="3" fill="#338ced"><title>Evals, week of Dec 07: 34% of 65 items</title></rect>
+<text x="100.0" y="168.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Open models</text>
+<rect x="110.0" y="153" width="57.0" height="22" rx="3" fill="#161b22"><title>Open models, week of Sep 21: no mentions</title></rect>
+<rect x="170.0" y="153" width="57.0" height="22" rx="3" fill="#161b22"><title>Open models, week of Sep 28: no mentions</title></rect>
+<rect x="230.0" y="153" width="57.0" height="22" rx="3" fill="#161b22"><title>Open models, week of Oct 05: no mentions</title></rect>
+<rect x="290.0" y="153" width="57.0" height="22" rx="3" fill="#161b22"><title>Open models, week of Oct 12: no mentions</title></rect>
+<rect x="350.0" y="153" width="57.0" height="22" rx="3" fill="#161b22"><title>Open models, week of Oct 19: no mentions</title></rect>
+<rect x="410.0" y="153" width="57.0" height="22" rx="3" fill="#161b22"><title>Open models, week of Oct 26: no mentions</title></rect>
+<rect x="470.0" y="153" width="57.0" height="22" rx="3" fill="#161b22"><title>Open models, week of Nov 02: no mentions</title></rect>
+<rect x="530.0" y="153" width="57.0" height="22" rx="3" fill="#161b22"><title>Open models, week of Nov 09: no mentions</title></rect>
+<rect x="590.0" y="153" width="57.0" height="22" rx="3" fill="#161b22"><title>Open models, week of Nov 16: no mentions</title></rect>
+<rect x="650.0" y="153" width="57.0" height="22" rx="3" fill="#161b22"><title>Open models, week of Nov 23: no mentions</title></rect>
+<rect x="710.0" y="153" width="57.0" height="22" rx="3" fill="#161b22"><title>Open models, week of Nov 30: no mentions</title></rect>
+<rect x="770.0" y="153" width="57.0" height="22" rx="3" fill="#2370cd"><title>Open models, week of Dec 07: 25% of 65 items</title></rect>
+<text x="100.0" y="193.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Safety</text>
+<rect x="110.0" y="178" width="57.0" height="22" rx="3" fill="#161b22"><title>Safety, week of Sep 21: no mentions</title></rect>
+<rect x="170.0" y="178" width="57.0" height="22" rx="3" fill="#161b22"><title>Safety, week of Sep 28: no mentions</title></rect>
+<rect x="230.0" y="178" width="57.0" height="22" rx="3" fill="#161b22"><title>Safety, week of Oct 05: no mentions</title></rect>
+<rect x="290.0" y="178" width="57.0" height="22" rx="3" fill="#161b22"><title>Safety, week of Oct 12: no mentions</title></rect>
+<rect x="350.0" y="178" width="57.0" height="22" rx="3" fill="#161b22"><title>Safety, week of Oct 19: no mentions</title></rect>
+<rect x="410.0" y="178" width="57.0" height="22" rx="3" fill="#161b22"><title>Safety, week of Oct 26: no mentions</title></rect>
+<rect x="470.0" y="178" width="57.0" height="22" rx="3" fill="#161b22"><title>Safety, week of Nov 02: no mentions</title></rect>
+<rect x="530.0" y="178" width="57.0" height="22" rx="3" fill="#161b22"><title>Safety, week of Nov 09: no mentions</title></rect>
+<rect x="590.0" y="178" width="57.0" height="22" rx="3" fill="#161b22"><title>Safety, week of Nov 16: no mentions</title></rect>
+<rect x="650.0" y="178" width="57.0" height="22" rx="3" fill="#161b22"><title>Safety, week of Nov 23: no mentions</title></rect>
+<rect x="710.0" y="178" width="57.0" height="22" rx="3" fill="#161b22"><title>Safety, week of Nov 30: no mentions</title></rect>
+<rect x="770.0" y="178" width="57.0" height="22" rx="3" fill="#2370cd"><title>Safety, week of Dec 07: 18% of 65 items</title></rect>
+<text x="100.0" y="218.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Efficiency</text>
+<rect x="110.0" y="203" width="57.0" height="22" rx="3" fill="#161b22"><title>Efficiency, week of Sep 21: no mentions</title></rect>
+<rect x="170.0" y="203" width="57.0" height="22" rx="3" fill="#161b22"><title>Efficiency, week of Sep 28: no mentions</title></rect>
+<rect x="230.0" y="203" width="57.0" height="22" rx="3" fill="#161b22"><title>Efficiency, week of Oct 05: no mentions</title></rect>
+<rect x="290.0" y="203" width="57.0" height="22" rx="3" fill="#161b22"><title>Efficiency, week of Oct 12: no mentions</title></rect>
+<rect x="350.0" y="203" width="57.0" height="22" rx="3" fill="#161b22"><title>Efficiency, week of Oct 19: no mentions</title></rect>
+<rect x="410.0" y="203" width="57.0" height="22" rx="3" fill="#161b22"><title>Efficiency, week of Oct 26: no mentions</title></rect>
+<rect x="470.0" y="203" width="57.0" height="22" rx="3" fill="#161b22"><title>Efficiency, week of Nov 02: no mentions</title></rect>
+<rect x="530.0" y="203" width="57.0" height="22" rx="3" fill="#161b22"><title>Efficiency, week of Nov 09: no mentions</title></rect>
+<rect x="590.0" y="203" width="57.0" height="22" rx="3" fill="#161b22"><title>Efficiency, week of Nov 16: no mentions</title></rect>
+<rect x="650.0" y="203" width="57.0" height="22" rx="3" fill="#161b22"><title>Efficiency, week of Nov 23: no mentions</title></rect>
+<rect x="710.0" y="203" width="57.0" height="22" rx="3" fill="#161b22"><title>Efficiency, week of Nov 30: no mentions</title></rect>
+<rect x="770.0" y="203" width="57.0" height="22" rx="3" fill="#2370cd"><title>Efficiency, week of Dec 07: 18% of 65 items</title></rect>
+<text x="100.0" y="243.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Fine-tuning</text>
+<rect x="110.0" y="228" width="57.0" height="22" rx="3" fill="#161b22"><title>Fine-tuning, week of Sep 21: no mentions</title></rect>
+<rect x="170.0" y="228" width="57.0" height="22" rx="3" fill="#161b22"><title>Fine-tuning, week of Sep 28: no mentions</title></rect>
+<rect x="230.0" y="228" width="57.0" height="22" rx="3" fill="#161b22"><title>Fine-tuning, week of Oct 05: no mentions</title></rect>
+<rect x="290.0" y="228" width="57.0" height="22" rx="3" fill="#161b22"><title>Fine-tuning, week of Oct 12: no mentions</title></rect>
+<rect x="350.0" y="228" width="57.0" height="22" rx="3" fill="#161b22"><title>Fine-tuning, week of Oct 19: no mentions</title></rect>
+<rect x="410.0" y="228" width="57.0" height="22" rx="3" fill="#161b22"><title>Fine-tuning, week of Oct 26: no mentions</title></rect>
+<rect x="470.0" y="228" width="57.0" height="22" rx="3" fill="#161b22"><title>Fine-tuning, week of Nov 02: no mentions</title></rect>
+<rect x="530.0" y="228" width="57.0" height="22" rx="3" fill="#161b22"><title>Fine-tuning, week of Nov 09: no mentions</title></rect>
+<rect x="590.0" y="228" width="57.0" height="22" rx="3" fill="#161b22"><title>Fine-tuning, week of Nov 16: no mentions</title></rect>
+<rect x="650.0" y="228" width="57.0" height="22" rx="3" fill="#161b22"><title>Fine-tuning, week of Nov 23: no mentions</title></rect>
+<rect x="710.0" y="228" width="57.0" height="22" rx="3" fill="#161b22"><title>Fine-tuning, week of Nov 30: no mentions</title></rect>
+<rect x="770.0" y="228" width="57.0" height="22" rx="3" fill="#1757ac"><title>Fine-tuning, week of Dec 07: 15% of 65 items</title></rect>
+<text x="100.0" y="268.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Coding</text>
+<rect x="110.0" y="253" width="57.0" height="22" rx="3" fill="#161b22"><title>Coding, week of Sep 21: no mentions</title></rect>
+<rect x="170.0" y="253" width="57.0" height="22" rx="3" fill="#161b22"><title>Coding, week of Sep 28: no mentions</title></rect>
+<rect x="230.0" y="253" width="57.0" height="22" rx="3" fill="#161b22"><title>Coding, week of Oct 05: no mentions</title></rect>
+<rect x="290.0" y="253" width="57.0" height="22" rx="3" fill="#161b22"><title>Coding, week of Oct 12: no mentions</title></rect>
+<rect x="350.0" y="253" width="57.0" height="22" rx="3" fill="#161b22"><title>Coding, week of Oct 19: no mentions</title></rect>
+<rect x="410.0" y="253" width="57.0" height="22" rx="3" fill="#161b22"><title>Coding, week of Oct 26: no mentions</title></rect>
+<rect x="470.0" y="253" width="57.0" height="22" rx="3" fill="#161b22"><title>Coding, week of Nov 02: no mentions</title></rect>
+<rect x="530.0" y="253" width="57.0" height="22" rx="3" fill="#161b22"><title>Coding, week of Nov 09: no mentions</title></rect>
+<rect x="590.0" y="253" width="57.0" height="22" rx="3" fill="#161b22"><title>Coding, week of Nov 16: no mentions</title></rect>
+<rect x="650.0" y="253" width="57.0" height="22" rx="3" fill="#161b22"><title>Coding, week of Nov 23: no mentions</title></rect>
+<rect x="710.0" y="253" width="57.0" height="22" rx="3" fill="#161b22"><title>Coding, week of Nov 30: no mentions</title></rect>
+<rect x="770.0" y="253" width="57.0" height="22" rx="3" fill="#1757ac"><title>Coding, week of Dec 07: 11% of 65 items</title></rect>
+<text x="100.0" y="293.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">RAG</text>
+<rect x="110.0" y="278" width="57.0" height="22" rx="3" fill="#161b22"><title>RAG, week of Sep 21: no mentions</title></rect>
+<rect x="170.0" y="278" width="57.0" height="22" rx="3" fill="#161b22"><title>RAG, week of Sep 28: no mentions</title></rect>
+<rect x="230.0" y="278" width="57.0" height="22" rx="3" fill="#161b22"><title>RAG, week of Oct 05: no mentions</title></rect>
+<rect x="290.0" y="278" width="57.0" height="22" rx="3" fill="#161b22"><title>RAG, week of Oct 12: no mentions</title></rect>
+<rect x="350.0" y="278" width="57.0" height="22" rx="3" fill="#161b22"><title>RAG, week of Oct 19: no mentions</title></rect>
+<rect x="410.0" y="278" width="57.0" height="22" rx="3" fill="#161b22"><title>RAG, week of Oct 26: no mentions</title></rect>
+<rect x="470.0" y="278" width="57.0" height="22" rx="3" fill="#161b22"><title>RAG, week of Nov 02: no mentions</title></rect>
+<rect x="530.0" y="278" width="57.0" height="22" rx="3" fill="#161b22"><title>RAG, week of Nov 09: no mentions</title></rect>
+<rect x="590.0" y="278" width="57.0" height="22" rx="3" fill="#161b22"><title>RAG, week of Nov 16: no mentions</title></rect>
+<rect x="650.0" y="278" width="57.0" height="22" rx="3" fill="#161b22"><title>RAG, week of Nov 23: no mentions</title></rect>
+<rect x="710.0" y="278" width="57.0" height="22" rx="3" fill="#161b22"><title>RAG, week of Nov 30: no mentions</title></rect>
+<rect x="770.0" y="278" width="57.0" height="22" rx="3" fill="#1757ac"><title>RAG, week of Dec 07: 9% of 65 items</title></rect>
+<text x="100.0" y="318.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Reasoning</text>
+<rect x="110.0" y="303" width="57.0" height="22" rx="3" fill="#161b22"><title>Reasoning, week of Sep 21: no mentions</title></rect>
+<rect x="170.0" y="303" width="57.0" height="22" rx="3" fill="#161b22"><title>Reasoning, week of Sep 28: no mentions</title></rect>
+<rect x="230.0" y="303" width="57.0" height="22" rx="3" fill="#161b22"><title>Reasoning, week of Oct 05: no mentions</title></rect>
+<rect x="290.0" y="303" width="57.0" height="22" rx="3" fill="#161b22"><title>Reasoning, week of Oct 12: no mentions</title></rect>
+<rect x="350.0" y="303" width="57.0" height="22" rx="3" fill="#161b22"><title>Reasoning, week of Oct 19: no mentions</title></rect>
+<rect x="410.0" y="303" width="57.0" height="22" rx="3" fill="#161b22"><title>Reasoning, week of Oct 26: no mentions</title></rect>
+<rect x="470.0" y="303" width="57.0" height="22" rx="3" fill="#161b22"><title>Reasoning, week of Nov 02: no mentions</title></rect>
+<rect x="530.0" y="303" width="57.0" height="22" rx="3" fill="#161b22"><title>Reasoning, week of Nov 09: no mentions</title></rect>
+<rect x="590.0" y="303" width="57.0" height="22" rx="3" fill="#161b22"><title>Reasoning, week of Nov 16: no mentions</title></rect>
+<rect x="650.0" y="303" width="57.0" height="22" rx="3" fill="#161b22"><title>Reasoning, week of Nov 23: no mentions</title></rect>
+<rect x="710.0" y="303" width="57.0" height="22" rx="3" fill="#161b22"><title>Reasoning, week of Nov 30: no mentions</title></rect>
+<rect x="770.0" y="303" width="57.0" height="22" rx="3" fill="#0e3d7e"><title>Reasoning, week of Dec 07: 8% of 65 items</title></rect>
+<text x="100.0" y="343.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Multimodal</text>
+<rect x="110.0" y="328" width="57.0" height="22" rx="3" fill="#161b22"><title>Multimodal, week of Sep 21: no mentions</title></rect>
+<rect x="170.0" y="328" width="57.0" height="22" rx="3" fill="#161b22"><title>Multimodal, week of Sep 28: no mentions</title></rect>
+<rect x="230.0" y="328" width="57.0" height="22" rx="3" fill="#161b22"><title>Multimodal, week of Oct 05: no mentions</title></rect>
+<rect x="290.0" y="328" width="57.0" height="22" rx="3" fill="#161b22"><title>Multimodal, week of Oct 12: no mentions</title></rect>
+<rect x="350.0" y="328" width="57.0" height="22" rx="3" fill="#161b22"><title>Multimodal, week of Oct 19: no mentions</title></rect>
+<rect x="410.0" y="328" width="57.0" height="22" rx="3" fill="#161b22"><title>Multimodal, week of Oct 26: no mentions</title></rect>
+<rect x="470.0" y="328" width="57.0" height="22" rx="3" fill="#161b22"><title>Multimodal, week of Nov 02: no mentions</title></rect>
+<rect x="530.0" y="328" width="57.0" height="22" rx="3" fill="#161b22"><title>Multimodal, week of Nov 09: no mentions</title></rect>
+<rect x="590.0" y="328" width="57.0" height="22" rx="3" fill="#161b22"><title>Multimodal, week of Nov 16: no mentions</title></rect>
+<rect x="650.0" y="328" width="57.0" height="22" rx="3" fill="#161b22"><title>Multimodal, week of Nov 23: no mentions</title></rect>
+<rect x="710.0" y="328" width="57.0" height="22" rx="3" fill="#161b22"><title>Multimodal, week of Nov 30: no mentions</title></rect>
+<rect x="770.0" y="328" width="57.0" height="22" rx="3" fill="#0e3d7e"><title>Multimodal, week of Dec 07: 8% of 65 items</title></rect>
+<text x="100.0" y="368.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Robotics</text>
+<rect x="110.0" y="353" width="57.0" height="22" rx="3" fill="#161b22"><title>Robotics, week of Sep 21: no mentions</title></rect>
+<rect x="170.0" y="353" width="57.0" height="22" rx="3" fill="#161b22"><title>Robotics, week of Sep 28: no mentions</title></rect>
+<rect x="230.0" y="353" width="57.0" height="22" rx="3" fill="#161b22"><title>Robotics, week of Oct 05: no mentions</title></rect>
+<rect x="290.0" y="353" width="57.0" height="22" rx="3" fill="#161b22"><title>Robotics, week of Oct 12: no mentions</title></rect>
+<rect x="350.0" y="353" width="57.0" height="22" rx="3" fill="#161b22"><title>Robotics, week of Oct 19: no mentions</title></rect>
+<rect x="410.0" y="353" width="57.0" height="22" rx="3" fill="#161b22"><title>Robotics, week of Oct 26: no mentions</title></rect>
+<rect x="470.0" y="353" width="57.0" height="22" rx="3" fill="#161b22"><title>Robotics, week of Nov 02: no mentions</title></rect>
+<rect x="530.0" y="353" width="57.0" height="22" rx="3" fill="#161b22"><title>Robotics, week of Nov 09: no mentions</title></rect>
+<rect x="590.0" y="353" width="57.0" height="22" rx="3" fill="#161b22"><title>Robotics, week of Nov 16: no mentions</title></rect>
+<rect x="650.0" y="353" width="57.0" height="22" rx="3" fill="#161b22"><title>Robotics, week of Nov 23: no mentions</title></rect>
+<rect x="710.0" y="353" width="57.0" height="22" rx="3" fill="#161b22"><title>Robotics, week of Nov 30: no mentions</title></rect>
+<rect x="770.0" y="353" width="57.0" height="22" rx="3" fill="#0e3d7e"><title>Robotics, week of Dec 07: 6% of 65 items</title></rect>
+<text x="699.0" y="410.0" fill="#8b949e" font-size="11" text-anchor="end" font-weight="normal">Less</text>
+<rect x="705" y="400" width="12" height="12" rx="2" fill="#161b22"/>
+<rect x="720" y="400" width="12" height="12" rx="2" fill="#0e3d7e"/>
+<rect x="735" y="400" width="12" height="12" rx="2" fill="#1757ac"/>
+<rect x="750" y="400" width="12" height="12" rx="2" fill="#2370cd"/>
+<rect x="765" y="400" width="12" height="12" rx="2" fill="#338ced"/>
+<text x="784.0" y="410.0" fill="#8b949e" font-size="11" text-anchor="start" font-weight="normal">More</text>
+</svg>

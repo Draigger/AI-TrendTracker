@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="170" viewBox="0 0 840 170" role="img" aria-label="AI-TrendTracker banner" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f4a96"/><stop offset="0.55" stop-color="#257de0"/><stop offset="1" stop-color="#6a4ce2"/></linearGradient></defs>
+<rect width="840" height="170" rx="14" fill="url(#g)"/>
+<path d="M560,110 L584,96 L608,102 L632,80 L656,88 L680,62 L704,74 L728,50 L752,56 L776,32 L800,40" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="800" cy="40" r="6" fill="#ffffff"/>
+<text x="40.0" y="78.0" fill="#ffffff" font-size="38" text-anchor="start" font-weight="700">AI-TrendTracker</text>
+<text x="40.0" y="112.0" fill="#e6edf3" font-size="17" text-anchor="start" font-weight="normal">What the AI field published and discussed, every day.</text>
+<text x="40.0" y="140.0" fill="#cce3fd" font-size="13" text-anchor="start" font-weight="normal">arXiv · Hugging Face · Hacker News · GitHub Trending · OpenAI · Google AI</text>
+</svg>
