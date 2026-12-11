@@ -1,0 +1,48 @@
+name: Daily AI digest
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # 03:17 UTC daily (off the hour to avoid queue delays)
+  workflow_dispatch:         # "Run workflow" button for manual runs
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Build digest
+        run: python -m tracker
+
+      - name: Commit and push
+        # COMMIT_NAME / COMMIT_EMAIL are repository variables (Settings > Secrets and variables > Actions > Variables).
+        # The email must be linked to your GitHub account (use your noreply address) or the commit
+        # will not count toward your contribution graph.
+        env:
+          COMMIT_NAME: ${{ vars.COMMIT_NAME }}
+          COMMIT_EMAIL: ${{ vars.COMMIT_EMAIL }}
+        run: |
+          git config user.name  "${COMMIT_NAME:-github-actions[bot]}"
+          git config user.email "${COMMIT_EMAIL:-41898282+github-actions[bot]@users.noreply.github.com}"
+          git add digests data README.md
+          if git diff --cached --quiet; then
+            echo "Nothing changed; skipping commit."
+            exit 0
+          fi
+          git commit -m "digest: $(date -u +%F)"
+          git push
