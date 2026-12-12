@@ -4,34 +4,34 @@
 <img src="assets/banner.svg" alt="AI-TrendTracker: what the AI field published and discussed, every day" width="100%">
 
 <a href="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml"><img alt="Daily digest" src="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml/badge.svg"></a>
-<img alt="updated: 2026-12-11" src="https://img.shields.io/badge/updated-2026--12--11-257de0?style=flat-square">
-<img alt="items tracked: 65" src="https://img.shields.io/badge/items%20tracked-65-00b894?style=flat-square">
-<img alt="days running: 1" src="https://img.shields.io/badge/days%20running-1-f47230?style=flat-square">
+<img alt="updated: 2026-12-12" src="https://img.shields.io/badge/updated-2026--12--12-257de0?style=flat-square">
+<img alt="items tracked: 104" src="https://img.shields.io/badge/items%20tracked-104-00b894?style=flat-square">
+<img alt="days running: 2" src="https://img.shields.io/badge/days%20running-2-f47230?style=flat-square">
 <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-6a4ce2?style=flat-square&logo=python">
 
 </div>
 
 ## Today in AI
 
-<sub>2026-12-11 · 65 new items · [read the full digest](digests/2026/12/2026-12-11.md)</sub>
+<sub>2026-12-12 · 39 new items · [read the full digest](digests/2026/12/2026-12-12.md)</sub>
 
-> **LLMs, Agents and Evals led today's coverage.**
+> **Today's releases and papers focus on frontier reasoning models, autonomous agent frameworks, and real-time robotic control systems.**
 >
-> - Hacker News: Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act
-> - Google AI Blog: Try your Google AI Ultra plan in eligible coding agents
-> - GitHub Trending: google/artemis
+> - OpenAI announced GPT-6.3 Astra, a new language model designed for complex analytical and computational workloads.
+> - A paper on ARC-AGI-2 and ARC-AGI-3 benchmark agents demonstrated competitive offline performance using the open-source Qwen3.8-Flash-Next model.
+> - Recent papers introduced DriveVerse for controllable driving simulation, SEEK-MATH for collaborative mathematical theorem proving, and Real-Time VLAs for low-latency robotic control.
 
-<sub>Keyword summary · add a `GEMINI_API_KEY` secret for AI-written takeaways.</sub>
+<sub>Summary written by Gemini from today's top-ranked items.</sub>
 
 ### Top 5 today
 
 | # | Item | Source | Topics |
 |:-:|---|---|---|
-| 1 | [Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) | Hacker News · 1078 pts | `LLMs` |
-| 2 | [US govt and frontier AI labs plotting to kill off open-weight AI models?](https://twitter.com/franzbruckhoff/status/2130839147124519241) | Hacker News · 823 pts | `Open models` |
-| 3 | [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) | Google AI Blog | `LLMs` `Agents` `Coding` |
-| 4 | [google/artemis](https://github.com/google/artemis) | GitHub Trending | `LLMs` `Agents` `Evals` |
-| 5 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | GitHub Trending | `LLMs` `Agents` `RAG` |
+| 1 | [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) | Hacker News · 1667 pts | `LLMs` |
+| 2 | [DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation](https://arxiv.org/abs/2612.17071) | arXiv cs.AI | `Agents` `Evals` `Multimodal` |
+| 3 | [Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132) | arXiv cs.AI | `Multimodal` `Safety` `Efficiency` |
+| 4 | [elder-plinius/OBLITERATUS](https://github.com/elder-plinius/OBLITERATUS) | GitHub Trending | `LLMs` `Open models` `Safety` |
+| 5 | [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | GitHub Trending | `LLMs` `Agents` `Coding` |
 
 ## Trends
 
@@ -45,40 +45,41 @@
   <img alt="Weekly topic heatmap" src="assets/heatmap.svg" width="100%">
 </picture>
 
-<sub>Rising and cooling topics appear once there are two full weeks of data (1 day so far).</sub>
+<sub>Rising and cooling topics appear once there are two full weeks of data (2 days so far).</sub>
 
 <details>
 <summary>Chart data: topic share, last 7 days</summary>
 
-| Topic | Share of 65 items |
+| Topic | Share of 104 items |
 |---|---:|
-| LLMs | 45% |
-| Agents | 40% |
-| Evals | 34% |
-| Open models | 25% |
-| Safety | 18% |
-| Efficiency | 18% |
-| Fine-tuning | 15% |
-| Coding | 11% |
-| RAG | 9% |
-| Reasoning | 8% |
-| Multimodal | 8% |
-| Robotics | 6% |
+| Agents | 44% |
+| LLMs | 40% |
+| Evals | 26% |
+| Open models | 22% |
+| Safety | 17% |
+| Efficiency | 14% |
+| Coding | 12% |
+| Fine-tuning | 10% |
+| Reasoning | 7% |
+| Multimodal | 7% |
+| Robotics | 7% |
+| RAG | 6% |
 
 </details>
 
 ## Most mentioned this week
 
-**OpenAI** `10` · **Google** `10` · **Anthropic** `8` · **Qwen** `3` · **DeepSeek** `3` · **Meta** `2` · **Hugging Face** `2` · **NVIDIA** `1`
+**OpenAI** `17` · **Google** `16` · **Anthropic** `11` · **Qwen** `4` · **Hugging Face** `3` · **NVIDIA** `3` · **DeepSeek** `3` · **Meta** `2`
 
 ## Archive
 
+- [2026-12-12](digests/2026/12/2026-12-12.md)
 - [2026-12-11](digests/2026/12/2026-12-11.md)
 
 <details>
 <summary>All digests by month</summary>
 
-- [December 2026](digests/2026/12) · 1 digest
+- [December 2026](digests/2026/12) · 2 digests
 
 </details>
 

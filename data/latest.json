@@ -1,67 +1,69 @@
 {
-  "date": "2026-12-11",
-  "items": 65,
+  "date": "2026-12-12",
+  "items": 39,
   "summary": {
-    "theme": "LLMs, Agents and Evals led today's coverage.",
+    "theme": "Today's releases and papers focus on frontier reasoning models, autonomous agent frameworks, and real-time robotic control systems.",
     "takeaways": [
-      "Hacker News: Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
-      "Google AI Blog: Try your Google AI Ultra plan in eligible coding agents",
-      "GitHub Trending: google/artemis"
+      "OpenAI announced GPT-6.3 Astra, a new language model designed for complex analytical and computational workloads.",
+      "A paper on ARC-AGI-2 and ARC-AGI-3 benchmark agents demonstrated competitive offline performance using the open-source Qwen3.8-Flash-Next model.",
+      "Recent papers introduced DriveVerse for controllable driving simulation, SEEK-MATH for collaborative mathematical theorem proving, and Real-Time VLAs for low-latency robotic control."
     ],
-    "by": "keywords",
-    "model": null
+    "by": "gemini",
+    "model": "gemini-3.6-flash"
   },
   "top": [
     {
-      "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "source": "Hacker News",
       "topics": [
         "LLMs"
       ],
-      "points": 1078
+      "points": 1667
     },
     {
-      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "source": "Hacker News",
+      "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+      "url": "https://arxiv.org/abs/2612.17071",
+      "source": "arXiv cs.AI",
       "topics": [
-        "Open models"
-      ],
-      "points": 823
-    },
-    {
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "source": "Google AI Blog",
-      "topics": [
-        "LLMs",
-        "Agents",
-        "Coding"
-      ],
-      "points": null
-    },
-    {
-      "title": "google/artemis",
-      "url": "https://github.com/google/artemis",
-      "source": "GitHub Trending",
-      "topics": [
-        "LLMs",
         "Agents",
         "Evals",
-        "Coding"
+        "Multimodal",
+        "Safety"
       ],
       "points": null
     },
     {
-      "title": "Shubhamsaboo/awesome-llm-apps",
-      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "title": "Real-Time VLAs with World Model Foresight",
+      "url": "https://arxiv.org/abs/2612.17132",
+      "source": "arXiv cs.AI",
+      "topics": [
+        "Multimodal",
+        "Safety",
+        "Efficiency",
+        "Robotics"
+      ],
+      "points": null
+    },
+    {
+      "title": "elder-plinius/OBLITERATUS",
+      "url": "https://github.com/elder-plinius/OBLITERATUS",
+      "source": "GitHub Trending",
+      "topics": [
+        "LLMs",
+        "Open models",
+        "Safety"
+      ],
+      "points": null
+    },
+    {
+      "title": "ComposioHQ/awesome-claude-skills",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "source": "GitHub Trending",
       "topics": [
         "LLMs",
         "Agents",
-        "RAG",
-        "Open models"
+        "Coding"
       ],
       "points": null
     }
