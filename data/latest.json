@@ -1,69 +1,65 @@
 {
-  "date": "2026-12-12",
-  "items": 39,
+  "date": "2026-12-13",
+  "items": 21,
   "summary": {
-    "theme": "Today's releases and papers focus on frontier reasoning models, autonomous agent frameworks, and real-time robotic control systems.",
+    "theme": "Agents, LLMs and Open models led today's coverage.",
     "takeaways": [
-      "OpenAI announced GPT-6.3 Astra, a new language model designed for complex analytical and computational workloads.",
-      "A paper on ARC-AGI-2 and ARC-AGI-3 benchmark agents demonstrated competitive offline performance using the open-source Qwen3.8-Flash-Next model.",
-      "Recent papers introduced DriveVerse for controllable driving simulation, SEEK-MATH for collaborative mathematical theorem proving, and Real-Time VLAs for low-latency robotic control."
+      "Google AI Blog: How agents are reshaping software engineering",
+      "GitHub Trending: VectifyAI/PageIndex",
+      "OpenAI News: Perplexity builds and secures AI search with Codex and Daybreak"
     ],
-    "by": "gemini",
-    "model": "gemini-3.6-flash"
+    "by": "keywords",
+    "model": null
   },
   "top": [
     {
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "source": "Hacker News",
-      "topics": [
-        "LLMs"
-      ],
-      "points": 1667
-    },
-    {
-      "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
-      "url": "https://arxiv.org/abs/2612.17071",
-      "source": "arXiv cs.AI",
-      "topics": [
-        "Agents",
-        "Evals",
-        "Multimodal",
-        "Safety"
-      ],
-      "points": null
-    },
-    {
-      "title": "Real-Time VLAs with World Model Foresight",
-      "url": "https://arxiv.org/abs/2612.17132",
-      "source": "arXiv cs.AI",
-      "topics": [
-        "Multimodal",
-        "Safety",
-        "Efficiency",
-        "Robotics"
-      ],
-      "points": null
-    },
-    {
-      "title": "elder-plinius/OBLITERATUS",
-      "url": "https://github.com/elder-plinius/OBLITERATUS",
-      "source": "GitHub Trending",
-      "topics": [
-        "LLMs",
-        "Open models",
-        "Safety"
-      ],
-      "points": null
-    },
-    {
-      "title": "ComposioHQ/awesome-claude-skills",
-      "url": "https://github.com/ComposioHQ/awesome-claude-skills",
-      "source": "GitHub Trending",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "Google AI Blog",
       "topics": [
         "LLMs",
         "Agents",
         "Coding"
+      ],
+      "points": null
+    },
+    {
+      "title": "VectifyAI/PageIndex",
+      "url": "https://github.com/VectifyAI/PageIndex",
+      "source": "GitHub Trending",
+      "topics": [
+        "Agents",
+        "RAG",
+        "Reasoning",
+        "Multimodal"
+      ],
+      "points": null
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI News",
+      "topics": [
+        "LLMs"
+      ],
+      "points": null
+    },
+    {
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "source": "Google AI Blog",
+      "topics": [
+        "LLMs"
+      ],
+      "points": null
+    },
+    {
+      "title": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "source": "GitHub Trending",
+      "topics": [
+        "Fine-tuning",
+        "Open models"
       ],
       "points": null
     }

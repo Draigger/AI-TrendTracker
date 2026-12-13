@@ -4,34 +4,34 @@
 <img src="assets/banner.svg" alt="AI-TrendTracker: what the AI field published and discussed, every day" width="100%">
 
 <a href="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml"><img alt="Daily digest" src="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml/badge.svg"></a>
-<img alt="updated: 2026-12-12" src="https://img.shields.io/badge/updated-2026--12--12-257de0?style=flat-square">
-<img alt="items tracked: 104" src="https://img.shields.io/badge/items%20tracked-104-00b894?style=flat-square">
-<img alt="days running: 2" src="https://img.shields.io/badge/days%20running-2-f47230?style=flat-square">
+<img alt="updated: 2026-12-13" src="https://img.shields.io/badge/updated-2026--12--13-257de0?style=flat-square">
+<img alt="items tracked: 125" src="https://img.shields.io/badge/items%20tracked-125-00b894?style=flat-square">
+<img alt="days running: 3" src="https://img.shields.io/badge/days%20running-3-f47230?style=flat-square">
 <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-6a4ce2?style=flat-square&logo=python">
 
 </div>
 
 ## Today in AI
 
-<sub>2026-12-12 · 39 new items · [read the full digest](digests/2026/12/2026-12-12.md)</sub>
+<sub>2026-12-13 · 21 new items · [read the full digest](digests/2026/12/2026-12-13.md)</sub>
 
-> **Today's releases and papers focus on frontier reasoning models, autonomous agent frameworks, and real-time robotic control systems.**
+> **Agents, LLMs and Open models led today's coverage.**
 >
-> - OpenAI announced GPT-6.3 Astra, a new language model designed for complex analytical and computational workloads.
-> - A paper on ARC-AGI-2 and ARC-AGI-3 benchmark agents demonstrated competitive offline performance using the open-source Qwen3.8-Flash-Next model.
-> - Recent papers introduced DriveVerse for controllable driving simulation, SEEK-MATH for collaborative mathematical theorem proving, and Real-Time VLAs for low-latency robotic control.
+> - Google AI Blog: How agents are reshaping software engineering
+> - GitHub Trending: VectifyAI/PageIndex
+> - OpenAI News: Perplexity builds and secures AI search with Codex and Daybreak
 
-<sub>Summary written by Gemini from today's top-ranked items.</sub>
+<sub>Keyword summary · add a `GEMINI_API_KEY` secret for AI-written takeaways.</sub>
 
 ### Top 5 today
 
 | # | Item | Source | Topics |
 |:-:|---|---|---|
-| 1 | [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) | Hacker News · 1667 pts | `LLMs` |
-| 2 | [DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation](https://arxiv.org/abs/2612.17071) | arXiv cs.AI | `Agents` `Evals` `Multimodal` |
-| 3 | [Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132) | arXiv cs.AI | `Multimodal` `Safety` `Efficiency` |
-| 4 | [elder-plinius/OBLITERATUS](https://github.com/elder-plinius/OBLITERATUS) | GitHub Trending | `LLMs` `Open models` `Safety` |
-| 5 | [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) | GitHub Trending | `LLMs` `Agents` `Coding` |
+| 1 | [How agents are reshaping software engineering](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/) | Google AI Blog | `LLMs` `Agents` `Coding` |
+| 2 | [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | GitHub Trending | `Agents` `RAG` `Reasoning` |
+| 3 | [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) | OpenAI News | `LLMs` |
+| 4 | [3 Gemini holiday trends — and prompts to try](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/) | Google AI Blog | `LLMs` |
+| 5 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | GitHub Trending | `Fine-tuning` `Open models` |
 
 ## Trends
 
@@ -45,41 +45,42 @@
   <img alt="Weekly topic heatmap" src="assets/heatmap.svg" width="100%">
 </picture>
 
-<sub>Rising and cooling topics appear once there are two full weeks of data (2 days so far).</sub>
+<sub>Rising and cooling topics appear once there are two full weeks of data (3 days so far).</sub>
 
 <details>
 <summary>Chart data: topic share, last 7 days</summary>
 
-| Topic | Share of 104 items |
+| Topic | Share of 125 items |
 |---|---:|
-| Agents | 44% |
-| LLMs | 40% |
-| Evals | 26% |
-| Open models | 22% |
-| Safety | 17% |
-| Efficiency | 14% |
-| Coding | 12% |
+| Agents | 40% |
+| LLMs | 37% |
+| Evals | 22% |
+| Open models | 21% |
+| Safety | 14% |
+| Efficiency | 13% |
+| Coding | 10% |
 | Fine-tuning | 10% |
-| Reasoning | 7% |
-| Multimodal | 7% |
-| Robotics | 7% |
+| Multimodal | 8% |
+| Reasoning | 6% |
 | RAG | 6% |
+| Robotics | 6% |
 
 </details>
 
 ## Most mentioned this week
 
-**OpenAI** `17` · **Google** `16` · **Anthropic** `11` · **Qwen** `4` · **Hugging Face** `3` · **NVIDIA** `3` · **DeepSeek** `3` · **Meta** `2`
+**OpenAI** `23` · **Google** `21` · **Anthropic** `12` · **Hugging Face** `6` · **Qwen** `4` · **NVIDIA** `3` · **DeepSeek** `3` · **Meta** `2`
 
 ## Archive
 
+- [2026-12-13](digests/2026/12/2026-12-13.md)
 - [2026-12-12](digests/2026/12/2026-12-12.md)
 - [2026-12-11](digests/2026/12/2026-12-11.md)
 
 <details>
 <summary>All digests by month</summary>
 
-- [December 2026](digests/2026/12) · 2 digests
+- [December 2026](digests/2026/12) · 3 digests
 
 </details>
 

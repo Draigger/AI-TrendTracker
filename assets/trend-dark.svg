@@ -1,28 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="264" viewBox="0 0 840 264" role="img" aria-label="Bar chart of topic share so far" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
-<text x="0.0" y="20.0" fill="#e6edf3" font-size="16" text-anchor="start" font-weight="600">Topic share so far</text>
-<text x="0.0" y="40.0" fill="#8b949e" font-size="12" text-anchor="start" font-weight="normal">2 days of data · trend lines appear after 3 days</text>
-<text x="100.0" y="76.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Agents</text>
-<rect x="110" y="65" width="600.0" height="14" rx="3" fill="#338ced"/>
-<text x="718.0" y="76.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">44%</text>
-<text x="100.0" y="100.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">LLMs</text>
-<rect x="110" y="89" width="547.8" height="14" rx="3" fill="#338ced"/>
-<text x="665.8" y="100.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">40%</text>
-<text x="100.0" y="124.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Evals</text>
-<rect x="110" y="113" width="352.2" height="14" rx="3" fill="#338ced"/>
-<text x="470.2" y="124.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">26%</text>
-<text x="100.0" y="148.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Open models</text>
-<rect x="110" y="137" width="300.0" height="14" rx="3" fill="#338ced"/>
-<text x="418.0" y="148.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">22%</text>
-<text x="100.0" y="172.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Safety</text>
-<rect x="110" y="161" width="234.8" height="14" rx="3" fill="#338ced"/>
-<text x="352.8" y="172.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">17%</text>
-<text x="100.0" y="196.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Efficiency</text>
-<rect x="110" y="185" width="195.7" height="14" rx="3" fill="#338ced"/>
-<text x="313.7" y="196.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">14%</text>
-<text x="100.0" y="220.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Coding</text>
-<rect x="110" y="209" width="156.5" height="14" rx="3" fill="#338ced"/>
-<text x="274.5" y="220.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">12%</text>
-<text x="100.0" y="244.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Fine-tuning</text>
-<rect x="110" y="233" width="130.4" height="14" rx="3" fill="#338ced"/>
-<text x="248.4" y="244.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">10%</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="340" viewBox="0 0 840 340" role="img" aria-label="Line chart of topic share over the last 30 days" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="0.0" y="20.0" fill="#e6edf3" font-size="16" text-anchor="start" font-weight="600">Topic share of daily items</text>
+<text x="0.0" y="40.0" fill="#8b949e" font-size="12" text-anchor="start" font-weight="normal">7-day rolling share, last 30 days · top 5 topics</text>
+<rect x="0" y="54" width="12" height="3" rx="1.5" fill="#338ced"/>
+<text x="16.0" y="60.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">Agents</text>
+<rect x="71.0" y="54" width="12" height="3" rx="1.5" fill="#e76624"/>
+<text x="87.0" y="60.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">LLMs</text>
+<rect x="127.0" y="54" width="12" height="3" rx="1.5" fill="#00a888"/>
+<text x="143.0" y="60.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">Evals</text>
+<rect x="190.5" y="54" width="12" height="3" rx="1.5" fill="#d28e05"/>
+<text x="206.5" y="60.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">Open models</text>
+<rect x="299.0" y="54" width="12" height="3" rx="1.5" fill="#e24d8b"/>
+<text x="315.0" y="60.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">Safety</text>
+<line x1="44" x2="720" y1="310.0" y2="310.0" stroke="#474747" stroke-width="1"/>
+<text x="36.0" y="314.0" fill="#8b949e" font-size="11" text-anchor="end" font-weight="normal">0%</text>
+<line x1="44" x2="720" y1="253.5" y2="253.5" stroke="#30363d" stroke-width="1"/>
+<text x="36.0" y="257.5" fill="#8b949e" font-size="11" text-anchor="end" font-weight="normal">12%</text>
+<line x1="44" x2="720" y1="197.0" y2="197.0" stroke="#30363d" stroke-width="1"/>
+<text x="36.0" y="201.0" fill="#8b949e" font-size="11" text-anchor="end" font-weight="normal">25%</text>
+<line x1="44" x2="720" y1="140.5" y2="140.5" stroke="#30363d" stroke-width="1"/>
+<text x="36.0" y="144.5" fill="#8b949e" font-size="11" text-anchor="end" font-weight="normal">38%</text>
+<line x1="44" x2="720" y1="84.0" y2="84.0" stroke="#30363d" stroke-width="1"/>
+<text x="36.0" y="88.0" fill="#8b949e" font-size="11" text-anchor="end" font-weight="normal">50%</text>
+<text x="44.0" y="332.0" fill="#8b949e" font-size="11" text-anchor="start" font-weight="normal">Nov 14</text>
+<text x="393.7" y="332.0" fill="#8b949e" font-size="11" text-anchor="middle" font-weight="normal">Nov 29</text>
+<text x="720.0" y="332.0" fill="#8b949e" font-size="11" text-anchor="end" font-weight="normal">Dec 13</text>
+<path d="M673.4,129.2 L696.7,110.1 L720.0,129.2" fill="none" stroke="#338ced" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="720.0" cy="129.2" r="4" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
+<path d="M673.4,108.3 L696.7,127.5 L720.0,143.7" fill="none" stroke="#e76624" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="720.0" cy="143.7" r="4" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<path d="M673.4,157.0 L696.7,192.7 L720.0,208.8" fill="none" stroke="#00a888" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="720.0" cy="208.8" r="4" fill="#00a888" stroke="#0d1117" stroke-width="2"/>
+<path d="M673.4,198.7 L696.7,210.0 L720.0,216.0" fill="none" stroke="#d28e05" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="720.0" cy="216.0" r="4" fill="#d28e05" stroke="#0d1117" stroke-width="2"/>
+<path d="M673.4,226.6 L696.7,231.8 L720.0,244.9" fill="none" stroke="#e24d8b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="720.0" cy="244.9" r="4" fill="#e24d8b" stroke="#0d1117" stroke-width="2"/>
+<text x="730.0" y="133.2" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">Agents 40%</text>
+<text x="730.0" y="148.2" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">LLMs 37%</text>
+<text x="730.0" y="212.8" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">Evals 22%</text>
+<text x="730.0" y="227.8" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">Open models 21%</text>
+<text x="730.0" y="248.9" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">Safety 14%</text>
 </svg>
