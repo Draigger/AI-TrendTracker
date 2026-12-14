@@ -4,34 +4,34 @@
 <img src="assets/banner.svg" alt="AI-TrendTracker: what the AI field published and discussed, every day" width="100%">
 
 <a href="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml"><img alt="Daily digest" src="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml/badge.svg"></a>
-<img alt="updated: 2026-12-13" src="https://img.shields.io/badge/updated-2026--12--13-257de0?style=flat-square">
-<img alt="items tracked: 125" src="https://img.shields.io/badge/items%20tracked-125-00b894?style=flat-square">
-<img alt="days running: 3" src="https://img.shields.io/badge/days%20running-3-f47230?style=flat-square">
+<img alt="updated: 2026-12-14" src="https://img.shields.io/badge/updated-2026--12--14-257de0?style=flat-square">
+<img alt="items tracked: 175" src="https://img.shields.io/badge/items%20tracked-175-00b894?style=flat-square">
+<img alt="days running: 4" src="https://img.shields.io/badge/days%20running-4-f47230?style=flat-square">
 <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-6a4ce2?style=flat-square&logo=python">
 
 </div>
 
 ## Today in AI
 
-<sub>2026-12-13 · 21 new items · [read the full digest](digests/2026/12/2026-12-13.md)</sub>
+<sub>2026-12-14 · 50 new items · [read the full digest](digests/2026/12/2026-12-14.md)</sub>
 
-> **Agents, LLMs and Open models led today's coverage.**
+> **Recent developments feature new model releases alongside agentic recursive self-improvement frameworks for robotic control and AI infrastructure.**
 >
-> - Google AI Blog: How agents are reshaping software engineering
-> - GitHub Trending: VectifyAI/PageIndex
-> - OpenAI News: Perplexity builds and secures AI search with Codex and Daybreak
+> - DeepSeek released DeepSeek-v4.1-Flash-1214, prompting developer benchmark discussions regarding its updated latency and inference efficiency.
+> - Google introduced Gemini Agent, while the ReCaP and Thinker-RSI papers present self-improving agentic harnesses for robotics manipulation and control loops.
+> - Research in RSInfer and RedRSI-RL demonstrates how coding agents can recursively optimize post-training workflows, GPU kernels, and inference engines.
 
-<sub>Keyword summary · add a `GEMINI_API_KEY` secret for AI-written takeaways.</sub>
+<sub>Summary written by Gemini from today's top-ranked items.</sub>
 
 ### Top 5 today
 
 | # | Item | Source | Topics |
 |:-:|---|---|---|
-| 1 | [How agents are reshaping software engineering](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/) | Google AI Blog | `LLMs` `Agents` `Coding` |
-| 2 | [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | GitHub Trending | `Agents` `RAG` `Reasoning` |
-| 3 | [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) | OpenAI News | `LLMs` |
-| 4 | [3 Gemini holiday trends — and prompts to try](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/) | Google AI Blog | `LLMs` |
-| 5 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | GitHub Trending | `Fine-tuning` `Open models` |
+| 1 | [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) | Hacker News · 1434 pts | `Open models` |
+| 2 | [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid/) | Hacker News · 1463 pts | `Open models` |
+| 3 | [CALM: Construct Alignment in Language Models](https://arxiv.org/abs/2612.17769) | arXiv cs.AI | `LLMs` `Evals` `Multimodal` |
+| 4 | [Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking](https://arxiv.org/abs/2612.17570) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
+| 5 | [Manifold Recrystallization: Phase Transitions, Geometric Barriers, and Capability Survival in Large Language Models](https://arxiv.org/abs/2612.17909) | arXiv cs.CL | `LLMs` `Reasoning` `Fine-tuning` |
 
 ## Trends
 
@@ -45,34 +45,37 @@
   <img alt="Weekly topic heatmap" src="assets/heatmap.svg" width="100%">
 </picture>
 
-<sub>Rising and cooling topics appear once there are two full weeks of data (3 days so far).</sub>
+<sub>Rising and cooling topics appear once there are two full weeks of data (4 days so far).</sub>
 
 <details>
 <summary>Chart data: topic share, last 7 days</summary>
 
-| Topic | Share of 125 items |
+| Topic | Share of 175 items |
 |---|---:|
-| Agents | 40% |
-| LLMs | 37% |
-| Evals | 22% |
+| Agents | 39% |
+| LLMs | 39% |
+| Evals | 25% |
 | Open models | 21% |
+| Efficiency | 20% |
 | Safety | 14% |
-| Efficiency | 13% |
-| Coding | 10% |
-| Fine-tuning | 10% |
-| Multimodal | 8% |
-| Reasoning | 6% |
-| RAG | 6% |
-| Robotics | 6% |
+| Multimodal | 13% |
+| Fine-tuning | 13% |
+| Coding | 11% |
+| Reasoning | 9% |
+| RAG | 7% |
+| Robotics | 7% |
 
 </details>
 
 ## Most mentioned this week
 
-**OpenAI** `23` · **Google** `21` · **Anthropic** `12` · **Hugging Face** `6` · **Qwen** `4` · **NVIDIA** `3` · **DeepSeek** `3` · **Meta** `2`
+**Google** `29` · **OpenAI** `28` · **Anthropic** `14` · **Hugging Face** `6` · **Qwen** `5` · **NVIDIA** `5` · **DeepSeek** `5` · **Meta** `4` · **Microsoft** `2` · **Mistral** `1`
 
 ## Archive
 
+**Latest weekly roll-up:** [2026-W50](weekly/2026-W50.md)
+
+- [2026-12-14](digests/2026/12/2026-12-14.md)
 - [2026-12-13](digests/2026/12/2026-12-13.md)
 - [2026-12-12](digests/2026/12/2026-12-12.md)
 - [2026-12-11](digests/2026/12/2026-12-11.md)
@@ -80,7 +83,9 @@
 <details>
 <summary>All digests by month</summary>
 
-- [December 2026](digests/2026/12) · 3 digests
+- [December 2026](digests/2026/12) · 4 digests
+
+Weekly roll-ups: [2026-W50](weekly/2026-W50.md)
 
 </details>
 

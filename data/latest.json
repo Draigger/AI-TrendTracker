@@ -1,65 +1,71 @@
 {
-  "date": "2026-12-13",
-  "items": 21,
+  "date": "2026-12-14",
+  "items": 50,
   "summary": {
-    "theme": "Agents, LLMs and Open models led today's coverage.",
+    "theme": "Recent developments feature new model releases alongside agentic recursive self-improvement frameworks for robotic control and AI infrastructure.",
     "takeaways": [
-      "Google AI Blog: How agents are reshaping software engineering",
-      "GitHub Trending: VectifyAI/PageIndex",
-      "OpenAI News: Perplexity builds and secures AI search with Codex and Daybreak"
+      "DeepSeek released DeepSeek-v4.1-Flash-1214, prompting developer benchmark discussions regarding its updated latency and inference efficiency.",
+      "Google introduced Gemini Agent, while the ReCaP and Thinker-RSI papers present self-improving agentic harnesses for robotics manipulation and control loops.",
+      "Research in RSInfer and RedRSI-RL demonstrates how coding agents can recursively optimize post-training workflows, GPU kernels, and inference engines."
     ],
-    "by": "keywords",
-    "model": null
+    "by": "gemini",
+    "model": "gemini-3.6-flash"
   },
   "top": [
     {
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "source": "Google AI Blog",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "source": "Hacker News",
+      "topics": [
+        "Open models"
+      ],
+      "points": 1434
+    },
+    {
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "source": "Hacker News",
+      "topics": [
+        "Open models"
+      ],
+      "points": 1463
+    },
+    {
+      "title": "CALM: Construct Alignment in Language Models",
+      "url": "https://arxiv.org/abs/2612.17769",
+      "source": "arXiv cs.AI",
+      "topics": [
+        "LLMs",
+        "Evals",
+        "Multimodal",
+        "Open models",
+        "Safety"
+      ],
+      "points": null
+    },
+    {
+      "title": "Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking",
+      "url": "https://arxiv.org/abs/2612.17570",
+      "source": "arXiv cs.AI",
       "topics": [
         "LLMs",
         "Agents",
-        "Coding"
+        "Evals",
+        "Open models",
+        "Efficiency"
       ],
       "points": null
     },
     {
-      "title": "VectifyAI/PageIndex",
-      "url": "https://github.com/VectifyAI/PageIndex",
-      "source": "GitHub Trending",
+      "title": "Manifold Recrystallization: Phase Transitions, Geometric Barriers, and Capability Survival in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.17909",
+      "source": "arXiv cs.CL",
       "topics": [
-        "Agents",
-        "RAG",
+        "LLMs",
         "Reasoning",
-        "Multimodal"
-      ],
-      "points": null
-    },
-    {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "source": "OpenAI News",
-      "topics": [
-        "LLMs"
-      ],
-      "points": null
-    },
-    {
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "source": "Google AI Blog",
-      "topics": [
-        "LLMs"
-      ],
-      "points": null
-    },
-    {
-      "title": "shiyu-coder/Kronos",
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "source": "GitHub Trending",
-      "topics": [
         "Fine-tuning",
-        "Open models"
+        "Open models",
+        "Safety"
       ],
       "points": null
     }
