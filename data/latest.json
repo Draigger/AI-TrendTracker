@@ -1,71 +1,70 @@
 {
-  "date": "2026-12-14",
-  "items": 50,
+  "date": "2026-12-15",
+  "items": 49,
   "summary": {
-    "theme": "Recent developments feature new model releases alongside agentic recursive self-improvement frameworks for robotic control and AI infrastructure.",
+    "theme": "LLMs, Agents and Evals led today's coverage.",
     "takeaways": [
-      "DeepSeek released DeepSeek-v4.1-Flash-1214, prompting developer benchmark discussions regarding its updated latency and inference efficiency.",
-      "Google introduced Gemini Agent, while the ReCaP and Thinker-RSI papers present self-improving agentic harnesses for robotics manipulation and control loops.",
-      "Research in RSInfer and RedRSI-RL demonstrates how coding agents can recursively optimize post-training workflows, GPU kernels, and inference engines."
+      "Hacker News: Ask HN: How do I stop getting dumber",
+      "GitHub Trending: beenuar/AiSOC",
+      "arXiv cs.AI: Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions"
     ],
-    "by": "gemini",
-    "model": "gemini-3.6-flash"
+    "by": "keywords",
+    "model": null
   },
   "top": [
     {
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
       "source": "Hacker News",
       "topics": [
-        "Open models"
+        "Agents"
       ],
-      "points": 1434
+      "points": 512
     },
     {
-      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
       "source": "Hacker News",
       "topics": [
-        "Open models"
+        "LLMs"
       ],
-      "points": 1463
+      "points": 274
     },
     {
-      "title": "CALM: Construct Alignment in Language Models",
-      "url": "https://arxiv.org/abs/2612.17769",
-      "source": "arXiv cs.AI",
-      "topics": [
-        "LLMs",
-        "Evals",
-        "Multimodal",
-        "Open models",
-        "Safety"
-      ],
-      "points": null
-    },
-    {
-      "title": "Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking",
-      "url": "https://arxiv.org/abs/2612.17570",
-      "source": "arXiv cs.AI",
+      "title": "beenuar/AiSOC",
+      "url": "https://github.com/beenuar/AiSOC",
+      "source": "GitHub Trending",
       "topics": [
         "LLMs",
         "Agents",
-        "Evals",
-        "Open models",
-        "Efficiency"
+        "Reasoning",
+        "Open models"
       ],
       "points": null
     },
     {
-      "title": "Manifold Recrystallization: Phase Transitions, Geometric Barriers, and Capability Survival in Large Language Models",
-      "url": "https://arxiv.org/abs/2612.17909",
-      "source": "arXiv cs.CL",
+      "title": "Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions",
+      "url": "https://arxiv.org/abs/2612.20965",
+      "source": "arXiv cs.AI",
       "topics": [
-        "LLMs",
-        "Reasoning",
+        "Evals",
         "Fine-tuning",
         "Open models",
-        "Safety"
+        "Safety",
+        "Coding"
+      ],
+      "points": null
+    },
+    {
+      "title": "SWE-KERNEL-BENCH: A Live Benchmark for GPU Kernel Generation",
+      "url": "https://arxiv.org/abs/2612.21630",
+      "source": "arXiv cs.AI",
+      "topics": [
+        "Agents",
+        "Evals",
+        "Open models",
+        "Coding",
+        "Efficiency"
       ],
       "points": null
     }

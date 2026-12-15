@@ -4,34 +4,34 @@
 <img src="assets/banner.svg" alt="AI-TrendTracker: what the AI field published and discussed, every day" width="100%">
 
 <a href="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml"><img alt="Daily digest" src="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml/badge.svg"></a>
-<img alt="updated: 2026-12-14" src="https://img.shields.io/badge/updated-2026--12--14-257de0?style=flat-square">
-<img alt="items tracked: 175" src="https://img.shields.io/badge/items%20tracked-175-00b894?style=flat-square">
-<img alt="days running: 4" src="https://img.shields.io/badge/days%20running-4-f47230?style=flat-square">
+<img alt="updated: 2026-12-15" src="https://img.shields.io/badge/updated-2026--12--15-257de0?style=flat-square">
+<img alt="items tracked: 224" src="https://img.shields.io/badge/items%20tracked-224-00b894?style=flat-square">
+<img alt="days running: 5" src="https://img.shields.io/badge/days%20running-5-f47230?style=flat-square">
 <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-6a4ce2?style=flat-square&logo=python">
 
 </div>
 
 ## Today in AI
 
-<sub>2026-12-14 · 50 new items · [read the full digest](digests/2026/12/2026-12-14.md)</sub>
+<sub>2026-12-15 · 49 new items · [read the full digest](digests/2026/12/2026-12-15.md)</sub>
 
-> **Recent developments feature new model releases alongside agentic recursive self-improvement frameworks for robotic control and AI infrastructure.**
+> **LLMs, Agents and Evals led today's coverage.**
 >
-> - DeepSeek released DeepSeek-v4.1-Flash-1214, prompting developer benchmark discussions regarding its updated latency and inference efficiency.
-> - Google introduced Gemini Agent, while the ReCaP and Thinker-RSI papers present self-improving agentic harnesses for robotics manipulation and control loops.
-> - Research in RSInfer and RedRSI-RL demonstrates how coding agents can recursively optimize post-training workflows, GPU kernels, and inference engines.
+> - Hacker News: Ask HN: How do I stop getting dumber
+> - GitHub Trending: beenuar/AiSOC
+> - arXiv cs.AI: Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions
 
-<sub>Summary written by Gemini from today's top-ranked items.</sub>
+<sub>Keyword summary · add a `GEMINI_API_KEY` secret for AI-written takeaways.</sub>
 
 ### Top 5 today
 
 | # | Item | Source | Topics |
 |:-:|---|---|---|
-| 1 | [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) | Hacker News · 1434 pts | `Open models` |
-| 2 | [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid/) | Hacker News · 1463 pts | `Open models` |
-| 3 | [CALM: Construct Alignment in Language Models](https://arxiv.org/abs/2612.17769) | arXiv cs.AI | `LLMs` `Evals` `Multimodal` |
-| 4 | [Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking](https://arxiv.org/abs/2612.17570) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
-| 5 | [Manifold Recrystallization: Phase Transitions, Geometric Barriers, and Capability Survival in Large Language Models](https://arxiv.org/abs/2612.17909) | arXiv cs.CL | `LLMs` `Reasoning` `Fine-tuning` |
+| 1 | [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074) | Hacker News · 512 pts | `Agents` |
+| 2 | [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) | Hacker News · 274 pts | `LLMs` |
+| 3 | [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | GitHub Trending | `LLMs` `Agents` `Reasoning` |
+| 4 | [Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions](https://arxiv.org/abs/2612.20965) | arXiv cs.AI | `Evals` `Fine-tuning` `Open models` |
+| 5 | [SWE-KERNEL-BENCH: A Live Benchmark for GPU Kernel Generation](https://arxiv.org/abs/2612.21630) | arXiv cs.AI | `Agents` `Evals` `Open models` |
 
 ## Trends
 
@@ -45,36 +45,37 @@
   <img alt="Weekly topic heatmap" src="assets/heatmap.svg" width="100%">
 </picture>
 
-<sub>Rising and cooling topics appear once there are two full weeks of data (4 days so far).</sub>
+<sub>Rising and cooling topics appear once there are two full weeks of data (5 days so far).</sub>
 
 <details>
 <summary>Chart data: topic share, last 7 days</summary>
 
-| Topic | Share of 175 items |
+| Topic | Share of 224 items |
 |---|---:|
-| Agents | 39% |
-| LLMs | 39% |
-| Evals | 25% |
+| LLMs | 42% |
+| Agents | 41% |
+| Evals | 28% |
+| Efficiency | 21% |
 | Open models | 21% |
-| Efficiency | 20% |
-| Safety | 14% |
+| Safety | 15% |
 | Multimodal | 13% |
 | Fine-tuning | 13% |
-| Coding | 11% |
-| Reasoning | 9% |
-| RAG | 7% |
+| Coding | 13% |
+| Reasoning | 12% |
 | Robotics | 7% |
+| RAG | 7% |
 
 </details>
 
 ## Most mentioned this week
 
-**Google** `29` · **OpenAI** `28` · **Anthropic** `14` · **Hugging Face** `6` · **Qwen** `5` · **NVIDIA** `5` · **DeepSeek** `5` · **Meta** `4` · **Microsoft** `2` · **Mistral** `1`
+**Google** `33` · **OpenAI** `32` · **Anthropic** `16` · **Meta** `7` · **Qwen** `7` · **NVIDIA** `7` · **Hugging Face** `6` · **DeepSeek** `6` · **Microsoft** `3` · **Mistral** `1`
 
 ## Archive
 
 **Latest weekly roll-up:** [2026-W50](weekly/2026-W50.md)
 
+- [2026-12-15](digests/2026/12/2026-12-15.md)
 - [2026-12-14](digests/2026/12/2026-12-14.md)
 - [2026-12-13](digests/2026/12/2026-12-13.md)
 - [2026-12-12](digests/2026/12/2026-12-12.md)
@@ -83,7 +84,7 @@
 <details>
 <summary>All digests by month</summary>
 
-- [December 2026](digests/2026/12) · 4 digests
+- [December 2026](digests/2026/12) · 5 digests
 
 Weekly roll-ups: [2026-W50](weekly/2026-W50.md)
 
