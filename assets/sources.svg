@@ -3,26 +3,26 @@
 <text x="0.0" y="40.0" fill="#656d76" font-size="12" text-anchor="start" font-weight="normal">Last 30 days</text>
 <text x="130.0" y="76.0" fill="#1f2328" font-size="12" text-anchor="end" font-weight="normal">arXiv cs.AI</text>
 <rect x="140" y="65" width="560.0" height="14" rx="3" fill="#257de0"/>
-<text x="708.0" y="76.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">40</text>
+<text x="708.0" y="76.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">50</text>
 <text x="130.0" y="100.0" fill="#1f2328" font-size="12" text-anchor="end" font-weight="normal">GitHub Trending</text>
-<rect x="140" y="89" width="546.0" height="14" rx="3" fill="#257de0"/>
-<text x="694.0" y="100.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">39</text>
+<rect x="140" y="89" width="504.0" height="14" rx="3" fill="#257de0"/>
+<text x="652.0" y="100.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">45</text>
 <text x="130.0" y="124.0" fill="#1f2328" font-size="12" text-anchor="end" font-weight="normal">arXiv cs.CL</text>
-<rect x="140" y="113" width="420.0" height="14" rx="3" fill="#257de0"/>
-<text x="568.0" y="124.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">30</text>
-<text x="130.0" y="148.0" fill="#1f2328" font-size="12" text-anchor="end" font-weight="normal">Hugging Face Blog</text>
-<rect x="140" y="137" width="350.0" height="14" rx="3" fill="#257de0"/>
-<text x="498.0" y="148.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">25</text>
+<rect x="140" y="113" width="448.0" height="14" rx="3" fill="#257de0"/>
+<text x="596.0" y="124.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">40</text>
+<text x="130.0" y="148.0" fill="#1f2328" font-size="12" text-anchor="end" font-weight="normal">arXiv cs.LG</text>
+<rect x="140" y="137" width="358.4" height="14" rx="3" fill="#257de0"/>
+<text x="506.4" y="148.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">32</text>
 <text x="130.0" y="172.0" fill="#1f2328" font-size="12" text-anchor="end" font-weight="normal">OpenAI News</text>
-<rect x="140" y="161" width="350.0" height="14" rx="3" fill="#257de0"/>
-<text x="498.0" y="172.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">25</text>
-<text x="130.0" y="196.0" fill="#1f2328" font-size="12" text-anchor="end" font-weight="normal">arXiv cs.LG</text>
-<rect x="140" y="185" width="336.0" height="14" rx="3" fill="#257de0"/>
-<text x="484.0" y="196.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">24</text>
+<rect x="140" y="161" width="324.8" height="14" rx="3" fill="#257de0"/>
+<text x="472.8" y="172.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">29</text>
+<text x="130.0" y="196.0" fill="#1f2328" font-size="12" text-anchor="end" font-weight="normal">Hugging Face Blog</text>
+<rect x="140" y="185" width="280.0" height="14" rx="3" fill="#257de0"/>
+<text x="428.0" y="196.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">25</text>
 <text x="130.0" y="220.0" fill="#1f2328" font-size="12" text-anchor="end" font-weight="normal">Google AI Blog</text>
-<rect x="140" y="209" width="336.0" height="14" rx="3" fill="#257de0"/>
-<text x="484.0" y="220.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">24</text>
+<rect x="140" y="209" width="268.8" height="14" rx="3" fill="#257de0"/>
+<text x="416.8" y="220.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">24</text>
 <text x="130.0" y="244.0" fill="#1f2328" font-size="12" text-anchor="end" font-weight="normal">Hacker News</text>
-<rect x="140" y="233" width="238.0" height="14" rx="3" fill="#257de0"/>
-<text x="386.0" y="244.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">17</text>
+<rect x="140" y="233" width="224.0" height="14" rx="3" fill="#257de0"/>
+<text x="372.0" y="244.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">20</text>
 </svg>

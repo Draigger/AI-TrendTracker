@@ -1,70 +1,72 @@
 {
-  "date": "2026-12-15",
-  "items": 49,
+  "date": "2026-12-16",
+  "items": 41,
   "summary": {
     "theme": "LLMs, Agents and Evals led today's coverage.",
     "takeaways": [
-      "Hacker News: Ask HN: How do I stop getting dumber",
-      "GitHub Trending: beenuar/AiSOC",
-      "arXiv cs.AI: Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions"
+      "Hacker News: Gemini Decision 2",
+      "GitHub Trending: wshobson/agents",
+      "arXiv cs.AI: Zero-Shot Mission-Level Evaluation for Aerial MLLM Agents"
     ],
     "by": "keywords",
     "model": null
   },
   "top": [
     {
-      "title": "Ask HN: How do I stop getting dumber",
-      "url": "https://news.ycombinator.com/item?id=50906074",
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "source": "Hacker News",
       "topics": [
-        "Agents"
+        "LLMs",
+        "Evals"
       ],
-      "points": 512
+      "points": 499
     },
     {
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
       "source": "Hacker News",
       "topics": [
-        "LLMs"
+        "Open models"
       ],
-      "points": 274
+      "points": 962
     },
     {
-      "title": "beenuar/AiSOC",
-      "url": "https://github.com/beenuar/AiSOC",
+      "title": "wshobson/agents",
+      "url": "https://github.com/wshobson/agents",
       "source": "GitHub Trending",
       "topics": [
         "LLMs",
         "Agents",
-        "Reasoning",
-        "Open models"
-      ],
-      "points": null
-    },
-    {
-      "title": "Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions",
-      "url": "https://arxiv.org/abs/2612.20965",
-      "source": "arXiv cs.AI",
-      "topics": [
         "Evals",
-        "Fine-tuning",
-        "Open models",
-        "Safety",
         "Coding"
       ],
       "points": null
     },
     {
-      "title": "SWE-KERNEL-BENCH: A Live Benchmark for GPU Kernel Generation",
-      "url": "https://arxiv.org/abs/2612.21630",
+      "title": "Zero-Shot Mission-Level Evaluation for Aerial MLLM Agents",
+      "url": "https://arxiv.org/abs/2607.22014",
       "source": "arXiv cs.AI",
       "topics": [
+        "LLMs",
         "Agents",
         "Evals",
-        "Open models",
-        "Coding",
-        "Efficiency"
+        "Reasoning",
+        "Multimodal",
+        "Robotics"
+      ],
+      "points": null
+    },
+    {
+      "title": "Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems",
+      "url": "https://arxiv.org/abs/2612.24283",
+      "source": "arXiv cs.AI",
+      "topics": [
+        "LLMs",
+        "Evals",
+        "Reasoning",
+        "Multimodal",
+        "Robotics"
       ],
       "points": null
     }

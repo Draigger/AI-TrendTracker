@@ -4,22 +4,22 @@
 <img src="assets/banner.svg" alt="AI-TrendTracker: what the AI field published and discussed, every day" width="100%">
 
 <a href="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml"><img alt="Daily digest" src="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml/badge.svg"></a>
-<img alt="updated: 2026-12-15" src="https://img.shields.io/badge/updated-2026--12--15-257de0?style=flat-square">
-<img alt="items tracked: 224" src="https://img.shields.io/badge/items%20tracked-224-00b894?style=flat-square">
-<img alt="days running: 5" src="https://img.shields.io/badge/days%20running-5-f47230?style=flat-square">
+<img alt="updated: 2026-12-16" src="https://img.shields.io/badge/updated-2026--12--16-257de0?style=flat-square">
+<img alt="items tracked: 265" src="https://img.shields.io/badge/items%20tracked-265-00b894?style=flat-square">
+<img alt="days running: 6" src="https://img.shields.io/badge/days%20running-6-f47230?style=flat-square">
 <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-6a4ce2?style=flat-square&logo=python">
 
 </div>
 
 ## Today in AI
 
-<sub>2026-12-15 · 49 new items · [read the full digest](digests/2026/12/2026-12-15.md)</sub>
+<sub>2026-12-16 · 41 new items · [read the full digest](digests/2026/12/2026-12-16.md)</sub>
 
 > **LLMs, Agents and Evals led today's coverage.**
 >
-> - Hacker News: Ask HN: How do I stop getting dumber
-> - GitHub Trending: beenuar/AiSOC
-> - arXiv cs.AI: Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions
+> - Hacker News: Gemini Decision 2
+> - GitHub Trending: wshobson/agents
+> - arXiv cs.AI: Zero-Shot Mission-Level Evaluation for Aerial MLLM Agents
 
 <sub>Keyword summary · add a `GEMINI_API_KEY` secret for AI-written takeaways.</sub>
 
@@ -27,11 +27,11 @@
 
 | # | Item | Source | Topics |
 |:-:|---|---|---|
-| 1 | [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074) | Hacker News · 512 pts | `Agents` |
-| 2 | [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) | Hacker News · 274 pts | `LLMs` |
-| 3 | [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | GitHub Trending | `LLMs` `Agents` `Reasoning` |
-| 4 | [Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions](https://arxiv.org/abs/2612.20965) | arXiv cs.AI | `Evals` `Fine-tuning` `Open models` |
-| 5 | [SWE-KERNEL-BENCH: A Live Benchmark for GPU Kernel Generation](https://arxiv.org/abs/2612.21630) | arXiv cs.AI | `Agents` `Evals` `Open models` |
+| 1 | [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) | Hacker News · 499 pts | `LLMs` `Evals` |
+| 2 | [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) | Hacker News · 962 pts | `Open models` |
+| 3 | [wshobson/agents](https://github.com/wshobson/agents) | GitHub Trending | `LLMs` `Agents` `Evals` |
+| 4 | [Zero-Shot Mission-Level Evaluation for Aerial MLLM Agents](https://arxiv.org/abs/2607.22014) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
+| 5 | [Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems](https://arxiv.org/abs/2612.24283) | arXiv cs.AI | `LLMs` `Evals` `Reasoning` |
 
 ## Trends
 
@@ -45,36 +45,37 @@
   <img alt="Weekly topic heatmap" src="assets/heatmap.svg" width="100%">
 </picture>
 
-<sub>Rising and cooling topics appear once there are two full weeks of data (5 days so far).</sub>
+<sub>Rising and cooling topics appear once there are two full weeks of data (6 days so far).</sub>
 
 <details>
 <summary>Chart data: topic share, last 7 days</summary>
 
-| Topic | Share of 224 items |
+| Topic | Share of 265 items |
 |---|---:|
-| LLMs | 42% |
-| Agents | 41% |
-| Evals | 28% |
-| Efficiency | 21% |
-| Open models | 21% |
-| Safety | 15% |
-| Multimodal | 13% |
-| Fine-tuning | 13% |
-| Coding | 13% |
-| Reasoning | 12% |
-| Robotics | 7% |
-| RAG | 7% |
+| LLMs | 46% |
+| Agents | 42% |
+| Evals | 29% |
+| Efficiency | 23% |
+| Open models | 22% |
+| Fine-tuning | 16% |
+| Multimodal | 14% |
+| Safety | 14% |
+| Reasoning | 13% |
+| Coding | 12% |
+| Robotics | 9% |
+| RAG | 6% |
 
 </details>
 
 ## Most mentioned this week
 
-**Google** `33` · **OpenAI** `32` · **Anthropic** `16` · **Meta** `7` · **Qwen** `7` · **NVIDIA** `7` · **Hugging Face** `6` · **DeepSeek** `6` · **Microsoft** `3` · **Mistral** `1`
+**Google** `37` · **OpenAI** `36` · **Anthropic** `18` · **Meta** `7` · **Qwen** `7` · **NVIDIA** `7` · **DeepSeek** `7` · **Hugging Face** `6` · **Microsoft** `4` · **Mistral** `3`
 
 ## Archive
 
 **Latest weekly roll-up:** [2026-W50](weekly/2026-W50.md)
 
+- [2026-12-16](digests/2026/12/2026-12-16.md)
 - [2026-12-15](digests/2026/12/2026-12-15.md)
 - [2026-12-14](digests/2026/12/2026-12-14.md)
 - [2026-12-13](digests/2026/12/2026-12-13.md)
@@ -84,7 +85,7 @@
 <details>
 <summary>All digests by month</summary>
 
-- [December 2026](digests/2026/12) · 5 digests
+- [December 2026](digests/2026/12) · 6 digests
 
 Weekly roll-ups: [2026-W50](weekly/2026-W50.md)
 
