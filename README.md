@@ -4,22 +4,22 @@
 <img src="assets/banner.svg" alt="AI-TrendTracker: what the AI field published and discussed, every day" width="100%">
 
 <a href="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml"><img alt="Daily digest" src="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml/badge.svg"></a>
-<img alt="updated: 2026-12-16" src="https://img.shields.io/badge/updated-2026--12--16-257de0?style=flat-square">
-<img alt="items tracked: 265" src="https://img.shields.io/badge/items%20tracked-265-00b894?style=flat-square">
-<img alt="days running: 6" src="https://img.shields.io/badge/days%20running-6-f47230?style=flat-square">
+<img alt="updated: 2026-12-17" src="https://img.shields.io/badge/updated-2026--12--17-257de0?style=flat-square">
+<img alt="items tracked: 301" src="https://img.shields.io/badge/items%20tracked-301-00b894?style=flat-square">
+<img alt="days running: 7" src="https://img.shields.io/badge/days%20running-7-f47230?style=flat-square">
 <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-6a4ce2?style=flat-square&logo=python">
 
 </div>
 
 ## Today in AI
 
-<sub>2026-12-16 · 41 new items · [read the full digest](digests/2026/12/2026-12-16.md)</sub>
+<sub>2026-12-17 · 36 new items · [read the full digest](digests/2026/12/2026-12-17.md)</sub>
 
-> **LLMs, Agents and Evals led today's coverage.**
+> **LLMs, Reasoning and Agents led today's coverage.**
 >
-> - Hacker News: Gemini Decision 2
-> - GitHub Trending: wshobson/agents
-> - arXiv cs.AI: Zero-Shot Mission-Level Evaluation for Aerial MLLM Agents
+> - Hacker News: Gemini Titanium
+> - arXiv cs.AI: Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents
+> - arXiv cs.CL: When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding
 
 <sub>Keyword summary · add a `GEMINI_API_KEY` secret for AI-written takeaways.</sub>
 
@@ -27,11 +27,11 @@
 
 | # | Item | Source | Topics |
 |:-:|---|---|---|
-| 1 | [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) | Hacker News · 499 pts | `LLMs` `Evals` |
-| 2 | [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) | Hacker News · 962 pts | `Open models` |
-| 3 | [wshobson/agents](https://github.com/wshobson/agents) | GitHub Trending | `LLMs` `Agents` `Evals` |
-| 4 | [Zero-Shot Mission-Level Evaluation for Aerial MLLM Agents](https://arxiv.org/abs/2607.22014) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
-| 5 | [Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems](https://arxiv.org/abs/2612.24283) | arXiv cs.AI | `LLMs` `Evals` `Reasoning` |
+| 1 | [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) | Hacker News · 709 pts | `LLMs` |
+| 2 | [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky) | Hacker News · 522 pts | `Open models` |
+| 3 | [Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents](https://arxiv.org/abs/2612.25837) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
+| 4 | [Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?](https://arxiv.org/abs/2612.26079) | arXiv cs.AI | `Agents` `Evals` `Reasoning` |
+| 5 | [When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding](https://arxiv.org/abs/2612.25450) | arXiv cs.CL | `LLMs` `RAG` `Evals` |
 
 ## Trends
 
@@ -45,36 +45,37 @@
   <img alt="Weekly topic heatmap" src="assets/heatmap.svg" width="100%">
 </picture>
 
-<sub>Rising and cooling topics appear once there are two full weeks of data (6 days so far).</sub>
+<sub>Rising and cooling topics appear once there are two full weeks of data (7 days so far).</sub>
 
 <details>
 <summary>Chart data: topic share, last 7 days</summary>
 
-| Topic | Share of 265 items |
+| Topic | Share of 301 items |
 |---|---:|
-| LLMs | 46% |
-| Agents | 42% |
-| Evals | 29% |
+| LLMs | 49% |
+| Agents | 41% |
+| Evals | 30% |
 | Efficiency | 23% |
-| Open models | 22% |
-| Fine-tuning | 16% |
-| Multimodal | 14% |
-| Safety | 14% |
-| Reasoning | 13% |
-| Coding | 12% |
-| Robotics | 9% |
-| RAG | 6% |
+| Open models | 21% |
+| Reasoning | 18% |
+| Fine-tuning | 17% |
+| Multimodal | 15% |
+| Safety | 15% |
+| Coding | 13% |
+| Robotics | 10% |
+| RAG | 7% |
 
 </details>
 
 ## Most mentioned this week
 
-**Google** `37` · **OpenAI** `36` · **Anthropic** `18` · **Meta** `7` · **Qwen** `7` · **NVIDIA** `7` · **DeepSeek** `7` · **Hugging Face** `6` · **Microsoft** `4` · **Mistral** `3`
+**OpenAI** `41` · **Google** `39` · **Anthropic** `20` · **Hugging Face** `8` · **NVIDIA** `8` · **DeepSeek** `8` · **Meta** `7` · **Qwen** `7` · **Microsoft** `4` · **Mistral** `3`
 
 ## Archive
 
 **Latest weekly roll-up:** [2026-W50](weekly/2026-W50.md)
 
+- [2026-12-17](digests/2026/12/2026-12-17.md)
 - [2026-12-16](digests/2026/12/2026-12-16.md)
 - [2026-12-15](digests/2026/12/2026-12-15.md)
 - [2026-12-14](digests/2026/12/2026-12-14.md)
@@ -85,7 +86,7 @@
 <details>
 <summary>All digests by month</summary>
 
-- [December 2026](digests/2026/12) · 6 digests
+- [December 2026](digests/2026/12) · 7 digests
 
 Weekly roll-ups: [2026-W50](weekly/2026-W50.md)
 

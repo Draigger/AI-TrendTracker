@@ -1,72 +1,70 @@
 {
-  "date": "2026-12-16",
-  "items": 41,
+  "date": "2026-12-17",
+  "items": 36,
   "summary": {
-    "theme": "LLMs, Agents and Evals led today's coverage.",
+    "theme": "LLMs, Reasoning and Agents led today's coverage.",
     "takeaways": [
-      "Hacker News: Gemini Decision 2",
-      "GitHub Trending: wshobson/agents",
-      "arXiv cs.AI: Zero-Shot Mission-Level Evaluation for Aerial MLLM Agents"
+      "Hacker News: Gemini Titanium",
+      "arXiv cs.AI: Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
+      "arXiv cs.CL: When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding"
     ],
     "by": "keywords",
     "model": null
   },
   "top": [
     {
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "Hacker News",
       "topics": [
-        "LLMs",
-        "Evals"
+        "LLMs"
       ],
-      "points": 499
+      "points": 709
     },
     {
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
       "source": "Hacker News",
       "topics": [
         "Open models"
       ],
-      "points": 962
+      "points": 522
     },
     {
-      "title": "wshobson/agents",
-      "url": "https://github.com/wshobson/agents",
-      "source": "GitHub Trending",
-      "topics": [
-        "LLMs",
-        "Agents",
-        "Evals",
-        "Coding"
-      ],
-      "points": null
-    },
-    {
-      "title": "Zero-Shot Mission-Level Evaluation for Aerial MLLM Agents",
-      "url": "https://arxiv.org/abs/2607.22014",
+      "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
+      "url": "https://arxiv.org/abs/2612.25837",
       "source": "arXiv cs.AI",
       "topics": [
         "LLMs",
         "Agents",
         "Evals",
         "Reasoning",
-        "Multimodal",
         "Robotics"
       ],
       "points": null
     },
     {
-      "title": "Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems",
-      "url": "https://arxiv.org/abs/2612.24283",
+      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+      "url": "https://arxiv.org/abs/2612.26079",
       "source": "arXiv cs.AI",
       "topics": [
-        "LLMs",
+        "Agents",
         "Evals",
         "Reasoning",
-        "Multimodal",
+        "Coding",
         "Robotics"
+      ],
+      "points": null
+    },
+    {
+      "title": "When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding",
+      "url": "https://arxiv.org/abs/2612.25450",
+      "source": "arXiv cs.CL",
+      "topics": [
+        "LLMs",
+        "RAG",
+        "Evals",
+        "Open models"
       ],
       "points": null
     }
