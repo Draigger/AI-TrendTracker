@@ -1,69 +1,69 @@
 {
-  "date": "2026-12-17",
-  "items": 36,
+  "date": "2026-12-18",
+  "items": 43,
   "summary": {
-    "theme": "LLMs, Reasoning and Agents led today's coverage.",
+    "theme": "LLMs, Agents and Efficiency led today's coverage.",
     "takeaways": [
-      "Hacker News: Gemini Titanium",
-      "arXiv cs.AI: Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
-      "arXiv cs.CL: When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding"
+      "Hacker News: Mistral 5 Nano and Flash",
+      "arXiv cs.AI: Decision-Process Cards: Rethinking How RL Claims Are Reported",
+      "arXiv cs.CL: Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs"
     ],
     "by": "keywords",
     "model": null
   },
   "top": [
     {
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Hacker News",
-      "topics": [
-        "LLMs"
-      ],
-      "points": 709
-    },
-    {
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
       "source": "Hacker News",
       "topics": [
         "Open models"
       ],
-      "points": 522
+      "points": 1346
     },
     {
-      "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
-      "url": "https://arxiv.org/abs/2612.25837",
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Hacker News",
+      "topics": [
+        "LLMs"
+      ],
+      "points": 587
+    },
+    {
+      "title": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
+      "url": "https://arxiv.org/abs/2612.27947",
       "source": "arXiv cs.AI",
       "topics": [
         "LLMs",
         "Agents",
-        "Evals",
         "Reasoning",
-        "Robotics"
+        "Fine-tuning",
+        "Efficiency"
       ],
       "points": null
     },
     {
-      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
-      "url": "https://arxiv.org/abs/2612.26079",
+      "title": "In STeP: Speculative Tensor Parallelism for Concurrent Heterogeneous Inference of LLMs",
+      "url": "https://arxiv.org/abs/2612.27245",
       "source": "arXiv cs.AI",
       "topics": [
-        "Agents",
-        "Evals",
+        "LLMs",
         "Reasoning",
+        "Open models",
         "Coding",
-        "Robotics"
+        "Efficiency"
       ],
       "points": null
     },
     {
-      "title": "When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding",
-      "url": "https://arxiv.org/abs/2612.25450",
+      "title": "Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs",
+      "url": "https://arxiv.org/abs/2612.27474",
       "source": "arXiv cs.CL",
       "topics": [
         "LLMs",
-        "RAG",
-        "Evals",
+        "Agents",
+        "Reasoning",
         "Open models"
       ],
       "points": null
