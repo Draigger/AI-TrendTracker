@@ -4,22 +4,22 @@
 <img src="assets/banner.svg" alt="AI-TrendTracker: what the AI field published and discussed, every day" width="100%">
 
 <a href="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml"><img alt="Daily digest" src="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml/badge.svg"></a>
-<img alt="updated: 2026-12-18" src="https://img.shields.io/badge/updated-2026--12--18-257de0?style=flat-square">
-<img alt="items tracked: 344" src="https://img.shields.io/badge/items%20tracked-344-00b894?style=flat-square">
-<img alt="days running: 8" src="https://img.shields.io/badge/days%20running-8-f47230?style=flat-square">
+<img alt="updated: 2026-12-19" src="https://img.shields.io/badge/updated-2026--12--19-257de0?style=flat-square">
+<img alt="items tracked: 361" src="https://img.shields.io/badge/items%20tracked-361-00b894?style=flat-square">
+<img alt="days running: 9" src="https://img.shields.io/badge/days%20running-9-f47230?style=flat-square">
 <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-6a4ce2?style=flat-square&logo=python">
 
 </div>
 
 ## Today in AI
 
-<sub>2026-12-18 · 43 new items · [read the full digest](digests/2026/12/2026-12-18.md)</sub>
+<sub>2026-12-19 · 17 new items · [read the full digest](digests/2026/12/2026-12-19.md)</sub>
 
-> **LLMs, Agents and Efficiency led today's coverage.**
+> **Agents, LLMs and Open models led today's coverage.**
 >
-> - Hacker News: Mistral 5 Nano and Flash
-> - arXiv cs.AI: Decision-Process Cards: Rethinking How RL Claims Are Reported
-> - arXiv cs.CL: Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs
+> - Hacker News: Gemini Helium
+> - Hugging Face Blog: The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level
+> - GitHub Trending: digitalsamba/agent-video-toolkit
 
 <sub>Keyword summary · add a `GEMINI_API_KEY` secret for AI-written takeaways.</sub>
 
@@ -27,11 +27,11 @@
 
 | # | Item | Source | Topics |
 |:-:|---|---|---|
-| 1 | [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) | Hacker News · 1346 pts | `Open models` |
-| 2 | [Claude Conjectures](https://www.anthropic.com/conjectures) | Hacker News · 587 pts | `LLMs` |
-| 3 | [Decision-Process Cards: Rethinking How RL Claims Are Reported](https://arxiv.org/abs/2612.27947) | arXiv cs.AI | `LLMs` `Agents` `Reasoning` |
-| 4 | [In STeP: Speculative Tensor Parallelism for Concurrent Heterogeneous Inference of LLMs](https://arxiv.org/abs/2612.27245) | arXiv cs.AI | `LLMs` `Reasoning` `Open models` |
-| 5 | [Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs](https://arxiv.org/abs/2612.27474) | arXiv cs.CL | `LLMs` `Agents` `Reasoning` |
+| 1 | [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) | Hacker News · 680 pts | `LLMs` |
+| 2 | [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) | Hacker News · 438 pts | `LLMs` |
+| 3 | [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters) | Hugging Face Blog | `Agents` `Reasoning` `Fine-tuning` |
+| 4 | [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) | GitHub Trending | `LLMs` `Agents` `Open models` |
+| 5 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | GitHub Trending | `LLMs` `Agents` `Coding` |
 
 ## Trends
 
@@ -51,9 +51,9 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Reasoning | 22% | +14.5 pts |
-| Multimodal | 17% | +9.2 pts |
-| Efficiency | 26% | +7.3 pts |
+| Reasoning | 24% | +17.0 pts |
+| LLMs | 54% | +13.3 pts |
+| Efficiency | 27% | +12.4 pts |
 
 </td><td valign="top">
 
@@ -61,52 +61,51 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Evals | 28% | -5.9 pts |
-| Safety | 13% | -5.2 pts |
-| Open models | 21% | -3.8 pts |
+| Safety | 12% | -5.2 pts |
+| Agents | 39% | -4.9 pts |
 
 </td></tr></table>
 
 <details>
 <summary>Chart data: topic share, last 7 days</summary>
 
-| Topic | Share of 279 items |
+| Topic | Share of 257 items |
 |---|---:|
-| LLMs | 52% |
-| Agents | 41% |
+| LLMs | 54% |
+| Agents | 39% |
 | Evals | 28% |
-| Efficiency | 26% |
-| Reasoning | 22% |
-| Open models | 21% |
-| Fine-tuning | 19% |
-| Multimodal | 17% |
-| Coding | 14% |
-| Safety | 13% |
+| Efficiency | 27% |
+| Reasoning | 24% |
+| Open models | 22% |
+| Fine-tuning | 21% |
+| Multimodal | 18% |
+| Coding | 15% |
+| Safety | 12% |
 | Robotics | 10% |
-| RAG | 6% |
+| RAG | 7% |
 
 </details>
 
 ## Most mentioned this week
 
-**OpenAI** `34` · **Google** `32` · **Anthropic** `16` · **NVIDIA** `8` · **Hugging Face** `7` · **Qwen** `6` · **DeepSeek** `6` · **Meta** `5` · **Microsoft** `4` · **Mistral** `4`
+**OpenAI** `35` · **Google** `29` · **Anthropic** `16` · **NVIDIA** `8` · **Hugging Face** `6` · **DeepSeek** `6` · **Meta** `5` · **Microsoft** `5` · **Mistral** `5` · **Qwen** `5`
 
 ## Archive
 
 **Latest weekly roll-up:** [2026-W50](weekly/2026-W50.md)
 
+- [2026-12-19](digests/2026/12/2026-12-19.md)
 - [2026-12-18](digests/2026/12/2026-12-18.md)
 - [2026-12-17](digests/2026/12/2026-12-17.md)
 - [2026-12-16](digests/2026/12/2026-12-16.md)
 - [2026-12-15](digests/2026/12/2026-12-15.md)
 - [2026-12-14](digests/2026/12/2026-12-14.md)
 - [2026-12-13](digests/2026/12/2026-12-13.md)
-- [2026-12-12](digests/2026/12/2026-12-12.md)
 
 <details>
 <summary>All digests by month</summary>
 
-- [December 2026](digests/2026/12) · 8 digests
+- [December 2026](digests/2026/12) · 9 digests
 
 Weekly roll-ups: [2026-W50](weekly/2026-W50.md)
 

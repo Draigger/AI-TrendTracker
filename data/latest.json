@@ -1,70 +1,67 @@
 {
-  "date": "2026-12-18",
-  "items": 43,
+  "date": "2026-12-19",
+  "items": 17,
   "summary": {
-    "theme": "LLMs, Agents and Efficiency led today's coverage.",
+    "theme": "Agents, LLMs and Open models led today's coverage.",
     "takeaways": [
-      "Hacker News: Mistral 5 Nano and Flash",
-      "arXiv cs.AI: Decision-Process Cards: Rethinking How RL Claims Are Reported",
-      "arXiv cs.CL: Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs"
+      "Hacker News: Gemini Helium",
+      "Hugging Face Blog: The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "GitHub Trending: digitalsamba/agent-video-toolkit"
     ],
     "by": "keywords",
     "model": null
   },
   "top": [
     {
-      "title": "Mistral 5 Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "source": "Hacker News",
-      "topics": [
-        "Open models"
-      ],
-      "points": 1346
-    },
-    {
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "source": "Hacker News",
       "topics": [
         "LLMs"
       ],
-      "points": 587
+      "points": 680
     },
     {
-      "title": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
-      "url": "https://arxiv.org/abs/2612.27947",
-      "source": "arXiv cs.AI",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "source": "Hacker News",
       "topics": [
-        "LLMs",
+        "LLMs"
+      ],
+      "points": 438
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face Blog",
+      "topics": [
         "Agents",
         "Reasoning",
         "Fine-tuning",
-        "Efficiency"
+        "Coding"
       ],
       "points": null
     },
     {
-      "title": "In STeP: Speculative Tensor Parallelism for Concurrent Heterogeneous Inference of LLMs",
-      "url": "https://arxiv.org/abs/2612.27245",
-      "source": "arXiv cs.AI",
-      "topics": [
-        "LLMs",
-        "Reasoning",
-        "Open models",
-        "Coding",
-        "Efficiency"
-      ],
-      "points": null
-    },
-    {
-      "title": "Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs",
-      "url": "https://arxiv.org/abs/2612.27474",
-      "source": "arXiv cs.CL",
+      "title": "digitalsamba/agent-video-toolkit",
+      "url": "https://github.com/digitalsamba/agent-video-toolkit",
+      "source": "GitHub Trending",
       "topics": [
         "LLMs",
         "Agents",
-        "Reasoning",
-        "Open models"
+        "Open models",
+        "Coding"
+      ],
+      "points": null
+    },
+    {
+      "title": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "source": "GitHub Trending",
+      "topics": [
+        "LLMs",
+        "Agents",
+        "Coding"
       ],
       "points": null
     }

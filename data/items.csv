@@ -343,3 +343,20 @@ date,source,title,url,topics,entities,score,points
 2026-12-18,Google AI Blog,Introducing EmbeddingGemma for Biomedicine,https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/,RAG;Multimodal,,2.8,
 2026-12-18,Google AI Blog,Try the new Google Finance app on iOS for real-time market data and instant insights.,https://blog.google/products-and-platforms/products/search/google-finance-ios-app/,,Google,1.8,
 2026-12-18,Google AI Blog,What artists taught us about creative tools in 2026,https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/,,,1.8,
+2026-12-19,Hugging Face Blog,The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level,https://huggingface.co/blog/qwen4-harness-adapters,Agents;Reasoning;Fine-tuning;Coding,,3.5,
+2026-12-19,Hacker News,Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B),https://github.com/V3sr/chonk.cpp,Open models,Mistral,4.0,295
+2026-12-19,Hacker News,Gemini Helium,https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/,LLMs,Google,4.49,680
+2026-12-19,Hacker News,GPT‑Live‑1.2 with full-duplex video,https://openai.com/index/introducing-gpt-live-1-2/,LLMs,OpenAI,4.22,438
+2026-12-19,Hacker News,Run Gemma 4 faster on desktop with new LiteRT accelerators,https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/,Open models,Google,3.78,206
+2026-12-19,GitHub Trending,digitalsamba/agent-video-toolkit,https://github.com/digitalsamba/agent-video-toolkit,LLMs;Agents;Open models;Coding,OpenAI;Anthropic,3.2,
+2026-12-19,GitHub Trending,0x4m4/hexstrike-ai,https://github.com/0x4m4/hexstrike-ai,LLMs;Agents;Coding,Anthropic;Microsoft,2.7,
+2026-12-19,GitHub Trending,langgenius/dify,https://github.com/langgenius/dify,Agents;RAG;Open models,,2.7,
+2026-12-19,GitHub Trending,BerriAI/litellm,https://github.com/BerriAI/litellm,LLMs;Open models,OpenAI;Anthropic;NVIDIA,2.2,
+2026-12-19,GitHub Trending,NVIDIA/physicsnemo,https://github.com/NVIDIA/physicsnemo,Open models,NVIDIA,1.7,
+2026-12-19,GitHub Trending,HKUDS/Vibe-Trading,https://github.com/HKUDS/Vibe-Trading,Agents,,1.7,
+2026-12-19,OpenAI News,Staying in the loop: Measuring human oversight of agent-mediated AI research,https://openai.com/index/human-oversight-of-ai-research,Agents,OpenAI,2.5,
+2026-12-19,OpenAI News,How we built Intelligent UI in ChatGPT,https://openai.com/index/how-we-built-intelligent-ui,,OpenAI,2.0,
+2026-12-19,OpenAI News,Introducing GPT-Live-1.2 with full-duplex video,https://openai.com/index/introducing-gpt-live-1-2,LLMs,OpenAI,2.5,
+2026-12-19,OpenAI News,"How a small wealth firm puts ChatGPT, Codex, and dots to work",https://openai.com/business/customer-stories/abundance-wealth-counselors,,OpenAI,2.0,
+2026-12-19,OpenAI News,Qodo reviews code 1.5x as fast with 50% fewer tokens,https://openai.com/business/customer-stories/qodo,LLMs,OpenAI,2.5,
+2026-12-19,Google AI Blog,Google’s 2026 year in review: Research breakthroughs for the agentic era,https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/,Agents,Google,2.3,
