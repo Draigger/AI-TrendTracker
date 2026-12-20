@@ -360,3 +360,15 @@ date,source,title,url,topics,entities,score,points
 2026-12-19,OpenAI News,"How a small wealth firm puts ChatGPT, Codex, and dots to work",https://openai.com/business/customer-stories/abundance-wealth-counselors,,OpenAI,2.0,
 2026-12-19,OpenAI News,Qodo reviews code 1.5x as fast with 50% fewer tokens,https://openai.com/business/customer-stories/qodo,LLMs,OpenAI,2.5,
 2026-12-19,Google AI Blog,Google’s 2026 year in review: Research breakthroughs for the agentic era,https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/,Agents,Google,2.3,
+2026-12-20,Hacker News,Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s,https://compute.cheap/models/deepseek-v4-1-flash,Open models,DeepSeek,4.14,376
+2026-12-20,Hacker News,Don't pay Claude API rates,https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html,LLMs,Anthropic,4.45,750
+2026-12-20,Hacker News,Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code,https://news.ycombinator.com/item?id=50968353,LLMs,OpenAI;Anthropic,4.68,1446
+2026-12-20,Hacker News,MIT + NO CLAUDE License (MITNC-1.0),https://github.com/the-shop/mitnc,LLMs,Anthropic,4.76,1891
+2026-12-20,GitHub Trending,sickn33/agentic-awesome-skills,https://github.com/sickn33/agentic-awesome-skills,LLMs;Agents;Coding,OpenAI;Anthropic;Google,2.7,
+2026-12-20,GitHub Trending,openbq-org/OpenBB,https://github.com/openbq-org/OpenBB,Agents;Open models;Coding,,2.7,
+2026-12-20,GitHub Trending,Anil-matcha/open-skydive,https://github.com/Anil-matcha/open-skydive,LLMs;Agents;Open models,OpenAI;Anthropic;Google;DeepSeek,2.7,
+2026-12-20,GitHub Trending,FlashML-org/FreeToken,https://github.com/FlashML-org/FreeToken,Open models;Efficiency,,2.2,
+2026-12-20,GitHub Trending,ahujasid/mcp-for-blender,https://github.com/ahujasid/mcp-for-blender,LLMs;Agents,,2.2,
+2026-12-20,GitHub Trending,p-e-w/heretic,https://github.com/p-e-w/heretic,LLMs,,1.7,
+2026-12-20,OpenAI News,Market beyond your means,https://openai.com/index/market-beyond-your-means,,OpenAI,2.0,
+2026-12-20,OpenAI News,From better models to faster inference with Etched,https://openai.com/index/faster-inference-with-etched,Efficiency,OpenAI,2.5,

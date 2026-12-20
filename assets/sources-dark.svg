@@ -8,20 +8,20 @@
 <rect x="140" y="89" width="480.0" height="14" rx="3" fill="#338ced"/>
 <text x="628.0" y="100.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">60</text>
 <text x="130.0" y="124.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">GitHub Trending</text>
-<rect x="140" y="113" width="432.0" height="14" rx="3" fill="#338ced"/>
-<text x="580.0" y="124.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">54</text>
+<rect x="140" y="113" width="480.0" height="14" rx="3" fill="#338ced"/>
+<text x="628.0" y="124.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">60</text>
 <text x="130.0" y="148.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">arXiv cs.LG</text>
 <rect x="140" y="137" width="384.0" height="14" rx="3" fill="#338ced"/>
 <text x="532.0" y="148.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">48</text>
 <text x="130.0" y="172.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">OpenAI News</text>
-<rect x="140" y="161" width="296.0" height="14" rx="3" fill="#338ced"/>
-<text x="444.0" y="172.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">37</text>
-<text x="130.0" y="196.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Hugging Face Blog</text>
-<rect x="140" y="185" width="264.0" height="14" rx="3" fill="#338ced"/>
-<text x="412.0" y="196.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">33</text>
-<text x="130.0" y="220.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Hacker News</text>
-<rect x="140" y="209" width="248.0" height="14" rx="3" fill="#338ced"/>
-<text x="396.0" y="220.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">31</text>
+<rect x="140" y="161" width="312.0" height="14" rx="3" fill="#338ced"/>
+<text x="460.0" y="172.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">39</text>
+<text x="130.0" y="196.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Hacker News</text>
+<rect x="140" y="185" width="280.0" height="14" rx="3" fill="#338ced"/>
+<text x="428.0" y="196.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">35</text>
+<text x="130.0" y="220.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Hugging Face Blog</text>
+<rect x="140" y="209" width="264.0" height="14" rx="3" fill="#338ced"/>
+<text x="412.0" y="220.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">33</text>
 <text x="130.0" y="244.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Google AI Blog</text>
 <rect x="140" y="233" width="224.0" height="14" rx="3" fill="#338ced"/>
 <text x="372.0" y="244.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">28</text>

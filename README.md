@@ -4,34 +4,34 @@
 <img src="assets/banner.svg" alt="AI-TrendTracker: what the AI field published and discussed, every day" width="100%">
 
 <a href="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml"><img alt="Daily digest" src="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml/badge.svg"></a>
-<img alt="updated: 2026-12-19" src="https://img.shields.io/badge/updated-2026--12--19-257de0?style=flat-square">
-<img alt="items tracked: 361" src="https://img.shields.io/badge/items%20tracked-361-00b894?style=flat-square">
-<img alt="days running: 9" src="https://img.shields.io/badge/days%20running-9-f47230?style=flat-square">
+<img alt="updated: 2026-12-20" src="https://img.shields.io/badge/updated-2026--12--20-257de0?style=flat-square">
+<img alt="items tracked: 373" src="https://img.shields.io/badge/items%20tracked-373-00b894?style=flat-square">
+<img alt="days running: 10" src="https://img.shields.io/badge/days%20running-10-f47230?style=flat-square">
 <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-6a4ce2?style=flat-square&logo=python">
 
 </div>
 
 ## Today in AI
 
-<sub>2026-12-19 · 17 new items · [read the full digest](digests/2026/12/2026-12-19.md)</sub>
+<sub>2026-12-20 · 12 new items · [read the full digest](digests/2026/12/2026-12-20.md)</sub>
 
-> **Agents, LLMs and Open models led today's coverage.**
+> **Developers are focusing on open-source agent tooling, alternative inference serving, and licensing restrictions around frontier models like Claude.**
 >
-> - Hacker News: Gemini Helium
-> - Hugging Face Blog: The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level
-> - GitHub Trending: digitalsamba/agent-video-toolkit
+> - Developers introduced the MITNC-1.0 license prohibiting Claude training, amid reports of Anthropic Claude Opus 5.5 refusing biology-related coding tasks.
+> - OpenAI models accelerated inference on Etched chips, optimizing a Kimi-K3 kernel in 28 hours to reach 97 percent of peak performance.
+> - FlashML released FreeToken for running large models locally, while providers deployed DeepSeek v4.1 Flash reaching 812 tokens per second.
 
-<sub>Keyword summary · add a `GEMINI_API_KEY` secret for AI-written takeaways.</sub>
+<sub>Summary written by Gemini from today's top-ranked items.</sub>
 
 ### Top 5 today
 
 | # | Item | Source | Topics |
 |:-:|---|---|---|
-| 1 | [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) | Hacker News · 680 pts | `LLMs` |
-| 2 | [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) | Hacker News · 438 pts | `LLMs` |
-| 3 | [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters) | Hugging Face Blog | `Agents` `Reasoning` `Fine-tuning` |
-| 4 | [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) | GitHub Trending | `LLMs` `Agents` `Open models` |
-| 5 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | GitHub Trending | `LLMs` `Agents` `Coding` |
+| 1 | [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) | Hacker News · 1891 pts | `LLMs` |
+| 2 | [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) | Hacker News · 1446 pts | `LLMs` |
+| 3 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | GitHub Trending | `LLMs` `Agents` `Coding` |
+| 4 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | GitHub Trending | `Agents` `Open models` `Coding` |
+| 5 | [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched) | OpenAI News | `Efficiency` |
 
 ## Trends
 
@@ -51,9 +51,9 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Reasoning | 24% | +17.0 pts |
-| LLMs | 54% | +13.3 pts |
-| Efficiency | 27% | +12.4 pts |
+| LLMs | 57% | +20.1 pts |
+| Reasoning | 24% | +17.8 pts |
+| Efficiency | 28% | +15.4 pts |
 
 </td><td valign="top">
 
@@ -61,51 +61,50 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Safety | 12% | -5.2 pts |
-| Agents | 39% | -4.9 pts |
+| Safety | 12% | -1.9 pts |
 
 </td></tr></table>
 
 <details>
 <summary>Chart data: topic share, last 7 days</summary>
 
-| Topic | Share of 257 items |
+| Topic | Share of 248 items |
 |---|---:|
-| LLMs | 54% |
-| Agents | 39% |
-| Evals | 28% |
-| Efficiency | 27% |
+| LLMs | 57% |
+| Agents | 41% |
+| Evals | 29% |
+| Efficiency | 28% |
 | Reasoning | 24% |
-| Open models | 22% |
+| Open models | 23% |
 | Fine-tuning | 21% |
-| Multimodal | 18% |
-| Coding | 15% |
+| Multimodal | 17% |
+| Coding | 16% |
 | Safety | 12% |
 | Robotics | 10% |
-| RAG | 7% |
+| RAG | 6% |
 
 </details>
 
 ## Most mentioned this week
 
-**OpenAI** `35` · **Google** `29` · **Anthropic** `16` · **NVIDIA** `8` · **Hugging Face** `6` · **DeepSeek** `6` · **Meta** `5` · **Microsoft** `5` · **Mistral** `5` · **Qwen** `5`
+**OpenAI** `34` · **Google** `26` · **Anthropic** `20` · **NVIDIA** `8` · **DeepSeek** `8` · **Meta** `5` · **Microsoft** `5` · **Mistral** `5` · **Qwen** `5` · **Hugging Face** `3`
 
 ## Archive
 
 **Latest weekly roll-up:** [2026-W50](weekly/2026-W50.md)
 
+- [2026-12-20](digests/2026/12/2026-12-20.md)
 - [2026-12-19](digests/2026/12/2026-12-19.md)
 - [2026-12-18](digests/2026/12/2026-12-18.md)
 - [2026-12-17](digests/2026/12/2026-12-17.md)
 - [2026-12-16](digests/2026/12/2026-12-16.md)
 - [2026-12-15](digests/2026/12/2026-12-15.md)
 - [2026-12-14](digests/2026/12/2026-12-14.md)
-- [2026-12-13](digests/2026/12/2026-12-13.md)
 
 <details>
 <summary>All digests by month</summary>
 
-- [December 2026](digests/2026/12) · 9 digests
+- [December 2026](digests/2026/12) · 10 digests
 
 Weekly roll-ups: [2026-W50](weekly/2026-W50.md)
 
