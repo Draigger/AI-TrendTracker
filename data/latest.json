@@ -1,63 +1,71 @@
 {
-  "date": "2026-12-20",
-  "items": 12,
+  "date": "2026-12-21",
+  "items": 36,
   "summary": {
-    "theme": "Developers are focusing on open-source agent tooling, alternative inference serving, and licensing restrictions around frontier models like Claude.",
+    "theme": "Agents, LLMs and Open models led today's coverage.",
     "takeaways": [
-      "Developers introduced the MITNC-1.0 license prohibiting Claude training, amid reports of Anthropic Claude Opus 5.5 refusing biology-related coding tasks.",
-      "OpenAI models accelerated inference on Etched chips, optimizing a Kimi-K3 kernel in 28 hours to reach 97 percent of peak performance.",
-      "FlashML released FreeToken for running large models locally, while providers deployed DeepSeek v4.1 Flash reaching 812 tokens per second."
+      "Hacker News: Block Anthropic traffic from your websites",
+      "arXiv cs.AI: Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+      "arXiv cs.CL: Edit-Induced Dependency Mismatch: Propagation Omissions, Recovery, and Evaluation Blind Spots in Coding Agents"
     ],
-    "by": "gemini",
-    "model": "gemini-3.6-flash"
+    "by": "keywords",
+    "model": null
   },
   "top": [
     {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://github.com/the-shop/mitnc",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source": "Hacker News",
+      "topics": [
+        "Robotics"
+      ],
+      "points": 1567
+    },
+    {
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
       "source": "Hacker News",
       "topics": [
         "LLMs"
       ],
-      "points": 1891
+      "points": 779
     },
     {
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "source": "Hacker News",
+      "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+      "url": "https://arxiv.org/abs/2612.31265",
+      "source": "arXiv cs.AI",
       "topics": [
-        "LLMs"
-      ],
-      "points": 1446
-    },
-    {
-      "title": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "source": "GitHub Trending",
-      "topics": [
-        "LLMs",
         "Agents",
-        "Coding"
+        "Evals",
+        "Open models",
+        "Coding",
+        "Efficiency"
       ],
       "points": null
     },
     {
-      "title": "openbq-org/OpenBB",
-      "url": "https://github.com/openbq-org/OpenBB",
-      "source": "GitHub Trending",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "url": "https://arxiv.org/abs/2612.31345",
+      "source": "arXiv cs.AI",
       "topics": [
         "Agents",
+        "Multimodal",
+        "Fine-tuning",
+        "Open models",
+        "Robotics"
+      ],
+      "points": null
+    },
+    {
+      "title": "Edit-Induced Dependency Mismatch: Propagation Omissions, Recovery, and Evaluation Blind Spots in Coding Agents",
+      "url": "https://arxiv.org/abs/2611.29242",
+      "source": "arXiv cs.CL",
+      "topics": [
+        "Agents",
+        "Evals",
+        "Reasoning",
         "Open models",
         "Coding"
-      ],
-      "points": null
-    },
-    {
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "source": "OpenAI News",
-      "topics": [
-        "Efficiency"
       ],
       "points": null
     }

@@ -4,34 +4,34 @@
 <img src="assets/banner.svg" alt="AI-TrendTracker: what the AI field published and discussed, every day" width="100%">
 
 <a href="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml"><img alt="Daily digest" src="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml/badge.svg"></a>
-<img alt="updated: 2026-12-20" src="https://img.shields.io/badge/updated-2026--12--20-257de0?style=flat-square">
-<img alt="items tracked: 373" src="https://img.shields.io/badge/items%20tracked-373-00b894?style=flat-square">
-<img alt="days running: 10" src="https://img.shields.io/badge/days%20running-10-f47230?style=flat-square">
+<img alt="updated: 2026-12-21" src="https://img.shields.io/badge/updated-2026--12--21-257de0?style=flat-square">
+<img alt="items tracked: 409" src="https://img.shields.io/badge/items%20tracked-409-00b894?style=flat-square">
+<img alt="days running: 11" src="https://img.shields.io/badge/days%20running-11-f47230?style=flat-square">
 <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-6a4ce2?style=flat-square&logo=python">
 
 </div>
 
 ## Today in AI
 
-<sub>2026-12-20 · 12 new items · [read the full digest](digests/2026/12/2026-12-20.md)</sub>
+<sub>2026-12-21 · 36 new items · [read the full digest](digests/2026/12/2026-12-21.md)</sub>
 
-> **Developers are focusing on open-source agent tooling, alternative inference serving, and licensing restrictions around frontier models like Claude.**
+> **Agents, LLMs and Open models led today's coverage.**
 >
-> - Developers introduced the MITNC-1.0 license prohibiting Claude training, amid reports of Anthropic Claude Opus 5.5 refusing biology-related coding tasks.
-> - OpenAI models accelerated inference on Etched chips, optimizing a Kimi-K3 kernel in 28 hours to reach 97 percent of peak performance.
-> - FlashML released FreeToken for running large models locally, while providers deployed DeepSeek v4.1 Flash reaching 812 tokens per second.
+> - Hacker News: Block Anthropic traffic from your websites
+> - arXiv cs.AI: Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?
+> - arXiv cs.CL: Edit-Induced Dependency Mismatch: Propagation Omissions, Recovery, and Evaluation Blind Spots in Coding Agents
 
-<sub>Summary written by Gemini from today's top-ranked items.</sub>
+<sub>Keyword summary · add a `GEMINI_API_KEY` secret for AI-written takeaways.</sub>
 
 ### Top 5 today
 
 | # | Item | Source | Topics |
 |:-:|---|---|---|
-| 1 | [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) | Hacker News · 1891 pts | `LLMs` |
-| 2 | [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) | Hacker News · 1446 pts | `LLMs` |
-| 3 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | GitHub Trending | `LLMs` `Agents` `Coding` |
-| 4 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | GitHub Trending | `Agents` `Open models` `Coding` |
-| 5 | [From better models to faster inference with Etched](https://openai.com/index/faster-inference-with-etched) | OpenAI News | `Efficiency` |
+| 1 | [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) | Hacker News · 1567 pts | `Robotics` |
+| 2 | [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) | Hacker News · 779 pts | `LLMs` |
+| 3 | [Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?](https://arxiv.org/abs/2612.31265) | arXiv cs.AI | `Agents` `Evals` `Open models` |
+| 4 | [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://arxiv.org/abs/2612.31345) | arXiv cs.AI | `Agents` `Multimodal` `Fine-tuning` |
+| 5 | [Edit-Induced Dependency Mismatch: Propagation Omissions, Recovery, and Evaluation Blind Spots in Coding Agents](https://arxiv.org/abs/2611.29242) | arXiv cs.CL | `Agents` `Evals` `Reasoning` |
 
 ## Trends
 
@@ -51,9 +51,9 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| LLMs | 57% | +20.1 pts |
-| Reasoning | 24% | +17.8 pts |
-| Efficiency | 28% | +15.4 pts |
+| LLMs | 58% | +19.3 pts |
+| Reasoning | 28% | +19.2 pts |
+| Fine-tuning | 22% | +9.2 pts |
 
 </td><td valign="top">
 
@@ -61,52 +61,53 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Safety | 12% | -1.9 pts |
+| RAG | 5% | -1.7 pts |
+| Safety | 14% | -0.6 pts |
 
 </td></tr></table>
 
 <details>
 <summary>Chart data: topic share, last 7 days</summary>
 
-| Topic | Share of 248 items |
+| Topic | Share of 234 items |
 |---|---:|
-| LLMs | 57% |
-| Agents | 41% |
+| LLMs | 58% |
+| Agents | 43% |
 | Evals | 29% |
-| Efficiency | 28% |
-| Reasoning | 24% |
-| Open models | 23% |
-| Fine-tuning | 21% |
-| Multimodal | 17% |
-| Coding | 16% |
-| Safety | 12% |
-| Robotics | 10% |
-| RAG | 6% |
+| Reasoning | 28% |
+| Open models | 26% |
+| Efficiency | 25% |
+| Fine-tuning | 22% |
+| Multimodal | 18% |
+| Coding | 17% |
+| Safety | 14% |
+| Robotics | 11% |
+| RAG | 5% |
 
 </details>
 
 ## Most mentioned this week
 
-**OpenAI** `34` · **Google** `26` · **Anthropic** `20` · **NVIDIA** `8` · **DeepSeek** `8` · **Meta** `5` · **Microsoft** `5` · **Mistral** `5` · **Qwen** `5` · **Hugging Face** `3`
+**OpenAI** `31` · **Google** `22` · **Anthropic** `22` · **DeepSeek** `10` · **NVIDIA** `6` · **Mistral** `6` · **Qwen** `5` · **Meta** `3` · **Microsoft** `3` · **Hugging Face** `3` · **xAI** `1`
 
 ## Archive
 
-**Latest weekly roll-up:** [2026-W50](weekly/2026-W50.md)
+**Latest weekly roll-up:** [2026-W51](weekly/2026-W51.md)
 
+- [2026-12-21](digests/2026/12/2026-12-21.md)
 - [2026-12-20](digests/2026/12/2026-12-20.md)
 - [2026-12-19](digests/2026/12/2026-12-19.md)
 - [2026-12-18](digests/2026/12/2026-12-18.md)
 - [2026-12-17](digests/2026/12/2026-12-17.md)
 - [2026-12-16](digests/2026/12/2026-12-16.md)
 - [2026-12-15](digests/2026/12/2026-12-15.md)
-- [2026-12-14](digests/2026/12/2026-12-14.md)
 
 <details>
 <summary>All digests by month</summary>
 
-- [December 2026](digests/2026/12) · 10 digests
+- [December 2026](digests/2026/12) · 11 digests
 
-Weekly roll-ups: [2026-W50](weekly/2026-W50.md)
+Weekly roll-ups: [2026-W51](weekly/2026-W51.md) · [2026-W50](weekly/2026-W50.md)
 
 </details>
 
