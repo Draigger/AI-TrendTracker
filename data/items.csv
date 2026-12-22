@@ -408,3 +408,28 @@ date,source,title,url,topics,entities,score,points
 2026-12-21,GitHub Trending,kalil0321/reverse-api-engineer,https://github.com/kalil0321/reverse-api-engineer,LLMs;Agents,OpenAI;Anthropic,2.2,
 2026-12-21,GitHub Trending,livekit/agents,https://github.com/livekit/agents,LLMs;Agents,,2.2,
 2026-12-21,GitHub Trending,shy3130/tick-stock-panel,https://github.com/shy3130/tick-stock-panel,LLMs;Open models,OpenAI;Anthropic;Google;DeepSeek;xAI,2.2,
+2026-12-22,Hugging Face Blog,Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters,https://huggingface.co/blog/LiquidAI/lfm3-dflash2,,,1.5,
+2026-12-22,Hugging Face Blog,From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano,https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck,Agents,,2.0,
+2026-12-22,Hacker News,Ask HN: Where did you move to from Claude Code,https://news.ycombinator.com/item?id=51002896,LLMs;Agents;Coding,Anthropic,5.1,322
+2026-12-22,Hacker News,Upload your agent logs to accelerate open-source LLM research,https://commontraces.org/,LLMs;Agents;Open models,,5.41,750
+2026-12-22,Hacker News,4k malicious agent skills on skills.sh deliver a Windows infostealer,https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/,Agents;Evals,,4.51,314
+2026-12-22,Hacker News,Claude won't finish an XSS audit on my own website without “Defense Access”,https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27,LLMs,Anthropic,4.26,587
+2026-12-22,Hacker News,DeepSeek prices may be causing Anthropic to influence government regulations,https://mutable.cc/blog/deepseek-is-crushing-anthropic/,Open models,Anthropic;DeepSeek,4.39,678
+2026-12-22,Hacker News,"Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",https://mesmer.tools/free-tools/tts-generator,Efficiency,,3.69,163
+2026-12-22,Hacker News,"Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",https://simonwillison.net/2026/Dec/21/claude-5-6/,LLMs,Anthropic,4.09,459
+2026-12-22,Hacker News,"""I can't give you that tokenizer""",https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1,LLMs,Anthropic,4.83,2071
+2026-12-22,Hacker News,Opus 5.6 and Sonnet 5.6,https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6,LLMs,Anthropic,4.77,1181
+2026-12-22,Hacker News,Vending-Bench 3,https://andonlabs.com/evals/vending-bench-3,Agents,,3.69,150
+2026-12-22,GitHub Trending,RinDig/icm-architect,https://github.com/RinDig/icm-architect,LLMs;Agents;Safety;Coding,OpenAI;Anthropic;Google;Microsoft,3.2,
+2026-12-22,GitHub Trending,scenario-labs/skills,https://github.com/scenario-labs/skills,LLMs;Agents;Coding,OpenAI;Anthropic;Microsoft,2.7,
+2026-12-22,GitHub Trending,NVIDIA/garak,https://github.com/NVIDIA/garak,LLMs;Safety,NVIDIA,2.2,
+2026-12-22,GitHub Trending,lcy362/agnes-video-generator,https://github.com/lcy362/agnes-video-generator,Open models;Efficiency,,2.2,
+2026-12-22,GitHub Trending,ZhuLinsen/daily_stock_analysis,https://github.com/ZhuLinsen/daily_stock_analysis,LLMs,OpenAI;Anthropic;Google;xAI,1.7,
+2026-12-22,GitHub Trending,NVIDIA/NOCA,https://github.com/NVIDIA/NOCA,Agents,NVIDIA,1.7,
+2026-12-22,GitHub Trending,microsoft/agent-governance-toolkit,https://github.com/microsoft/agent-governance-toolkit,Agents,Microsoft,1.7,
+2026-12-22,OpenAI News,Introducing OpenAI Voyager,https://openai.com/index/voyager,,OpenAI,2.0,
+2026-12-22,OpenAI News,GPT-Ada helps physicists make progress on decades-old problems,https://openai.com/index/gpt-ada-physics,LLMs,,2.5,
+2026-12-22,OpenAI News,The next generation of game development,https://openai.com/index/next-generation-game-development,LLMs,OpenAI,2.5,
+2026-12-22,OpenAI News,Hebbia gets the right answer in 40% fewer steps with GPT-6.3,https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra,LLMs,OpenAI,2.5,
+2026-12-22,OpenAI News,Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak,https://openai.com/index/introducing-gpt-6-2-cyber,LLMs,OpenAI,2.5,
+2026-12-22,Google AI Blog,70 of our most helpful tips and prompts of 2026,https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/,LLMs,Google,2.3,

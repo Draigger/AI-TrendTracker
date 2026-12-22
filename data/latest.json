@@ -1,71 +1,68 @@
 {
-  "date": "2026-12-21",
-  "items": 36,
+  "date": "2026-12-22",
+  "items": 25,
   "summary": {
-    "theme": "Agents, LLMs and Open models led today's coverage.",
+    "theme": "LLMs, Agents and Coding led today's coverage.",
     "takeaways": [
-      "Hacker News: Block Anthropic traffic from your websites",
-      "arXiv cs.AI: Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
-      "arXiv cs.CL: Edit-Induced Dependency Mismatch: Propagation Omissions, Recovery, and Evaluation Blind Spots in Coding Agents"
+      "Hacker News: Upload your agent logs to accelerate open-source LLM research",
+      "GitHub Trending: RinDig/icm-architect",
+      "OpenAI News: GPT-Ada helps physicists make progress on decades-old problems"
     ],
     "by": "keywords",
     "model": null
   },
   "top": [
     {
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
       "source": "Hacker News",
       "topics": [
-        "Robotics"
+        "LLMs",
+        "Agents",
+        "Open models"
       ],
-      "points": 1567
+      "points": 750
     },
     {
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
       "source": "Hacker News",
+      "topics": [
+        "LLMs",
+        "Agents",
+        "Coding"
+      ],
+      "points": 322
+    },
+    {
+      "title": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "source": "GitHub Trending",
+      "topics": [
+        "LLMs",
+        "Agents",
+        "Safety",
+        "Coding"
+      ],
+      "points": null
+    },
+    {
+      "title": "scenario-labs/skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "source": "GitHub Trending",
+      "topics": [
+        "LLMs",
+        "Agents",
+        "Coding"
+      ],
+      "points": null
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI News",
       "topics": [
         "LLMs"
-      ],
-      "points": 779
-    },
-    {
-      "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
-      "url": "https://arxiv.org/abs/2612.31265",
-      "source": "arXiv cs.AI",
-      "topics": [
-        "Agents",
-        "Evals",
-        "Open models",
-        "Coding",
-        "Efficiency"
-      ],
-      "points": null
-    },
-    {
-      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-      "url": "https://arxiv.org/abs/2612.31345",
-      "source": "arXiv cs.AI",
-      "topics": [
-        "Agents",
-        "Multimodal",
-        "Fine-tuning",
-        "Open models",
-        "Robotics"
-      ],
-      "points": null
-    },
-    {
-      "title": "Edit-Induced Dependency Mismatch: Propagation Omissions, Recovery, and Evaluation Blind Spots in Coding Agents",
-      "url": "https://arxiv.org/abs/2611.29242",
-      "source": "arXiv cs.CL",
-      "topics": [
-        "Agents",
-        "Evals",
-        "Reasoning",
-        "Open models",
-        "Coding"
       ],
       "points": null
     }

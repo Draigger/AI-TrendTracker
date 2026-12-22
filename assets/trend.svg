@@ -21,22 +21,22 @@
 <text x="36.0" y="144.5" fill="#656d76" font-size="11" text-anchor="end" font-weight="normal">45%</text>
 <line x1="44" x2="720" y1="84.0" y2="84.0" stroke="#e7e7e7" stroke-width="1"/>
 <text x="36.0" y="88.0" fill="#656d76" font-size="11" text-anchor="end" font-weight="normal">60%</text>
-<text x="44.0" y="332.0" fill="#656d76" font-size="11" text-anchor="start" font-weight="normal">Nov 22</text>
-<text x="393.7" y="332.0" fill="#656d76" font-size="11" text-anchor="middle" font-weight="normal">Dec 07</text>
-<text x="720.0" y="332.0" fill="#656d76" font-size="11" text-anchor="end" font-weight="normal">Dec 21</text>
-<path d="M486.9,141.9 L510.2,157.9 L533.5,171.4 L556.8,163.6 L580.1,150.3 L603.4,138.0 L626.8,126.0 L650.1,115.6 L673.4,107.7 L696.7,95.8 L720.0,91.1" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="720.0" cy="91.1" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<path d="M486.9,159.3 L510.2,143.4 L533.5,159.3 L556.8,161.5 L580.1,155.3 L603.4,153.6 L626.8,154.8 L650.1,156.1 L673.4,162.0 L696.7,156.6 L720.0,149.0" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="720.0" cy="149.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<path d="M486.9,182.5 L510.2,212.2 L533.5,225.6 L556.8,215.3 L580.1,205.7 L603.4,200.6 L626.8,196.1 L650.1,204.7 L673.4,203.0 L696.7,200.6 L720.0,202.2" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="720.0" cy="202.2" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
-<path d="M486.9,217.3 L510.2,226.7 L533.5,231.7 L556.8,230.4 L580.1,232.6 L603.4,227.6 L626.8,229.9 L650.1,231.7 L673.4,226.5 L696.7,221.9 L720.0,213.4" fill="none" stroke="#f2a600" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="720.0" cy="213.4" r="4" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
-<path d="M486.9,240.5 L510.2,255.7 L533.5,261.8 L556.8,234.7 L580.1,231.0 L603.4,224.7 L626.8,224.9 L650.1,212.8 L673.4,208.9 L696.7,203.7 L720.0,215.0" fill="none" stroke="#ee7fac" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="720.0" cy="215.0" r="4" fill="#ee7fac" stroke="#ffffff" stroke-width="2"/>
-<text x="730.0" y="95.1" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">LLMs 58%</text>
-<text x="730.0" y="153.0" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">Agents 43%</text>
-<text x="730.0" y="206.2" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">Evals 29%</text>
-<text x="730.0" y="221.2" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">Open models 26%</text>
-<text x="730.0" y="236.2" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">Efficiency 25%</text>
+<text x="44.0" y="332.0" fill="#656d76" font-size="11" text-anchor="start" font-weight="normal">Nov 23</text>
+<text x="393.7" y="332.0" fill="#656d76" font-size="11" text-anchor="middle" font-weight="normal">Dec 08</text>
+<text x="720.0" y="332.0" fill="#656d76" font-size="11" text-anchor="end" font-weight="normal">Dec 22</text>
+<path d="M463.6,141.9 L486.9,157.9 L510.2,171.4 L533.5,163.6 L556.8,150.3 L580.1,138.0 L603.4,126.0 L626.8,115.6 L650.1,107.7 L673.4,95.8 L696.7,91.1 L720.0,87.6" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="720.0" cy="87.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<path d="M463.6,159.3 L486.9,143.4 L510.2,159.3 L533.5,161.5 L556.8,155.3 L580.1,153.6 L603.4,154.8 L626.8,156.1 L650.1,162.0 L673.4,156.6 L696.7,149.0 L720.0,155.7" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="720.0" cy="155.7" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<path d="M463.6,182.5 L486.9,212.2 L510.2,225.6 L533.5,215.3 L556.8,205.7 L580.1,200.6 L603.4,196.1 L626.8,204.7 L650.1,203.0 L673.4,200.6 L696.7,202.2 L720.0,220.3" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="720.0" cy="220.3" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<path d="M463.6,217.3 L486.9,226.7 L510.2,231.7 L533.5,230.4 L556.8,232.6 L580.1,227.6 L603.4,229.9 L626.8,231.7 L650.1,226.5 L673.4,221.9 L696.7,213.4 L720.0,213.1" fill="none" stroke="#f2a600" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="720.0" cy="213.1" r="4" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<path d="M463.6,240.5 L486.9,255.7 L510.2,261.8 L533.5,234.7 L556.8,231.0 L580.1,224.7 L603.4,224.9 L626.8,212.8 L650.1,208.9 L673.4,203.7 L696.7,215.0 L720.0,222.1" fill="none" stroke="#ee7fac" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="720.0" cy="222.1" r="4" fill="#ee7fac" stroke="#ffffff" stroke-width="2"/>
+<text x="730.0" y="91.6" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">LLMs 59%</text>
+<text x="730.0" y="159.7" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">Agents 41%</text>
+<text x="730.0" y="217.1" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">Open models 26%</text>
+<text x="730.0" y="232.1" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">Evals 24%</text>
+<text x="730.0" y="247.1" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">Efficiency 23%</text>
 </svg>

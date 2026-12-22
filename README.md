@@ -4,22 +4,22 @@
 <img src="assets/banner.svg" alt="AI-TrendTracker: what the AI field published and discussed, every day" width="100%">
 
 <a href="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml"><img alt="Daily digest" src="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml/badge.svg"></a>
-<img alt="updated: 2026-12-21" src="https://img.shields.io/badge/updated-2026--12--21-257de0?style=flat-square">
-<img alt="items tracked: 409" src="https://img.shields.io/badge/items%20tracked-409-00b894?style=flat-square">
-<img alt="days running: 11" src="https://img.shields.io/badge/days%20running-11-f47230?style=flat-square">
+<img alt="updated: 2026-12-22" src="https://img.shields.io/badge/updated-2026--12--22-257de0?style=flat-square">
+<img alt="items tracked: 434" src="https://img.shields.io/badge/items%20tracked-434-00b894?style=flat-square">
+<img alt="days running: 12" src="https://img.shields.io/badge/days%20running-12-f47230?style=flat-square">
 <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-6a4ce2?style=flat-square&logo=python">
 
 </div>
 
 ## Today in AI
 
-<sub>2026-12-21 · 36 new items · [read the full digest](digests/2026/12/2026-12-21.md)</sub>
+<sub>2026-12-22 · 25 new items · [read the full digest](digests/2026/12/2026-12-22.md)</sub>
 
-> **Agents, LLMs and Open models led today's coverage.**
+> **LLMs, Agents and Coding led today's coverage.**
 >
-> - Hacker News: Block Anthropic traffic from your websites
-> - arXiv cs.AI: Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?
-> - arXiv cs.CL: Edit-Induced Dependency Mismatch: Propagation Omissions, Recovery, and Evaluation Blind Spots in Coding Agents
+> - Hacker News: Upload your agent logs to accelerate open-source LLM research
+> - GitHub Trending: RinDig/icm-architect
+> - OpenAI News: GPT-Ada helps physicists make progress on decades-old problems
 
 <sub>Keyword summary · add a `GEMINI_API_KEY` secret for AI-written takeaways.</sub>
 
@@ -27,11 +27,11 @@
 
 | # | Item | Source | Topics |
 |:-:|---|---|---|
-| 1 | [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) | Hacker News · 1567 pts | `Robotics` |
-| 2 | [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) | Hacker News · 779 pts | `LLMs` |
-| 3 | [Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?](https://arxiv.org/abs/2612.31265) | arXiv cs.AI | `Agents` `Evals` `Open models` |
-| 4 | [AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://arxiv.org/abs/2612.31345) | arXiv cs.AI | `Agents` `Multimodal` `Fine-tuning` |
-| 5 | [Edit-Induced Dependency Mismatch: Propagation Omissions, Recovery, and Evaluation Blind Spots in Coding Agents](https://arxiv.org/abs/2611.29242) | arXiv cs.CL | `Agents` `Evals` `Reasoning` |
+| 1 | [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) | Hacker News · 750 pts | `LLMs` `Agents` `Open models` |
+| 2 | [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) | Hacker News · 322 pts | `LLMs` `Agents` `Coding` |
+| 3 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | GitHub Trending | `LLMs` `Agents` `Safety` |
+| 4 | [scenario-labs/skills](https://github.com/scenario-labs/skills) | GitHub Trending | `LLMs` `Agents` `Coding` |
+| 5 | [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics) | OpenAI News | `LLMs` |
 
 ## Trends
 
@@ -51,9 +51,9 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| LLMs | 58% | +19.3 pts |
-| Reasoning | 28% | +19.2 pts |
-| Fine-tuning | 22% | +9.2 pts |
+| LLMs | 59% | +16.6 pts |
+| Reasoning | 25% | +13.2 pts |
+| Fine-tuning | 20% | +7.1 pts |
 
 </td><td valign="top">
 
@@ -61,51 +61,52 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| RAG | 5% | -1.7 pts |
-| Safety | 14% | -0.6 pts |
+| Evals | 24% | -3.9 pts |
+| Safety | 12% | -3.3 pts |
+| RAG | 4% | -2.4 pts |
 
 </td></tr></table>
 
 <details>
 <summary>Chart data: topic share, last 7 days</summary>
 
-| Topic | Share of 234 items |
+| Topic | Share of 210 items |
 |---|---:|
-| LLMs | 58% |
-| Agents | 43% |
-| Evals | 29% |
-| Reasoning | 28% |
+| LLMs | 59% |
+| Agents | 41% |
 | Open models | 26% |
-| Efficiency | 25% |
-| Fine-tuning | 22% |
-| Multimodal | 18% |
-| Coding | 17% |
-| Safety | 14% |
-| Robotics | 11% |
-| RAG | 5% |
+| Reasoning | 25% |
+| Evals | 24% |
+| Efficiency | 23% |
+| Fine-tuning | 20% |
+| Multimodal | 16% |
+| Coding | 15% |
+| Safety | 12% |
+| Robotics | 10% |
+| RAG | 4% |
 
 </details>
 
 ## Most mentioned this week
 
-**OpenAI** `31` · **Google** `22` · **Anthropic** `22` · **DeepSeek** `10` · **NVIDIA** `6` · **Mistral** `6` · **Qwen** `5` · **Meta** `3` · **Microsoft** `3` · **Hugging Face** `3` · **xAI** `1`
+**OpenAI** `34` · **Anthropic** `29` · **Google** `21` · **DeepSeek** `10` · **Mistral** `6` · **NVIDIA** `6` · **Microsoft** `5` · **Hugging Face** `3` · **Qwen** `3` · **xAI** `2`
 
 ## Archive
 
 **Latest weekly roll-up:** [2026-W51](weekly/2026-W51.md)
 
+- [2026-12-22](digests/2026/12/2026-12-22.md)
 - [2026-12-21](digests/2026/12/2026-12-21.md)
 - [2026-12-20](digests/2026/12/2026-12-20.md)
 - [2026-12-19](digests/2026/12/2026-12-19.md)
 - [2026-12-18](digests/2026/12/2026-12-18.md)
 - [2026-12-17](digests/2026/12/2026-12-17.md)
 - [2026-12-16](digests/2026/12/2026-12-16.md)
-- [2026-12-15](digests/2026/12/2026-12-15.md)
 
 <details>
 <summary>All digests by month</summary>
 
-- [December 2026](digests/2026/12) · 11 digests
+- [December 2026](digests/2026/12) · 12 digests
 
 Weekly roll-ups: [2026-W51](weekly/2026-W51.md) · [2026-W50](weekly/2026-W50.md)
 
