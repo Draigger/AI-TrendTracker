@@ -4,22 +4,22 @@
 <img src="assets/banner.svg" alt="AI-TrendTracker: what the AI field published and discussed, every day" width="100%">
 
 <a href="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml"><img alt="Daily digest" src="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml/badge.svg"></a>
-<img alt="updated: 2026-12-22" src="https://img.shields.io/badge/updated-2026--12--22-257de0?style=flat-square">
-<img alt="items tracked: 434" src="https://img.shields.io/badge/items%20tracked-434-00b894?style=flat-square">
-<img alt="days running: 12" src="https://img.shields.io/badge/days%20running-12-f47230?style=flat-square">
+<img alt="updated: 2026-12-23" src="https://img.shields.io/badge/updated-2026--12--23-257de0?style=flat-square">
+<img alt="items tracked: 478" src="https://img.shields.io/badge/items%20tracked-478-00b894?style=flat-square">
+<img alt="days running: 13" src="https://img.shields.io/badge/days%20running-13-f47230?style=flat-square">
 <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-6a4ce2?style=flat-square&logo=python">
 
 </div>
 
 ## Today in AI
 
-<sub>2026-12-22 · 25 new items · [read the full digest](digests/2026/12/2026-12-22.md)</sub>
+<sub>2026-12-23 · 44 new items · [read the full digest](digests/2026/12/2026-12-23.md)</sub>
 
-> **LLMs, Agents and Coding led today's coverage.**
+> **LLMs, Agents and Reasoning led today's coverage.**
 >
-> - Hacker News: Upload your agent logs to accelerate open-source LLM research
-> - GitHub Trending: RinDig/icm-architect
-> - OpenAI News: GPT-Ada helps physicists make progress on decades-old problems
+> - Hacker News: Mistral Discovery: Frontier AI in the hands of scientists
+> - arXiv cs.AI: From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift
+> - arXiv cs.CL: Two Pitfalls of Block-Replacement Search for LLM Compression: Objective Misalignment and Surrogate Exploitation
 
 <sub>Keyword summary · add a `GEMINI_API_KEY` secret for AI-written takeaways.</sub>
 
@@ -27,11 +27,11 @@
 
 | # | Item | Source | Topics |
 |:-:|---|---|---|
-| 1 | [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) | Hacker News · 750 pts | `LLMs` `Agents` `Open models` |
-| 2 | [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) | Hacker News · 322 pts | `LLMs` `Agents` `Coding` |
-| 3 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | GitHub Trending | `LLMs` `Agents` `Safety` |
-| 4 | [scenario-labs/skills](https://github.com/scenario-labs/skills) | GitHub Trending | `LLMs` `Agents` `Coding` |
-| 5 | [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics) | OpenAI News | `LLMs` |
+| 1 | [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) | Hacker News · 1497 pts | `Open models` |
+| 2 | [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) | Hacker News · 417 pts | `LLMs` |
+| 3 | [From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift](https://arxiv.org/abs/2612.31817) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
+| 4 | [Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark](https://arxiv.org/abs/2612.35713) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
+| 5 | [Two Pitfalls of Block-Replacement Search for LLM Compression: Objective Misalignment and Surrogate Exploitation](https://arxiv.org/abs/2611.35558) | arXiv cs.CL | `LLMs` `Fine-tuning` `Open models` |
 
 ## Trends
 
@@ -51,9 +51,9 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| LLMs | 59% | +16.6 pts |
-| Reasoning | 25% | +13.2 pts |
-| Fine-tuning | 20% | +7.1 pts |
+| Reasoning | 30% | +17.2 pts |
+| LLMs | 61% | +15.4 pts |
+| Fine-tuning | 20% | +3.5 pts |
 
 </td><td valign="top">
 
@@ -61,52 +61,52 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Evals | 24% | -3.9 pts |
-| Safety | 12% | -3.3 pts |
-| RAG | 4% | -2.4 pts |
+| Evals | 21% | -8.4 pts |
+| RAG | 4% | -2.2 pts |
+| Robotics | 8% | -1.5 pts |
 
 </td></tr></table>
 
 <details>
 <summary>Chart data: topic share, last 7 days</summary>
 
-| Topic | Share of 210 items |
+| Topic | Share of 213 items |
 |---|---:|
-| LLMs | 59% |
-| Agents | 41% |
-| Open models | 26% |
-| Reasoning | 25% |
-| Evals | 24% |
+| LLMs | 61% |
+| Agents | 43% |
+| Reasoning | 30% |
+| Open models | 25% |
 | Efficiency | 23% |
+| Evals | 21% |
 | Fine-tuning | 20% |
-| Multimodal | 16% |
 | Coding | 15% |
-| Safety | 12% |
-| Robotics | 10% |
+| Safety | 15% |
+| Multimodal | 14% |
+| Robotics | 8% |
 | RAG | 4% |
 
 </details>
 
 ## Most mentioned this week
 
-**OpenAI** `34` · **Anthropic** `29` · **Google** `21` · **DeepSeek** `10` · **Mistral** `6` · **NVIDIA** `6` · **Microsoft** `5` · **Hugging Face** `3` · **Qwen** `3` · **xAI** `2`
+**OpenAI** `37` · **Anthropic** `31` · **Google** `22` · **DeepSeek** `10` · **NVIDIA** `7` · **Mistral** `7` · **Qwen** `5` · **Hugging Face** `4` · **Microsoft** `4` · **xAI** `3` · **Meta** `1`
 
 ## Archive
 
 **Latest weekly roll-up:** [2026-W51](weekly/2026-W51.md)
 
+- [2026-12-23](digests/2026/12/2026-12-23.md)
 - [2026-12-22](digests/2026/12/2026-12-22.md)
 - [2026-12-21](digests/2026/12/2026-12-21.md)
 - [2026-12-20](digests/2026/12/2026-12-20.md)
 - [2026-12-19](digests/2026/12/2026-12-19.md)
 - [2026-12-18](digests/2026/12/2026-12-18.md)
 - [2026-12-17](digests/2026/12/2026-12-17.md)
-- [2026-12-16](digests/2026/12/2026-12-16.md)
 
 <details>
 <summary>All digests by month</summary>
 
-- [December 2026](digests/2026/12) · 12 digests
+- [December 2026](digests/2026/12) · 13 digests
 
 Weekly roll-ups: [2026-W51](weekly/2026-W51.md) · [2026-W50](weekly/2026-W50.md)
 

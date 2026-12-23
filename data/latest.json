@@ -1,68 +1,73 @@
 {
-  "date": "2026-12-22",
-  "items": 25,
+  "date": "2026-12-23",
+  "items": 44,
   "summary": {
-    "theme": "LLMs, Agents and Coding led today's coverage.",
+    "theme": "LLMs, Agents and Reasoning led today's coverage.",
     "takeaways": [
-      "Hacker News: Upload your agent logs to accelerate open-source LLM research",
-      "GitHub Trending: RinDig/icm-architect",
-      "OpenAI News: GPT-Ada helps physicists make progress on decades-old problems"
+      "Hacker News: Mistral Discovery: Frontier AI in the hands of scientists",
+      "arXiv cs.AI: From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
+      "arXiv cs.CL: Two Pitfalls of Block-Replacement Search for LLM Compression: Objective Misalignment and Surrogate Exploitation"
     ],
     "by": "keywords",
     "model": null
   },
   "top": [
     {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
       "source": "Hacker News",
       "topics": [
-        "LLMs",
-        "Agents",
         "Open models"
       ],
-      "points": 750
+      "points": 1497
     },
     {
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
       "source": "Hacker News",
       "topics": [
-        "LLMs",
-        "Agents",
-        "Coding"
-      ],
-      "points": 322
-    },
-    {
-      "title": "RinDig/icm-architect",
-      "url": "https://github.com/RinDig/icm-architect",
-      "source": "GitHub Trending",
-      "topics": [
-        "LLMs",
-        "Agents",
-        "Safety",
-        "Coding"
-      ],
-      "points": null
-    },
-    {
-      "title": "scenario-labs/skills",
-      "url": "https://github.com/scenario-labs/skills",
-      "source": "GitHub Trending",
-      "topics": [
-        "LLMs",
-        "Agents",
-        "Coding"
-      ],
-      "points": null
-    },
-    {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "source": "OpenAI News",
-      "topics": [
         "LLMs"
+      ],
+      "points": 417
+    },
+    {
+      "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
+      "url": "https://arxiv.org/abs/2612.31817",
+      "source": "arXiv cs.AI",
+      "topics": [
+        "LLMs",
+        "Agents",
+        "Evals",
+        "Reasoning",
+        "Fine-tuning",
+        "Open models",
+        "Safety"
+      ],
+      "points": null
+    },
+    {
+      "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+      "url": "https://arxiv.org/abs/2612.35713",
+      "source": "arXiv cs.AI",
+      "topics": [
+        "LLMs",
+        "Agents",
+        "Evals",
+        "Open models",
+        "Safety"
+      ],
+      "points": null
+    },
+    {
+      "title": "Two Pitfalls of Block-Replacement Search for LLM Compression: Objective Misalignment and Surrogate Exploitation",
+      "url": "https://arxiv.org/abs/2611.35558",
+      "source": "arXiv cs.CL",
+      "topics": [
+        "LLMs",
+        "Fine-tuning",
+        "Open models",
+        "Safety",
+        "Efficiency"
       ],
       "points": null
     }
