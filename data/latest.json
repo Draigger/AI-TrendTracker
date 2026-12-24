@@ -1,73 +1,73 @@
 {
-  "date": "2026-12-23",
-  "items": 44,
+  "date": "2026-12-24",
+  "items": 34,
   "summary": {
-    "theme": "LLMs, Agents and Reasoning led today's coverage.",
+    "theme": "LLMs, Agents and Evals led today's coverage.",
     "takeaways": [
-      "Hacker News: Mistral Discovery: Frontier AI in the hands of scientists",
-      "arXiv cs.AI: From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
-      "arXiv cs.CL: Two Pitfalls of Block-Replacement Search for LLM Compression: Objective Misalignment and Surrogate Exploitation"
+      "Hacker News: A sonnet for another machine",
+      "arXiv cs.AI: Capabilities of Gemini 4 in Medicine",
+      "arXiv cs.CL: Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models"
     ],
     "by": "keywords",
     "model": null
   },
   "top": [
     {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
       "source": "Hacker News",
       "topics": [
-        "Open models"
+        "Agents"
       ],
-      "points": 1497
+      "points": 379
     },
     {
-      "title": "Google got Gemini back to the frontier",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
       "source": "Hacker News",
       "topics": [
-        "LLMs"
+        "Reasoning"
       ],
-      "points": 417
+      "points": 326
     },
     {
-      "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
-      "url": "https://arxiv.org/abs/2612.31817",
+      "title": "Capabilities of Gemini 4 in Medicine",
+      "url": "https://arxiv.org/abs/2612.38225",
       "source": "arXiv cs.AI",
       "topics": [
         "LLMs",
         "Agents",
         "Evals",
         "Reasoning",
-        "Fine-tuning",
-        "Open models",
+        "Multimodal",
         "Safety"
       ],
       "points": null
     },
     {
-      "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
-      "url": "https://arxiv.org/abs/2612.35713",
+      "title": "Multi-Agent Forensic Reasoning for Generalizable Deepfake Video Detection",
+      "url": "https://arxiv.org/abs/2608.06865",
       "source": "arXiv cs.AI",
       "topics": [
         "LLMs",
         "Agents",
         "Evals",
-        "Open models",
+        "Reasoning",
+        "Multimodal",
         "Safety"
       ],
       "points": null
     },
     {
-      "title": "Two Pitfalls of Block-Replacement Search for LLM Compression: Objective Misalignment and Surrogate Exploitation",
-      "url": "https://arxiv.org/abs/2611.35558",
+      "title": "Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models",
+      "url": "https://arxiv.org/abs/2612.38785",
       "source": "arXiv cs.CL",
       "topics": [
         "LLMs",
+        "Evals",
         "Fine-tuning",
         "Open models",
-        "Safety",
-        "Efficiency"
+        "Safety"
       ],
       "points": null
     }

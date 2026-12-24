@@ -4,22 +4,22 @@
 <img src="assets/banner.svg" alt="AI-TrendTracker: what the AI field published and discussed, every day" width="100%">
 
 <a href="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml"><img alt="Daily digest" src="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml/badge.svg"></a>
-<img alt="updated: 2026-12-23" src="https://img.shields.io/badge/updated-2026--12--23-257de0?style=flat-square">
-<img alt="items tracked: 478" src="https://img.shields.io/badge/items%20tracked-478-00b894?style=flat-square">
-<img alt="days running: 13" src="https://img.shields.io/badge/days%20running-13-f47230?style=flat-square">
+<img alt="updated: 2026-12-24" src="https://img.shields.io/badge/updated-2026--12--24-257de0?style=flat-square">
+<img alt="items tracked: 512" src="https://img.shields.io/badge/items%20tracked-512-00b894?style=flat-square">
+<img alt="days running: 14" src="https://img.shields.io/badge/days%20running-14-f47230?style=flat-square">
 <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-6a4ce2?style=flat-square&logo=python">
 
 </div>
 
 ## Today in AI
 
-<sub>2026-12-23 · 44 new items · [read the full digest](digests/2026/12/2026-12-23.md)</sub>
+<sub>2026-12-24 · 34 new items · [read the full digest](digests/2026/12/2026-12-24.md)</sub>
 
-> **LLMs, Agents and Reasoning led today's coverage.**
+> **LLMs, Agents and Evals led today's coverage.**
 >
-> - Hacker News: Mistral Discovery: Frontier AI in the hands of scientists
-> - arXiv cs.AI: From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift
-> - arXiv cs.CL: Two Pitfalls of Block-Replacement Search for LLM Compression: Objective Misalignment and Surrogate Exploitation
+> - Hacker News: A sonnet for another machine
+> - arXiv cs.AI: Capabilities of Gemini 4 in Medicine
+> - arXiv cs.CL: Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models
 
 <sub>Keyword summary · add a `GEMINI_API_KEY` secret for AI-written takeaways.</sub>
 
@@ -27,11 +27,11 @@
 
 | # | Item | Source | Topics |
 |:-:|---|---|---|
-| 1 | [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) | Hacker News · 1497 pts | `Open models` |
-| 2 | [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) | Hacker News · 417 pts | `LLMs` |
-| 3 | [From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift](https://arxiv.org/abs/2612.31817) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
-| 4 | [Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark](https://arxiv.org/abs/2612.35713) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
-| 5 | [Two Pitfalls of Block-Replacement Search for LLM Compression: Objective Misalignment and Surrogate Exploitation](https://arxiv.org/abs/2611.35558) | arXiv cs.CL | `LLMs` `Fine-tuning` `Open models` |
+| 1 | [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/) | Hacker News · 379 pts | `Agents` |
+| 2 | [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/) | Hacker News · 326 pts | `Reasoning` |
+| 3 | [Capabilities of Gemini 4 in Medicine](https://arxiv.org/abs/2612.38225) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
+| 4 | [Multi-Agent Forensic Reasoning for Generalizable Deepfake Video Detection](https://arxiv.org/abs/2608.06865) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
+| 5 | [Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models](https://arxiv.org/abs/2612.38785) | arXiv cs.CL | `LLMs` `Evals` `Fine-tuning` |
 
 ## Trends
 
@@ -51,9 +51,9 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Reasoning | 30% | +17.2 pts |
-| LLMs | 61% | +15.4 pts |
-| Fine-tuning | 20% | +3.5 pts |
+| Reasoning | 28% | +10.4 pts |
+| LLMs | 58% | +9.5 pts |
+| Open models | 26% | +4.8 pts |
 
 </td><td valign="top">
 
@@ -61,52 +61,52 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Evals | 21% | -8.4 pts |
-| RAG | 4% | -2.2 pts |
-| Robotics | 8% | -1.5 pts |
+| Evals | 23% | -7.5 pts |
+| Robotics | 5% | -4.8 pts |
+| RAG | 4% | -2.4 pts |
 
 </td></tr></table>
 
 <details>
 <summary>Chart data: topic share, last 7 days</summary>
 
-| Topic | Share of 213 items |
+| Topic | Share of 211 items |
 |---|---:|
-| LLMs | 61% |
-| Agents | 43% |
-| Reasoning | 30% |
-| Open models | 25% |
-| Efficiency | 23% |
-| Evals | 21% |
+| LLMs | 58% |
+| Agents | 46% |
+| Reasoning | 28% |
+| Open models | 26% |
+| Efficiency | 25% |
+| Evals | 23% |
 | Fine-tuning | 20% |
+| Safety | 18% |
 | Coding | 15% |
-| Safety | 15% |
-| Multimodal | 14% |
-| Robotics | 8% |
+| Multimodal | 15% |
+| Robotics | 5% |
 | RAG | 4% |
 
 </details>
 
 ## Most mentioned this week
 
-**OpenAI** `37` · **Anthropic** `31` · **Google** `22` · **DeepSeek** `10` · **NVIDIA** `7` · **Mistral** `7` · **Qwen** `5` · **Hugging Face** `4` · **Microsoft** `4` · **xAI** `3` · **Meta** `1`
+**OpenAI** `36` · **Anthropic** `31` · **Google** `21` · **DeepSeek** `11` · **Mistral** `7` · **NVIDIA** `6` · **Qwen** `5` · **Microsoft** `4` · **Hugging Face** `3` · **xAI** `3` · **Meta** `1`
 
 ## Archive
 
 **Latest weekly roll-up:** [2026-W51](weekly/2026-W51.md)
 
+- [2026-12-24](digests/2026/12/2026-12-24.md)
 - [2026-12-23](digests/2026/12/2026-12-23.md)
 - [2026-12-22](digests/2026/12/2026-12-22.md)
 - [2026-12-21](digests/2026/12/2026-12-21.md)
 - [2026-12-20](digests/2026/12/2026-12-20.md)
 - [2026-12-19](digests/2026/12/2026-12-19.md)
 - [2026-12-18](digests/2026/12/2026-12-18.md)
-- [2026-12-17](digests/2026/12/2026-12-17.md)
 
 <details>
 <summary>All digests by month</summary>
 
-- [December 2026](digests/2026/12) · 13 digests
+- [December 2026](digests/2026/12) · 14 digests
 
 Weekly roll-ups: [2026-W51](weekly/2026-W51.md) · [2026-W50](weekly/2026-W50.md)
 

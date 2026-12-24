@@ -3,26 +3,26 @@
 <text x="0.0" y="40.0" fill="#8b949e" font-size="12" text-anchor="start" font-weight="normal">Last 30 days</text>
 <text x="130.0" y="76.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">arXiv cs.AI</text>
 <rect x="140" y="65" width="560.0" height="14" rx="3" fill="#338ced"/>
-<text x="708.0" y="76.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">90</text>
+<text x="708.0" y="76.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">100</text>
 <text x="130.0" y="100.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">arXiv cs.CL</text>
-<rect x="140" y="89" width="497.8" height="14" rx="3" fill="#338ced"/>
-<text x="645.8" y="100.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">80</text>
+<rect x="140" y="89" width="504.0" height="14" rx="3" fill="#338ced"/>
+<text x="652.0" y="100.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">90</text>
 <text x="130.0" y="124.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">GitHub Trending</text>
-<rect x="140" y="113" width="497.8" height="14" rx="3" fill="#338ced"/>
-<text x="645.8" y="124.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">80</text>
+<rect x="140" y="113" width="448.0" height="14" rx="3" fill="#338ced"/>
+<text x="596.0" y="124.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">80</text>
 <text x="130.0" y="148.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">arXiv cs.LG</text>
-<rect x="140" y="137" width="398.2" height="14" rx="3" fill="#338ced"/>
-<text x="546.2" y="148.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">64</text>
+<rect x="140" y="137" width="403.2" height="14" rx="3" fill="#338ced"/>
+<text x="551.2" y="148.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">72</text>
 <text x="130.0" y="172.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Hacker News</text>
-<rect x="140" y="161" width="329.8" height="14" rx="3" fill="#338ced"/>
-<text x="477.8" y="172.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">53</text>
+<rect x="140" y="161" width="319.2" height="14" rx="3" fill="#338ced"/>
+<text x="467.2" y="172.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">57</text>
 <text x="130.0" y="196.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">OpenAI News</text>
-<rect x="140" y="185" width="292.4" height="14" rx="3" fill="#338ced"/>
-<text x="440.4" y="196.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">47</text>
+<rect x="140" y="185" width="274.4" height="14" rx="3" fill="#338ced"/>
+<text x="422.4" y="196.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">49</text>
 <text x="130.0" y="220.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Hugging Face Blog</text>
-<rect x="140" y="209" width="217.8" height="14" rx="3" fill="#338ced"/>
-<text x="365.8" y="220.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">35</text>
+<rect x="140" y="209" width="196.0" height="14" rx="3" fill="#338ced"/>
+<text x="344.0" y="220.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">35</text>
 <text x="130.0" y="244.0" fill="#e6edf3" font-size="12" text-anchor="end" font-weight="normal">Google AI Blog</text>
-<rect x="140" y="233" width="180.4" height="14" rx="3" fill="#338ced"/>
-<text x="328.4" y="244.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">29</text>
+<rect x="140" y="233" width="162.4" height="14" rx="3" fill="#338ced"/>
+<text x="310.4" y="244.0" fill="#e6edf3" font-size="12" text-anchor="start" font-weight="normal">29</text>
 </svg>
