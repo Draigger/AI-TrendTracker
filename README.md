@@ -4,34 +4,34 @@
 <img src="assets/banner.svg" alt="AI-TrendTracker: what the AI field published and discussed, every day" width="100%">
 
 <a href="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml"><img alt="Daily digest" src="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml/badge.svg"></a>
-<img alt="updated: 2026-12-24" src="https://img.shields.io/badge/updated-2026--12--24-257de0?style=flat-square">
-<img alt="items tracked: 512" src="https://img.shields.io/badge/items%20tracked-512-00b894?style=flat-square">
-<img alt="days running: 14" src="https://img.shields.io/badge/days%20running-14-f47230?style=flat-square">
+<img alt="updated: 2026-12-25" src="https://img.shields.io/badge/updated-2026--12--25-257de0?style=flat-square">
+<img alt="items tracked: 547" src="https://img.shields.io/badge/items%20tracked-547-00b894?style=flat-square">
+<img alt="days running: 15" src="https://img.shields.io/badge/days%20running-15-f47230?style=flat-square">
 <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-6a4ce2?style=flat-square&logo=python">
 
 </div>
 
 ## Today in AI
 
-<sub>2026-12-24 · 34 new items · [read the full digest](digests/2026/12/2026-12-24.md)</sub>
+<sub>2026-12-25 · 35 new items · [read the full digest](digests/2026/12/2026-12-25.md)</sub>
 
-> **LLMs, Agents and Evals led today's coverage.**
+> **Recent developments emphasize real-time embodied AI benchmarks, multi-agent evaluation frameworks, and cross-hardware infrastructure stability.**
 >
-> - Hacker News: A sonnet for another machine
-> - arXiv cs.AI: Capabilities of Gemini 4 in Medicine
-> - arXiv cs.CL: Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models
+> - The WEDex and QuickGameBench benchmarks evaluate frontier multimodal models on dual-hand robotic manipulation and real-time browser game interactions.
+> - NumericBridge provides tools to diagnose and mitigate numerical prediction discrepancies when running large language models across GPU and NPU hardware stacks.
+> - The open-source ARIS repository introduces Markdown-based skills to automate machine learning research using Claude Code, Codex, or OpenClaw agents.
 
-<sub>Keyword summary · add a `GEMINI_API_KEY` secret for AI-written takeaways.</sub>
+<sub>Summary written by Gemini from today's top-ranked items.</sub>
 
 ### Top 5 today
 
 | # | Item | Source | Topics |
 |:-:|---|---|---|
-| 1 | [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/) | Hacker News · 379 pts | `Agents` |
-| 2 | [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/) | Hacker News · 326 pts | `Reasoning` |
-| 3 | [Capabilities of Gemini 4 in Medicine](https://arxiv.org/abs/2612.38225) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
-| 4 | [Multi-Agent Forensic Reasoning for Generalizable Deepfake Video Detection](https://arxiv.org/abs/2608.06865) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
-| 5 | [Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models](https://arxiv.org/abs/2612.38785) | arXiv cs.CL | `LLMs` `Evals` `Fine-tuning` |
+| 1 | [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) | Hacker News · 1592 pts | `Open models` |
+| 2 | [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) | Hacker News · 501 pts | `Efficiency` |
+| 3 | [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | GitHub Trending | `LLMs` `Agents` `Open models` |
+| 4 | [CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](https://arxiv.org/abs/2612.41332) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
+| 5 | [Qumus: Realization of An Embodied AI Quantum Material Experimentalist](https://arxiv.org/abs/2605.18407) | arXiv cs.AI | `LLMs` `Agents` `Reasoning` |
 
 ## Trends
 
@@ -51,9 +51,9 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Reasoning | 28% | +10.4 pts |
-| LLMs | 58% | +9.5 pts |
-| Open models | 26% | +4.8 pts |
+| Reasoning | 31% | +8.3 pts |
+| LLMs | 59% | +7.5 pts |
+| Agents | 48% | +7.4 pts |
 
 </td><td valign="top">
 
@@ -61,52 +61,52 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Evals | 23% | -7.5 pts |
-| Robotics | 5% | -4.8 pts |
-| RAG | 4% | -2.4 pts |
+| Evals | 24% | -3.8 pts |
+| Robotics | 7% | -3.1 pts |
+| Efficiency | 24% | -2.2 pts |
 
 </td></tr></table>
 
 <details>
 <summary>Chart data: topic share, last 7 days</summary>
 
-| Topic | Share of 211 items |
+| Topic | Share of 203 items |
 |---|---:|
-| LLMs | 58% |
-| Agents | 46% |
-| Reasoning | 28% |
-| Open models | 26% |
-| Efficiency | 25% |
-| Evals | 23% |
-| Fine-tuning | 20% |
-| Safety | 18% |
-| Coding | 15% |
-| Multimodal | 15% |
-| Robotics | 5% |
+| LLMs | 59% |
+| Agents | 48% |
+| Reasoning | 31% |
+| Open models | 25% |
+| Evals | 24% |
+| Efficiency | 24% |
+| Fine-tuning | 23% |
+| Safety | 19% |
+| Multimodal | 18% |
+| Coding | 14% |
+| Robotics | 7% |
 | RAG | 4% |
 
 </details>
 
 ## Most mentioned this week
 
-**OpenAI** `36` · **Anthropic** `31` · **Google** `21` · **DeepSeek** `11` · **Mistral** `7` · **NVIDIA** `6` · **Qwen** `5` · **Microsoft** `4` · **Hugging Face** `3` · **xAI** `3` · **Meta** `1`
+**OpenAI** `36` · **Anthropic** `30` · **Google** `18` · **DeepSeek** `11` · **Mistral** `6` · **Microsoft** `5` · **NVIDIA** `5` · **Qwen** `3` · **xAI** `3` · **Meta** `2` · **Hugging Face** `2`
 
 ## Archive
 
 **Latest weekly roll-up:** [2026-W51](weekly/2026-W51.md)
 
+- [2026-12-25](digests/2026/12/2026-12-25.md)
 - [2026-12-24](digests/2026/12/2026-12-24.md)
 - [2026-12-23](digests/2026/12/2026-12-23.md)
 - [2026-12-22](digests/2026/12/2026-12-22.md)
 - [2026-12-21](digests/2026/12/2026-12-21.md)
 - [2026-12-20](digests/2026/12/2026-12-20.md)
 - [2026-12-19](digests/2026/12/2026-12-19.md)
-- [2026-12-18](digests/2026/12/2026-12-18.md)
 
 <details>
 <summary>All digests by month</summary>
 
-- [December 2026](digests/2026/12) · 14 digests
+- [December 2026](digests/2026/12) · 15 digests
 
 Weekly roll-ups: [2026-W51](weekly/2026-W51.md) · [2026-W50](weekly/2026-W50.md)
 

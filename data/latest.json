@@ -1,73 +1,70 @@
 {
-  "date": "2026-12-24",
-  "items": 34,
+  "date": "2026-12-25",
+  "items": 35,
   "summary": {
-    "theme": "LLMs, Agents and Evals led today's coverage.",
+    "theme": "Recent developments emphasize real-time embodied AI benchmarks, multi-agent evaluation frameworks, and cross-hardware infrastructure stability.",
     "takeaways": [
-      "Hacker News: A sonnet for another machine",
-      "arXiv cs.AI: Capabilities of Gemini 4 in Medicine",
-      "arXiv cs.CL: Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models"
+      "The WEDex and QuickGameBench benchmarks evaluate frontier multimodal models on dual-hand robotic manipulation and real-time browser game interactions.",
+      "NumericBridge provides tools to diagnose and mitigate numerical prediction discrepancies when running large language models across GPU and NPU hardware stacks.",
+      "The open-source ARIS repository introduces Markdown-based skills to automate machine learning research using Claude Code, Codex, or OpenClaw agents."
     ],
-    "by": "keywords",
-    "model": null
+    "by": "gemini",
+    "model": "gemini-3.6-flash"
   },
   "top": [
     {
-      "title": "A sonnet for another machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News",
       "topics": [
-        "Agents"
+        "Open models"
       ],
-      "points": 379
+      "points": 1592
     },
     {
-      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
       "source": "Hacker News",
       "topics": [
-        "Reasoning"
+        "Efficiency"
       ],
-      "points": 326
+      "points": 501
     },
     {
-      "title": "Capabilities of Gemini 4 in Medicine",
-      "url": "https://arxiv.org/abs/2612.38225",
-      "source": "arXiv cs.AI",
+      "title": "wanshuiyin/Auto-claude-code-research-in-sleep",
+      "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+      "source": "GitHub Trending",
       "topics": [
         "LLMs",
         "Agents",
-        "Evals",
-        "Reasoning",
-        "Multimodal",
-        "Safety"
-      ],
-      "points": null
-    },
-    {
-      "title": "Multi-Agent Forensic Reasoning for Generalizable Deepfake Video Detection",
-      "url": "https://arxiv.org/abs/2608.06865",
-      "source": "arXiv cs.AI",
-      "topics": [
-        "LLMs",
-        "Agents",
-        "Evals",
-        "Reasoning",
-        "Multimodal",
-        "Safety"
-      ],
-      "points": null
-    },
-    {
-      "title": "Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models",
-      "url": "https://arxiv.org/abs/2612.38785",
-      "source": "arXiv cs.CL",
-      "topics": [
-        "LLMs",
-        "Evals",
-        "Fine-tuning",
         "Open models",
-        "Safety"
+        "Coding"
+      ],
+      "points": null
+    },
+    {
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "url": "https://arxiv.org/abs/2612.41332",
+      "source": "arXiv cs.AI",
+      "topics": [
+        "LLMs",
+        "Agents",
+        "Evals",
+        "Reasoning",
+        "Multimodal"
+      ],
+      "points": null
+    },
+    {
+      "title": "Qumus: Realization of An Embodied AI Quantum Material Experimentalist",
+      "url": "https://arxiv.org/abs/2605.18407",
+      "source": "arXiv cs.AI",
+      "topics": [
+        "LLMs",
+        "Agents",
+        "Reasoning",
+        "Multimodal",
+        "Robotics"
       ],
       "points": null
     }
