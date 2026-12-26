@@ -546,3 +546,15 @@ date,source,title,url,topics,entities,score,points
 2026-12-25,GitHub Trending,anthropics/skills,https://github.com/anthropics/skills,LLMs;Agents,Anthropic,2.2,
 2026-12-25,GitHub Trending,sgl-project/sglang-omni,https://github.com/sgl-project/sglang-omni,Multimodal,,1.7,
 2026-12-25,GitHub Trending,OpenBMB/VoxCPM,https://github.com/OpenBMB/VoxCPM,Multimodal,,1.7,
+2026-12-26,Hacker News,Evil Attractor States in LLMs,https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms,LLMs,,3.92,193
+2026-12-26,Hacker News,Inference Cooperative,https://docs.inference.coop/,Efficiency,,4.1,370
+2026-12-26,Hacker News,Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?,https://news.ycombinator.com/item?id=51050528,LLMs,Anthropic,4.13,309
+2026-12-26,GitHub Trending,future-agi/future-agi,https://github.com/future-agi/future-agi,LLMs;Agents;Evals;Open models,,3.2,
+2026-12-26,GitHub Trending,mlflow/mlflow,https://github.com/mlflow/mlflow,LLMs;Agents;Open models,,2.7,
+2026-12-26,GitHub Trending,googlecolab/google-colab-cli,https://github.com/googlecolab/google-colab-cli,Agents;Coding;Efficiency,Google,2.7,
+2026-12-26,GitHub Trending,vllm-project/vllm,https://github.com/vllm-project/vllm,LLMs;Open models;Efficiency,,2.7,
+2026-12-26,GitHub Trending,0x0funky/agent-sprite-forge,https://github.com/0x0funky/agent-sprite-forge,LLMs;Agents,OpenAI;Anthropic;xAI,2.2,
+2026-12-26,GitHub Trending,nv-tlabs/kimodo,https://github.com/nv-tlabs/kimodo,Multimodal;Robotics,,2.2,
+2026-12-26,GitHub Trending,sergebulaev/linkedin-skills,https://github.com/sergebulaev/linkedin-skills,LLMs;Coding,OpenAI;Anthropic,2.2,
+2026-12-26,GitHub Trending,pydantic/pydantic,https://github.com/pydantic/pydantic,Agents;Evals,,2.2,
+2026-12-26,GitHub Trending,TencentCloud/Octop,https://github.com/TencentCloud/Octop,Agents;Open models,,2.2,

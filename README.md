@@ -4,34 +4,32 @@
 <img src="assets/banner.svg" alt="AI-TrendTracker: what the AI field published and discussed, every day" width="100%">
 
 <a href="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml"><img alt="Daily digest" src="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml/badge.svg"></a>
-<img alt="updated: 2026-12-25" src="https://img.shields.io/badge/updated-2026--12--25-257de0?style=flat-square">
-<img alt="items tracked: 547" src="https://img.shields.io/badge/items%20tracked-547-00b894?style=flat-square">
-<img alt="days running: 15" src="https://img.shields.io/badge/days%20running-15-f47230?style=flat-square">
+<img alt="updated: 2026-12-26" src="https://img.shields.io/badge/updated-2026--12--26-257de0?style=flat-square">
+<img alt="items tracked: 559" src="https://img.shields.io/badge/items%20tracked-559-00b894?style=flat-square">
+<img alt="days running: 16" src="https://img.shields.io/badge/days%20running-16-f47230?style=flat-square">
 <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-6a4ce2?style=flat-square&logo=python">
 
 </div>
 
 ## Today in AI
 
-<sub>2026-12-25 · 35 new items · [read the full digest](digests/2026/12/2026-12-25.md)</sub>
+<sub>2026-12-26 · 12 new items · [read the full digest](digests/2026/12/2026-12-26.md)</sub>
 
-> **Recent developments emphasize real-time embodied AI benchmarks, multi-agent evaluation frameworks, and cross-hardware infrastructure stability.**
+> **LLMs, Agents and Open models led today's coverage.**
 >
-> - The WEDex and QuickGameBench benchmarks evaluate frontier multimodal models on dual-hand robotic manipulation and real-time browser game interactions.
-> - NumericBridge provides tools to diagnose and mitigate numerical prediction discrepancies when running large language models across GPU and NPU hardware stacks.
-> - The open-source ARIS repository introduces Markdown-based skills to automate machine learning research using Claude Code, Codex, or OpenClaw agents.
+> - Hacker News: Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?
+> - GitHub Trending: future-agi/future-agi
 
-<sub>Summary written by Gemini from today's top-ranked items.</sub>
+<sub>Keyword summary · add a `GEMINI_API_KEY` secret for AI-written takeaways.</sub>
 
 ### Top 5 today
 
 | # | Item | Source | Topics |
 |:-:|---|---|---|
-| 1 | [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) | Hacker News · 1592 pts | `Open models` |
-| 2 | [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) | Hacker News · 501 pts | `Efficiency` |
-| 3 | [wanshuiyin/Auto-claude-code-research-in-sleep](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | GitHub Trending | `LLMs` `Agents` `Open models` |
-| 4 | [CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows](https://arxiv.org/abs/2612.41332) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
-| 5 | [Qumus: Realization of An Embodied AI Quantum Material Experimentalist](https://arxiv.org/abs/2605.18407) | arXiv cs.AI | `LLMs` `Agents` `Reasoning` |
+| 1 | [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528) | Hacker News · 309 pts | `LLMs` |
+| 2 | [Inference Cooperative](https://docs.inference.coop/) | Hacker News · 370 pts | `Efficiency` |
+| 3 | [future-agi/future-agi](https://github.com/future-agi/future-agi) | GitHub Trending | `LLMs` `Agents` `Evals` |
+| 4 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | GitHub Trending | `LLMs` `Agents` `Open models` |
 
 ## Trends
 
@@ -51,9 +49,9 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Reasoning | 31% | +8.3 pts |
-| LLMs | 59% | +7.5 pts |
-| Agents | 48% | +7.4 pts |
+| Agents | 49% | +9.7 pts |
+| Safety | 19% | +7.1 pts |
+| Reasoning | 31% | +7.1 pts |
 
 </td><td valign="top">
 
@@ -61,52 +59,52 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Evals | 24% | -3.8 pts |
-| Robotics | 7% | -3.1 pts |
-| Efficiency | 24% | -2.2 pts |
+| RAG | 4% | -3.1 pts |
+| Evals | 26% | -2.6 pts |
+| Robotics | 8% | -2.2 pts |
 
 </td></tr></table>
 
 <details>
 <summary>Chart data: topic share, last 7 days</summary>
 
-| Topic | Share of 203 items |
+| Topic | Share of 198 items |
 |---|---:|
-| LLMs | 59% |
-| Agents | 48% |
+| LLMs | 61% |
+| Agents | 49% |
 | Reasoning | 31% |
+| Evals | 26% |
+| Efficiency | 26% |
 | Open models | 25% |
-| Evals | 24% |
-| Efficiency | 24% |
 | Fine-tuning | 23% |
+| Multimodal | 19% |
 | Safety | 19% |
-| Multimodal | 18% |
 | Coding | 14% |
-| Robotics | 7% |
+| Robotics | 8% |
 | RAG | 4% |
 
 </details>
 
 ## Most mentioned this week
 
-**OpenAI** `36` · **Anthropic** `30` · **Google** `18` · **DeepSeek** `11` · **Mistral** `6` · **Microsoft** `5` · **NVIDIA** `5` · **Qwen** `3` · **xAI** `3` · **Meta** `2` · **Hugging Face** `2`
+**Anthropic** `30` · **OpenAI** `30` · **Google** `16` · **DeepSeek** `11` · **Mistral** `5` · **xAI** `4` · **Microsoft** `4` · **Qwen** `3` · **NVIDIA** `3` · **Meta** `2` · **Hugging Face** `2`
 
 ## Archive
 
 **Latest weekly roll-up:** [2026-W51](weekly/2026-W51.md)
 
+- [2026-12-26](digests/2026/12/2026-12-26.md)
 - [2026-12-25](digests/2026/12/2026-12-25.md)
 - [2026-12-24](digests/2026/12/2026-12-24.md)
 - [2026-12-23](digests/2026/12/2026-12-23.md)
 - [2026-12-22](digests/2026/12/2026-12-22.md)
 - [2026-12-21](digests/2026/12/2026-12-21.md)
 - [2026-12-20](digests/2026/12/2026-12-20.md)
-- [2026-12-19](digests/2026/12/2026-12-19.md)
 
 <details>
 <summary>All digests by month</summary>
 
-- [December 2026](digests/2026/12) · 15 digests
+- [December 2026](digests/2026/12) · 16 digests
 
 Weekly roll-ups: [2026-W51](weekly/2026-W51.md) · [2026-W50](weekly/2026-W50.md)
 

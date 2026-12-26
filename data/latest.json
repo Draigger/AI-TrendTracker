@@ -1,70 +1,54 @@
 {
-  "date": "2026-12-25",
-  "items": 35,
+  "date": "2026-12-26",
+  "items": 12,
   "summary": {
-    "theme": "Recent developments emphasize real-time embodied AI benchmarks, multi-agent evaluation frameworks, and cross-hardware infrastructure stability.",
+    "theme": "LLMs, Agents and Open models led today's coverage.",
     "takeaways": [
-      "The WEDex and QuickGameBench benchmarks evaluate frontier multimodal models on dual-hand robotic manipulation and real-time browser game interactions.",
-      "NumericBridge provides tools to diagnose and mitigate numerical prediction discrepancies when running large language models across GPU and NPU hardware stacks.",
-      "The open-source ARIS repository introduces Markdown-based skills to automate machine learning research using Claude Code, Codex, or OpenClaw agents."
+      "Hacker News: Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "GitHub Trending: future-agi/future-agi"
     ],
-    "by": "gemini",
-    "model": "gemini-3.6-flash"
+    "by": "keywords",
+    "model": null
   },
   "top": [
     {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
       "source": "Hacker News",
       "topics": [
-        "Open models"
+        "LLMs"
       ],
-      "points": 1592
+      "points": 309
     },
     {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
       "source": "Hacker News",
       "topics": [
         "Efficiency"
       ],
-      "points": 501
+      "points": 370
     },
     {
-      "title": "wanshuiyin/Auto-claude-code-research-in-sleep",
-      "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+      "title": "future-agi/future-agi",
+      "url": "https://github.com/future-agi/future-agi",
       "source": "GitHub Trending",
       "topics": [
         "LLMs",
         "Agents",
-        "Open models",
-        "Coding"
-      ],
-      "points": null
-    },
-    {
-      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
-      "url": "https://arxiv.org/abs/2612.41332",
-      "source": "arXiv cs.AI",
-      "topics": [
-        "LLMs",
-        "Agents",
         "Evals",
-        "Reasoning",
-        "Multimodal"
+        "Open models"
       ],
       "points": null
     },
     {
-      "title": "Qumus: Realization of An Embodied AI Quantum Material Experimentalist",
-      "url": "https://arxiv.org/abs/2605.18407",
-      "source": "arXiv cs.AI",
+      "title": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "source": "GitHub Trending",
       "topics": [
         "LLMs",
         "Agents",
-        "Reasoning",
-        "Multimodal",
-        "Robotics"
+        "Open models"
       ],
       "points": null
     }
