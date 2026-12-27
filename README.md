@@ -4,21 +4,20 @@
 <img src="assets/banner.svg" alt="AI-TrendTracker: what the AI field published and discussed, every day" width="100%">
 
 <a href="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml"><img alt="Daily digest" src="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml/badge.svg"></a>
-<img alt="updated: 2026-12-26" src="https://img.shields.io/badge/updated-2026--12--26-257de0?style=flat-square">
-<img alt="items tracked: 559" src="https://img.shields.io/badge/items%20tracked-559-00b894?style=flat-square">
-<img alt="days running: 16" src="https://img.shields.io/badge/days%20running-16-f47230?style=flat-square">
+<img alt="updated: 2026-12-27" src="https://img.shields.io/badge/updated-2026--12--27-257de0?style=flat-square">
+<img alt="items tracked: 568" src="https://img.shields.io/badge/items%20tracked-568-00b894?style=flat-square">
+<img alt="days running: 17" src="https://img.shields.io/badge/days%20running-17-f47230?style=flat-square">
 <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-6a4ce2?style=flat-square&logo=python">
 
 </div>
 
 ## Today in AI
 
-<sub>2026-12-26 · 12 new items · [read the full digest](digests/2026/12/2026-12-26.md)</sub>
+<sub>2026-12-27 · 9 new items · [read the full digest](digests/2026/12/2026-12-27.md)</sub>
 
 > **LLMs, Agents and Open models led today's coverage.**
 >
-> - Hacker News: Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?
-> - GitHub Trending: future-agi/future-agi
+> - GitHub Trending: yushui2022/Moltskin-Browser
 
 <sub>Keyword summary · add a `GEMINI_API_KEY` secret for AI-written takeaways.</sub>
 
@@ -26,10 +25,8 @@
 
 | # | Item | Source | Topics |
 |:-:|---|---|---|
-| 1 | [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528) | Hacker News · 309 pts | `LLMs` |
-| 2 | [Inference Cooperative](https://docs.inference.coop/) | Hacker News · 370 pts | `Efficiency` |
-| 3 | [future-agi/future-agi](https://github.com/future-agi/future-agi) | GitHub Trending | `LLMs` `Agents` `Evals` |
-| 4 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | GitHub Trending | `LLMs` `Agents` `Open models` |
+| 1 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | GitHub Trending | `LLMs` `Agents` `Open models` |
+| 2 | [gptme/gptme](https://github.com/gptme/gptme) | GitHub Trending | `LLMs` `Agents` `Coding` |
 
 ## Trends
 
@@ -49,9 +46,9 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Agents | 49% | +9.7 pts |
-| Safety | 19% | +7.1 pts |
+| Agents | 50% | +9.5 pts |
 | Reasoning | 31% | +7.1 pts |
+| Safety | 19% | +7.0 pts |
 
 </td><td valign="top">
 
@@ -59,27 +56,27 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| RAG | 4% | -3.1 pts |
-| Evals | 26% | -2.6 pts |
-| Robotics | 8% | -2.2 pts |
+| Efficiency | 25% | -3.1 pts |
+| Coding | 13% | -2.4 pts |
+| Robotics | 8% | -2.4 pts |
 
 </td></tr></table>
 
 <details>
 <summary>Chart data: topic share, last 7 days</summary>
 
-| Topic | Share of 198 items |
+| Topic | Share of 195 items |
 |---|---:|
-| LLMs | 61% |
-| Agents | 49% |
+| LLMs | 62% |
+| Agents | 50% |
 | Reasoning | 31% |
-| Evals | 26% |
-| Efficiency | 26% |
-| Open models | 25% |
+| Evals | 27% |
+| Efficiency | 25% |
+| Open models | 24% |
 | Fine-tuning | 23% |
 | Multimodal | 19% |
 | Safety | 19% |
-| Coding | 14% |
+| Coding | 13% |
 | Robotics | 8% |
 | RAG | 4% |
 
@@ -87,24 +84,24 @@
 
 ## Most mentioned this week
 
-**Anthropic** `30` · **OpenAI** `30` · **Google** `16` · **DeepSeek** `11` · **Mistral** `5` · **xAI** `4` · **Microsoft** `4` · **Qwen** `3` · **NVIDIA** `3` · **Meta** `2` · **Hugging Face** `2`
+**Anthropic** `28` · **OpenAI** `26` · **Google** `15` · **DeepSeek** `9` · **Mistral** `5` · **Microsoft** `5` · **xAI** `4` · **Qwen** `3` · **NVIDIA** `3` · **Meta** `2` · **Hugging Face** `2`
 
 ## Archive
 
 **Latest weekly roll-up:** [2026-W51](weekly/2026-W51.md)
 
+- [2026-12-27](digests/2026/12/2026-12-27.md)
 - [2026-12-26](digests/2026/12/2026-12-26.md)
 - [2026-12-25](digests/2026/12/2026-12-25.md)
 - [2026-12-24](digests/2026/12/2026-12-24.md)
 - [2026-12-23](digests/2026/12/2026-12-23.md)
 - [2026-12-22](digests/2026/12/2026-12-22.md)
 - [2026-12-21](digests/2026/12/2026-12-21.md)
-- [2026-12-20](digests/2026/12/2026-12-20.md)
 
 <details>
 <summary>All digests by month</summary>
 
-- [December 2026](digests/2026/12) · 16 digests
+- [December 2026](digests/2026/12) · 17 digests
 
 Weekly roll-ups: [2026-W51](weekly/2026-W51.md) · [2026-W50](weekly/2026-W50.md)
 

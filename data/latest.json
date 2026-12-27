@@ -1,54 +1,34 @@
 {
-  "date": "2026-12-26",
-  "items": 12,
+  "date": "2026-12-27",
+  "items": 9,
   "summary": {
     "theme": "LLMs, Agents and Open models led today's coverage.",
     "takeaways": [
-      "Hacker News: Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "GitHub Trending: future-agi/future-agi"
+      "GitHub Trending: yushui2022/Moltskin-Browser"
     ],
     "by": "keywords",
     "model": null
   },
   "top": [
     {
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "source": "Hacker News",
-      "topics": [
-        "LLMs"
-      ],
-      "points": 309
-    },
-    {
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "source": "Hacker News",
-      "topics": [
-        "Efficiency"
-      ],
-      "points": 370
-    },
-    {
-      "title": "future-agi/future-agi",
-      "url": "https://github.com/future-agi/future-agi",
+      "title": "yushui2022/Moltskin-Browser",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
       "source": "GitHub Trending",
       "topics": [
         "LLMs",
         "Agents",
-        "Evals",
         "Open models"
       ],
       "points": null
     },
     {
-      "title": "mlflow/mlflow",
-      "url": "https://github.com/mlflow/mlflow",
+      "title": "gptme/gptme",
+      "url": "https://github.com/gptme/gptme",
       "source": "GitHub Trending",
       "topics": [
         "LLMs",
         "Agents",
-        "Open models"
+        "Coding"
       ],
       "points": null
     }
