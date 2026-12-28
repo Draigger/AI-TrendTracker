@@ -1,34 +1,53 @@
 {
-  "date": "2026-12-27",
-  "items": 9,
+  "date": "2026-12-28",
+  "items": 8,
   "summary": {
-    "theme": "LLMs, Agents and Open models led today's coverage.",
+    "theme": "LLMs, Efficiency and Agents led today's coverage.",
     "takeaways": [
-      "GitHub Trending: yushui2022/Moltskin-Browser"
+      "Hacker News: Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "GitHub Trending: microsoft/agent-lightning"
     ],
     "by": "keywords",
     "model": null
   },
   "top": [
     {
-      "title": "yushui2022/Moltskin-Browser",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "Hacker News",
+      "topics": [
+        "LLMs"
+      ],
+      "points": 1572
+    },
+    {
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "source": "Hacker News",
+      "topics": [
+        "LLMs"
+      ],
+      "points": 450
+    },
+    {
+      "title": "microsoft/agent-lightning",
+      "url": "https://github.com/microsoft/agent-lightning",
       "source": "GitHub Trending",
       "topics": [
-        "LLMs",
         "Agents",
-        "Open models"
+        "Reasoning",
+        "Coding",
+        "Efficiency"
       ],
       "points": null
     },
     {
-      "title": "gptme/gptme",
-      "url": "https://github.com/gptme/gptme",
+      "title": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
       "source": "GitHub Trending",
       "topics": [
         "LLMs",
-        "Agents",
-        "Coding"
+        "Agents"
       ],
       "points": null
     }

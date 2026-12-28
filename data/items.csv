@@ -567,3 +567,11 @@ date,source,title,url,topics,entities,score,points
 2026-12-27,GitHub Trending,microsoft/graphrag,https://github.com/microsoft/graphrag,RAG,Microsoft,1.7,
 2026-12-27,GitHub Trending,mattprusak/autoresearch-genealogy,https://github.com/mattprusak/autoresearch-genealogy,LLMs,Anthropic,1.7,
 2026-12-27,GitHub Trending,frappe/lms,https://github.com/frappe/lms,Open models,,1.7,
+2026-12-28,Hacker News,Anthropic engineer confirms putting a trojan in Claude Desktop,https://twitter.com/addyosmani/status/2137276318526148657,LLMs,Anthropic,4.71,1572
+2026-12-28,Hacker News,"Anthropic engineer: ""Claude should be allowed to kill in some circumstances""",https://twitter.com/nicodalporto/status/2137242152950452287,LLMs,Anthropic,4.3,450
+2026-12-28,Hacker News,JSON Huang: an algorithm for parsing JSON on GPUs,http://chunkofcoal.com/posts/gpu-json/,Efficiency,,4.21,582
+2026-12-28,GitHub Trending,microsoft/agent-lightning,https://github.com/microsoft/agent-lightning,Agents;Reasoning;Coding;Efficiency,Microsoft,3.2,
+2026-12-28,GitHub Trending,Panniantong/Agent-Reach,https://github.com/Panniantong/Agent-Reach,LLMs;Agents,OpenAI;Anthropic;Google,2.2,
+2026-12-28,GitHub Trending,NVIDIA/warp,https://github.com/NVIDIA/warp,Efficiency;Robotics,NVIDIA,2.2,
+2026-12-28,GitHub Trending,DenisSergeevitch/ex-ussr-kinship-research,https://github.com/DenisSergeevitch/ex-ussr-kinship-research,LLMs;Agents,OpenAI;Anthropic,2.2,
+2026-12-28,GitHub Trending,deepspeedai/DeepSpeed,https://github.com/deepspeedai/DeepSpeed,Multimodal;Efficiency,,2.2,

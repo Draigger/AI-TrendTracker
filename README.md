@@ -4,20 +4,21 @@
 <img src="assets/banner.svg" alt="AI-TrendTracker: what the AI field published and discussed, every day" width="100%">
 
 <a href="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml"><img alt="Daily digest" src="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml/badge.svg"></a>
-<img alt="updated: 2026-12-27" src="https://img.shields.io/badge/updated-2026--12--27-257de0?style=flat-square">
-<img alt="items tracked: 568" src="https://img.shields.io/badge/items%20tracked-568-00b894?style=flat-square">
-<img alt="days running: 17" src="https://img.shields.io/badge/days%20running-17-f47230?style=flat-square">
+<img alt="updated: 2026-12-28" src="https://img.shields.io/badge/updated-2026--12--28-257de0?style=flat-square">
+<img alt="items tracked: 576" src="https://img.shields.io/badge/items%20tracked-576-00b894?style=flat-square">
+<img alt="days running: 18" src="https://img.shields.io/badge/days%20running-18-f47230?style=flat-square">
 <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-6a4ce2?style=flat-square&logo=python">
 
 </div>
 
 ## Today in AI
 
-<sub>2026-12-27 · 9 new items · [read the full digest](digests/2026/12/2026-12-27.md)</sub>
+<sub>2026-12-28 · 8 new items · [read the full digest](digests/2026/12/2026-12-28.md)</sub>
 
-> **LLMs, Agents and Open models led today's coverage.**
+> **LLMs, Efficiency and Agents led today's coverage.**
 >
-> - GitHub Trending: yushui2022/Moltskin-Browser
+> - Hacker News: Anthropic engineer confirms putting a trojan in Claude Desktop
+> - GitHub Trending: microsoft/agent-lightning
 
 <sub>Keyword summary · add a `GEMINI_API_KEY` secret for AI-written takeaways.</sub>
 
@@ -25,8 +26,10 @@
 
 | # | Item | Source | Topics |
 |:-:|---|---|---|
-| 1 | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | GitHub Trending | `LLMs` `Agents` `Open models` |
-| 2 | [gptme/gptme](https://github.com/gptme/gptme) | GitHub Trending | `LLMs` `Agents` `Coding` |
+| 1 | [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) | Hacker News · 1572 pts | `LLMs` |
+| 2 | [Anthropic engineer: "Claude should be allowed to kill in some circumstances"](https://twitter.com/nicodalporto/status/2137242152950452287) | Hacker News · 450 pts | `LLMs` |
+| 3 | [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning) | GitHub Trending | `Agents` `Reasoning` `Coding` |
+| 4 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | GitHub Trending | `LLMs` `Agents` |
 
 ## Trends
 
@@ -46,9 +49,9 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Agents | 50% | +9.5 pts |
-| Reasoning | 31% | +7.1 pts |
-| Safety | 19% | +7.0 pts |
+| Agents | 50% | +7.0 pts |
+| LLMs | 64% | +6.0 pts |
+| Safety | 18% | +4.3 pts |
 
 </td><td valign="top">
 
@@ -56,54 +59,54 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Efficiency | 25% | -3.1 pts |
-| Coding | 13% | -2.4 pts |
-| Robotics | 8% | -2.4 pts |
+| Open models | 20% | -5.3 pts |
+| Robotics | 6% | -5.1 pts |
+| Coding | 12% | -5.1 pts |
 
 </td></tr></table>
 
 <details>
 <summary>Chart data: topic share, last 7 days</summary>
 
-| Topic | Share of 195 items |
+| Topic | Share of 167 items |
 |---|---:|
-| LLMs | 62% |
+| LLMs | 64% |
 | Agents | 50% |
-| Reasoning | 31% |
-| Evals | 27% |
-| Efficiency | 25% |
-| Open models | 24% |
-| Fine-tuning | 23% |
-| Multimodal | 19% |
-| Safety | 19% |
-| Coding | 13% |
-| Robotics | 8% |
+| Reasoning | 30% |
+| Efficiency | 27% |
+| Evals | 25% |
+| Fine-tuning | 21% |
+| Open models | 20% |
+| Safety | 18% |
+| Multimodal | 17% |
+| Coding | 12% |
+| Robotics | 6% |
 | RAG | 4% |
 
 </details>
 
 ## Most mentioned this week
 
-**Anthropic** `28` · **OpenAI** `26` · **Google** `15` · **DeepSeek** `9` · **Mistral** `5` · **Microsoft** `5` · **xAI** `4` · **Qwen** `3` · **NVIDIA** `3` · **Meta** `2` · **Hugging Face** `2`
+**Anthropic** `28` · **OpenAI** `26` · **Google** `12` · **Microsoft** `6` · **DeepSeek** `5` · **NVIDIA** `4` · **xAI** `3` · **Mistral** `3` · **Qwen** `2` · **Meta** `2` · **Hugging Face** `2`
 
 ## Archive
 
-**Latest weekly roll-up:** [2026-W51](weekly/2026-W51.md)
+**Latest weekly roll-up:** [2026-W52](weekly/2026-W52.md)
 
+- [2026-12-28](digests/2026/12/2026-12-28.md)
 - [2026-12-27](digests/2026/12/2026-12-27.md)
 - [2026-12-26](digests/2026/12/2026-12-26.md)
 - [2026-12-25](digests/2026/12/2026-12-25.md)
 - [2026-12-24](digests/2026/12/2026-12-24.md)
 - [2026-12-23](digests/2026/12/2026-12-23.md)
 - [2026-12-22](digests/2026/12/2026-12-22.md)
-- [2026-12-21](digests/2026/12/2026-12-21.md)
 
 <details>
 <summary>All digests by month</summary>
 
-- [December 2026](digests/2026/12) · 17 digests
+- [December 2026](digests/2026/12) · 18 digests
 
-Weekly roll-ups: [2026-W51](weekly/2026-W51.md) · [2026-W50](weekly/2026-W50.md)
+Weekly roll-ups: [2026-W52](weekly/2026-W52.md) · [2026-W51](weekly/2026-W51.md) · [2026-W50](weekly/2026-W50.md)
 
 </details>
 
