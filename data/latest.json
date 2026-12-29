@@ -1,53 +1,74 @@
 {
-  "date": "2026-12-28",
-  "items": 8,
+  "date": "2026-12-29",
+  "items": 35,
   "summary": {
-    "theme": "LLMs, Efficiency and Agents led today's coverage.",
+    "theme": "LLMs, Agents and Evals led today's coverage.",
     "takeaways": [
-      "Hacker News: Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "GitHub Trending: microsoft/agent-lightning"
+      "Hacker News: Time to DeClaude",
+      "arXiv cs.AI: MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents",
+      "arXiv cs.CL: AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement"
     ],
     "by": "keywords",
     "model": null
   },
   "top": [
     {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
       "source": "Hacker News",
       "topics": [
         "LLMs"
       ],
-      "points": 1572
+      "points": 1754
     },
     {
-      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
       "source": "Hacker News",
       "topics": [
         "LLMs"
       ],
-      "points": 450
+      "points": 972
     },
     {
-      "title": "microsoft/agent-lightning",
-      "url": "https://github.com/microsoft/agent-lightning",
-      "source": "GitHub Trending",
+      "title": "MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents",
+      "url": "https://arxiv.org/abs/2612.43021",
+      "source": "arXiv cs.AI",
       "topics": [
         "Agents",
         "Reasoning",
+        "Multimodal",
+        "Open models",
         "Coding",
-        "Efficiency"
+        "Efficiency",
+        "Robotics"
       ],
       "points": null
     },
     {
-      "title": "Panniantong/Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "source": "GitHub Trending",
+      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.44628",
+      "source": "arXiv cs.AI",
+      "topics": [
+        "Agents",
+        "Reasoning",
+        "Multimodal",
+        "Fine-tuning",
+        "Coding",
+        "Robotics"
+      ],
+      "points": null
+    },
+    {
+      "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+      "url": "https://arxiv.org/abs/2612.41495",
+      "source": "arXiv cs.CL",
       "topics": [
         "LLMs",
-        "Agents"
+        "Agents",
+        "Evals",
+        "Open models",
+        "Efficiency"
       ],
       "points": null
     }

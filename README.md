@@ -4,21 +4,22 @@
 <img src="assets/banner.svg" alt="AI-TrendTracker: what the AI field published and discussed, every day" width="100%">
 
 <a href="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml"><img alt="Daily digest" src="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml/badge.svg"></a>
-<img alt="updated: 2026-12-28" src="https://img.shields.io/badge/updated-2026--12--28-257de0?style=flat-square">
-<img alt="items tracked: 576" src="https://img.shields.io/badge/items%20tracked-576-00b894?style=flat-square">
-<img alt="days running: 18" src="https://img.shields.io/badge/days%20running-18-f47230?style=flat-square">
+<img alt="updated: 2026-12-29" src="https://img.shields.io/badge/updated-2026--12--29-257de0?style=flat-square">
+<img alt="items tracked: 611" src="https://img.shields.io/badge/items%20tracked-611-00b894?style=flat-square">
+<img alt="days running: 19" src="https://img.shields.io/badge/days%20running-19-f47230?style=flat-square">
 <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-6a4ce2?style=flat-square&logo=python">
 
 </div>
 
 ## Today in AI
 
-<sub>2026-12-28 · 8 new items · [read the full digest](digests/2026/12/2026-12-28.md)</sub>
+<sub>2026-12-29 · 35 new items · [read the full digest](digests/2026/12/2026-12-29.md)</sub>
 
-> **LLMs, Efficiency and Agents led today's coverage.**
+> **LLMs, Agents and Evals led today's coverage.**
 >
-> - Hacker News: Anthropic engineer confirms putting a trojan in Claude Desktop
-> - GitHub Trending: microsoft/agent-lightning
+> - Hacker News: Time to DeClaude
+> - arXiv cs.AI: MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents
+> - arXiv cs.CL: AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement
 
 <sub>Keyword summary · add a `GEMINI_API_KEY` secret for AI-written takeaways.</sub>
 
@@ -26,10 +27,11 @@
 
 | # | Item | Source | Topics |
 |:-:|---|---|---|
-| 1 | [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) | Hacker News · 1572 pts | `LLMs` |
-| 2 | [Anthropic engineer: "Claude should be allowed to kill in some circumstances"](https://twitter.com/nicodalporto/status/2137242152950452287) | Hacker News · 450 pts | `LLMs` |
-| 3 | [microsoft/agent-lightning](https://github.com/microsoft/agent-lightning) | GitHub Trending | `Agents` `Reasoning` `Coding` |
-| 4 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | GitHub Trending | `LLMs` `Agents` |
+| 1 | [Time to DeClaude](https://de-claude.net/) | Hacker News · 1754 pts | `LLMs` |
+| 2 | [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check) | Hacker News · 972 pts | `LLMs` |
+| 3 | [MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents](https://arxiv.org/abs/2612.43021) | arXiv cs.AI | `Agents` `Reasoning` `Multimodal` |
+| 4 | [GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents](https://arxiv.org/abs/2612.44628) | arXiv cs.AI | `Agents` `Reasoning` `Multimodal` |
+| 5 | [AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement](https://arxiv.org/abs/2612.41495) | arXiv cs.CL | `LLMs` `Agents` `Evals` |
 
 ## Trends
 
@@ -49,9 +51,9 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Agents | 50% | +7.0 pts |
-| LLMs | 64% | +6.0 pts |
-| Safety | 18% | +4.3 pts |
+| Reasoning | 37% | +11.5 pts |
+| Agents | 52% | +11.0 pts |
+| Efficiency | 32% | +8.9 pts |
 
 </td><td valign="top">
 
@@ -59,52 +61,52 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Open models | 20% | -5.3 pts |
-| Robotics | 6% | -5.1 pts |
-| Coding | 12% | -5.1 pts |
+| Robotics | 7% | -3.1 pts |
+| Coding | 13% | -2.2 pts |
+| Open models | 25% | -0.9 pts |
 
 </td></tr></table>
 
 <details>
 <summary>Chart data: topic share, last 7 days</summary>
 
-| Topic | Share of 167 items |
+| Topic | Share of 177 items |
 |---|---:|
 | LLMs | 64% |
-| Agents | 50% |
-| Reasoning | 30% |
-| Efficiency | 27% |
-| Evals | 25% |
-| Fine-tuning | 21% |
-| Open models | 20% |
-| Safety | 18% |
-| Multimodal | 17% |
-| Coding | 12% |
-| Robotics | 6% |
-| RAG | 4% |
+| Agents | 52% |
+| Reasoning | 37% |
+| Efficiency | 32% |
+| Evals | 32% |
+| Fine-tuning | 28% |
+| Open models | 25% |
+| Multimodal | 23% |
+| Safety | 20% |
+| Coding | 13% |
+| Robotics | 7% |
+| RAG | 5% |
 
 </details>
 
 ## Most mentioned this week
 
-**Anthropic** `28` · **OpenAI** `26` · **Google** `12` · **Microsoft** `6` · **DeepSeek** `5` · **NVIDIA** `4` · **xAI** `3` · **Mistral** `3` · **Qwen** `2` · **Meta** `2` · **Hugging Face** `2`
+**OpenAI** `23` · **Anthropic** `22` · **Google** `12` · **DeepSeek** `7` · **Qwen** `3` · **Meta** `3` · **Mistral** `3` · **NVIDIA** `3` · **Microsoft** `3` · **xAI** `2` · **Hugging Face** `2`
 
 ## Archive
 
 **Latest weekly roll-up:** [2026-W52](weekly/2026-W52.md)
 
+- [2026-12-29](digests/2026/12/2026-12-29.md)
 - [2026-12-28](digests/2026/12/2026-12-28.md)
 - [2026-12-27](digests/2026/12/2026-12-27.md)
 - [2026-12-26](digests/2026/12/2026-12-26.md)
 - [2026-12-25](digests/2026/12/2026-12-25.md)
 - [2026-12-24](digests/2026/12/2026-12-24.md)
 - [2026-12-23](digests/2026/12/2026-12-23.md)
-- [2026-12-22](digests/2026/12/2026-12-22.md)
 
 <details>
 <summary>All digests by month</summary>
 
-- [December 2026](digests/2026/12) · 18 digests
+- [December 2026](digests/2026/12) · 19 digests
 
 Weekly roll-ups: [2026-W52](weekly/2026-W52.md) · [2026-W51](weekly/2026-W51.md) · [2026-W50](weekly/2026-W50.md)
 
