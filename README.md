@@ -4,22 +4,22 @@
 <img src="assets/banner.svg" alt="AI-TrendTracker: what the AI field published and discussed, every day" width="100%">
 
 <a href="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml"><img alt="Daily digest" src="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml/badge.svg"></a>
-<img alt="updated: 2026-12-29" src="https://img.shields.io/badge/updated-2026--12--29-257de0?style=flat-square">
-<img alt="items tracked: 611" src="https://img.shields.io/badge/items%20tracked-611-00b894?style=flat-square">
-<img alt="days running: 19" src="https://img.shields.io/badge/days%20running-19-f47230?style=flat-square">
+<img alt="updated: 2026-12-30" src="https://img.shields.io/badge/updated-2026--12--30-257de0?style=flat-square">
+<img alt="items tracked: 647" src="https://img.shields.io/badge/items%20tracked-647-00b894?style=flat-square">
+<img alt="days running: 20" src="https://img.shields.io/badge/days%20running-20-f47230?style=flat-square">
 <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-6a4ce2?style=flat-square&logo=python">
 
 </div>
 
 ## Today in AI
 
-<sub>2026-12-29 · 35 new items · [read the full digest](digests/2026/12/2026-12-29.md)</sub>
+<sub>2026-12-30 · 36 new items · [read the full digest](digests/2026/12/2026-12-30.md)</sub>
 
 > **LLMs, Agents and Evals led today's coverage.**
 >
-> - Hacker News: Time to DeClaude
-> - arXiv cs.AI: MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents
-> - arXiv cs.CL: AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement
+> - Hacker News: Claude Opus 5.6 silently sabotaged project over its own ethical judgments
+> - arXiv cs.AI: REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash
+> - arXiv cs.CL: Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong
 
 <sub>Keyword summary · add a `GEMINI_API_KEY` secret for AI-written takeaways.</sub>
 
@@ -27,11 +27,11 @@
 
 | # | Item | Source | Topics |
 |:-:|---|---|---|
-| 1 | [Time to DeClaude](https://de-claude.net/) | Hacker News · 1754 pts | `LLMs` |
-| 2 | [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check) | Hacker News · 972 pts | `LLMs` |
-| 3 | [MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents](https://arxiv.org/abs/2612.43021) | arXiv cs.AI | `Agents` `Reasoning` `Multimodal` |
-| 4 | [GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents](https://arxiv.org/abs/2612.44628) | arXiv cs.AI | `Agents` `Reasoning` `Multimodal` |
-| 5 | [AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement](https://arxiv.org/abs/2612.41495) | arXiv cs.CL | `LLMs` `Agents` `Evals` |
+| 1 | [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) | Hacker News · 529 pts | `LLMs` |
+| 2 | [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin) | Hacker News · 533 pts | `Open models` |
+| 3 | [REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash](https://arxiv.org/abs/2612.46785) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
+| 4 | [Learning Perception to Action Rules through Reinforcement Learning for Theory-of-Mind Reasoning](https://arxiv.org/abs/2610.19796) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
+| 5 | [Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong](https://arxiv.org/abs/2612.45641) | arXiv cs.CL | `LLMs` `Agents` `Evals` |
 
 ## Trends
 
@@ -51,9 +51,9 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Reasoning | 37% | +11.5 pts |
-| Agents | 52% | +11.0 pts |
-| Efficiency | 32% | +8.9 pts |
+| Evals | 38% | +17.2 pts |
+| Multimodal | 27% | +13.1 pts |
+| Fine-tuning | 28% | +8.1 pts |
 
 </td><td valign="top">
 
@@ -61,52 +61,51 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Robotics | 7% | -3.1 pts |
-| Coding | 13% | -2.2 pts |
-| Open models | 25% | -0.9 pts |
+| Coding | 13% | -2.0 pts |
+| Open models | 24% | -1.7 pts |
 
 </td></tr></table>
 
 <details>
 <summary>Chart data: topic share, last 7 days</summary>
 
-| Topic | Share of 177 items |
+| Topic | Share of 169 items |
 |---|---:|
 | LLMs | 64% |
-| Agents | 52% |
-| Reasoning | 37% |
-| Efficiency | 32% |
-| Evals | 32% |
+| Agents | 51% |
+| Evals | 38% |
+| Reasoning | 36% |
+| Efficiency | 31% |
 | Fine-tuning | 28% |
-| Open models | 25% |
-| Multimodal | 23% |
+| Multimodal | 27% |
+| Open models | 24% |
 | Safety | 20% |
 | Coding | 13% |
-| Robotics | 7% |
+| Robotics | 9% |
 | RAG | 5% |
 
 </details>
 
 ## Most mentioned this week
 
-**OpenAI** `23` · **Anthropic** `22` · **Google** `12` · **DeepSeek** `7` · **Qwen** `3` · **Meta** `3` · **Mistral** `3` · **NVIDIA** `3` · **Microsoft** `3` · **xAI** `2` · **Hugging Face** `2`
+**Anthropic** `21` · **OpenAI** `20` · **Google** `12` · **DeepSeek** `7` · **Microsoft** `3` · **NVIDIA** `3` · **Meta** `2` · **xAI** `2` · **Qwen** `2` · **Hugging Face** `1` · **Mistral** `1`
 
 ## Archive
 
 **Latest weekly roll-up:** [2026-W52](weekly/2026-W52.md)
 
+- [2026-12-30](digests/2026/12/2026-12-30.md)
 - [2026-12-29](digests/2026/12/2026-12-29.md)
 - [2026-12-28](digests/2026/12/2026-12-28.md)
 - [2026-12-27](digests/2026/12/2026-12-27.md)
 - [2026-12-26](digests/2026/12/2026-12-26.md)
 - [2026-12-25](digests/2026/12/2026-12-25.md)
 - [2026-12-24](digests/2026/12/2026-12-24.md)
-- [2026-12-23](digests/2026/12/2026-12-23.md)
 
 <details>
 <summary>All digests by month</summary>
 
-- [December 2026](digests/2026/12) · 19 digests
+- [December 2026](digests/2026/12) · 20 digests
 
 Weekly roll-ups: [2026-W52](weekly/2026-W52.md) · [2026-W51](weekly/2026-W51.md) · [2026-W50](weekly/2026-W50.md)
 

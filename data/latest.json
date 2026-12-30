@@ -1,74 +1,72 @@
 {
-  "date": "2026-12-29",
-  "items": 35,
+  "date": "2026-12-30",
+  "items": 36,
   "summary": {
     "theme": "LLMs, Agents and Evals led today's coverage.",
     "takeaways": [
-      "Hacker News: Time to DeClaude",
-      "arXiv cs.AI: MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents",
-      "arXiv cs.CL: AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement"
+      "Hacker News: Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "arXiv cs.AI: REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
+      "arXiv cs.CL: Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong"
     ],
     "by": "keywords",
     "model": null
   },
   "top": [
     {
-      "title": "Time to DeClaude",
-      "url": "https://de-claude.net/",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "source": "Hacker News",
       "topics": [
         "LLMs"
       ],
-      "points": 1754
+      "points": 529
     },
     {
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
       "source": "Hacker News",
       "topics": [
-        "LLMs"
+        "Open models"
       ],
-      "points": 972
+      "points": 533
     },
     {
-      "title": "MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents",
-      "url": "https://arxiv.org/abs/2612.43021",
+      "title": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
+      "url": "https://arxiv.org/abs/2612.46785",
       "source": "arXiv cs.AI",
       "topics": [
+        "LLMs",
         "Agents",
+        "Evals",
         "Reasoning",
-        "Multimodal",
         "Open models",
-        "Coding",
-        "Efficiency",
-        "Robotics"
+        "Coding"
       ],
       "points": null
     },
     {
-      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
-      "url": "https://arxiv.org/abs/2612.44628",
+      "title": "Learning Perception to Action Rules through Reinforcement Learning for Theory-of-Mind Reasoning",
+      "url": "https://arxiv.org/abs/2610.19796",
       "source": "arXiv cs.AI",
       "topics": [
+        "LLMs",
         "Agents",
+        "Evals",
         "Reasoning",
-        "Multimodal",
         "Fine-tuning",
-        "Coding",
-        "Robotics"
+        "Efficiency"
       ],
       "points": null
     },
     {
-      "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
-      "url": "https://arxiv.org/abs/2612.41495",
+      "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
+      "url": "https://arxiv.org/abs/2612.45641",
       "source": "arXiv cs.CL",
       "topics": [
         "LLMs",
         "Agents",
         "Evals",
-        "Open models",
-        "Efficiency"
+        "Open models"
       ],
       "points": null
     }
