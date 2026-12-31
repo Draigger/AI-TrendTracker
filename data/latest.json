@@ -1,72 +1,76 @@
 {
-  "date": "2026-12-30",
-  "items": 36,
+  "date": "2026-12-31",
+  "items": 32,
   "summary": {
-    "theme": "LLMs, Agents and Evals led today's coverage.",
+    "theme": "LLMs, Agents and Multimodal led today's coverage.",
     "takeaways": [
-      "Hacker News: Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "arXiv cs.AI: REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
-      "arXiv cs.CL: Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong"
+      "arXiv cs.AI: MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark",
+      "arXiv cs.CL: Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings",
+      "arXiv cs.LG: Decoding Trajectory Forgetting: Continual Reinforcement Learning for Diffusion Large Language Models via Trajectory Alignment"
     ],
     "by": "keywords",
     "model": null
   },
   "top": [
     {
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "source": "Hacker News",
-      "topics": [
-        "LLMs"
-      ],
-      "points": 529
-    },
-    {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "url": "https://github.com/simeronAI/marlin",
-      "source": "Hacker News",
-      "topics": [
-        "Open models"
-      ],
-      "points": 533
-    },
-    {
-      "title": "REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash",
-      "url": "https://arxiv.org/abs/2612.46785",
+      "title": "MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark",
+      "url": "https://arxiv.org/abs/2612.48363",
       "source": "arXiv cs.AI",
       "topics": [
         "LLMs",
         "Agents",
         "Evals",
         "Reasoning",
-        "Open models",
-        "Coding"
+        "Safety"
       ],
       "points": null
     },
     {
-      "title": "Learning Perception to Action Rules through Reinforcement Learning for Theory-of-Mind Reasoning",
-      "url": "https://arxiv.org/abs/2610.19796",
+      "title": "VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies",
+      "url": "https://arxiv.org/abs/2612.48206",
       "source": "arXiv cs.AI",
       "topics": [
         "LLMs",
-        "Agents",
         "Evals",
         "Reasoning",
-        "Fine-tuning",
-        "Efficiency"
+        "Multimodal",
+        "Robotics"
       ],
       "points": null
     },
     {
-      "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong",
-      "url": "https://arxiv.org/abs/2612.45641",
+      "title": "Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings",
+      "url": "https://arxiv.org/abs/2612.47643",
       "source": "arXiv cs.CL",
       "topics": [
         "LLMs",
-        "Agents",
+        "RAG",
         "Evals",
-        "Open models"
+        "Safety"
+      ],
+      "points": null
+    },
+    {
+      "title": "Benchmarking and Improving GraphRAG Methods Under Polysemous Scenarios",
+      "url": "https://arxiv.org/abs/2612.48147",
+      "source": "arXiv cs.CL",
+      "topics": [
+        "LLMs",
+        "RAG",
+        "Evals",
+        "Reasoning"
+      ],
+      "points": null
+    },
+    {
+      "title": "Decoding Trajectory Forgetting: Continual Reinforcement Learning for Diffusion Large Language Models via Trajectory Alignment",
+      "url": "https://arxiv.org/abs/2612.47884",
+      "source": "arXiv cs.LG",
+      "topics": [
+        "LLMs",
+        "Multimodal",
+        "Fine-tuning",
+        "Safety"
       ],
       "points": null
     }

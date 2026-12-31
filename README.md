@@ -4,22 +4,22 @@
 <img src="assets/banner.svg" alt="AI-TrendTracker: what the AI field published and discussed, every day" width="100%">
 
 <a href="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml"><img alt="Daily digest" src="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml/badge.svg"></a>
-<img alt="updated: 2026-12-30" src="https://img.shields.io/badge/updated-2026--12--30-257de0?style=flat-square">
-<img alt="items tracked: 647" src="https://img.shields.io/badge/items%20tracked-647-00b894?style=flat-square">
-<img alt="days running: 20" src="https://img.shields.io/badge/days%20running-20-f47230?style=flat-square">
+<img alt="updated: 2026-12-31" src="https://img.shields.io/badge/updated-2026--12--31-257de0?style=flat-square">
+<img alt="items tracked: 679" src="https://img.shields.io/badge/items%20tracked-679-00b894?style=flat-square">
+<img alt="days running: 21" src="https://img.shields.io/badge/days%20running-21-f47230?style=flat-square">
 <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-6a4ce2?style=flat-square&logo=python">
 
 </div>
 
 ## Today in AI
 
-<sub>2026-12-30 · 36 new items · [read the full digest](digests/2026/12/2026-12-30.md)</sub>
+<sub>2026-12-31 · 32 new items · [read the full digest](digests/2026/12/2026-12-31.md)</sub>
 
-> **LLMs, Agents and Evals led today's coverage.**
+> **LLMs, Agents and Multimodal led today's coverage.**
 >
-> - Hacker News: Claude Opus 5.6 silently sabotaged project over its own ethical judgments
-> - arXiv cs.AI: REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash
-> - arXiv cs.CL: Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong
+> - arXiv cs.AI: MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark
+> - arXiv cs.CL: Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings
+> - arXiv cs.LG: Decoding Trajectory Forgetting: Continual Reinforcement Learning for Diffusion Large Language Models via Trajectory Alignment
 
 <sub>Keyword summary · add a `GEMINI_API_KEY` secret for AI-written takeaways.</sub>
 
@@ -27,11 +27,11 @@
 
 | # | Item | Source | Topics |
 |:-:|---|---|---|
-| 1 | [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) | Hacker News · 529 pts | `LLMs` |
-| 2 | [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin) | Hacker News · 533 pts | `Open models` |
-| 3 | [REDKNOT-MLA: Cross-Prefix Deep-State Reuse for Multi-Agent Systems on DeepSeek-V4.1-Flash](https://arxiv.org/abs/2612.46785) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
-| 4 | [Learning Perception to Action Rules through Reinforcement Learning for Theory-of-Mind Reasoning](https://arxiv.org/abs/2610.19796) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
-| 5 | [Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong](https://arxiv.org/abs/2612.45641) | arXiv cs.CL | `LLMs` `Agents` `Evals` |
+| 1 | [MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark](https://arxiv.org/abs/2612.48363) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
+| 2 | [VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies](https://arxiv.org/abs/2612.48206) | arXiv cs.AI | `LLMs` `Evals` `Reasoning` |
+| 3 | [Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings](https://arxiv.org/abs/2612.47643) | arXiv cs.CL | `LLMs` `RAG` `Evals` |
+| 4 | [Benchmarking and Improving GraphRAG Methods Under Polysemous Scenarios](https://arxiv.org/abs/2612.48147) | arXiv cs.CL | `LLMs` `RAG` `Evals` |
+| 5 | [Decoding Trajectory Forgetting: Continual Reinforcement Learning for Diffusion Large Language Models via Trajectory Alignment](https://arxiv.org/abs/2612.47884) | arXiv cs.LG | `LLMs` `Multimodal` `Fine-tuning` |
 
 ## Trends
 
@@ -51,9 +51,9 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Evals | 38% | +17.2 pts |
-| Multimodal | 27% | +13.1 pts |
-| Fine-tuning | 28% | +8.1 pts |
+| Multimodal | 31% | +15.8 pts |
+| Evals | 34% | +10.8 pts |
+| Fine-tuning | 28% | +7.8 pts |
 
 </td><td valign="top">
 
@@ -61,51 +61,51 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Coding | 13% | -2.0 pts |
-| Open models | 24% | -1.7 pts |
+| Open models | 24% | -2.1 pts |
+| Coding | 14% | -0.8 pts |
 
 </td></tr></table>
 
 <details>
 <summary>Chart data: topic share, last 7 days</summary>
 
-| Topic | Share of 169 items |
+| Topic | Share of 167 items |
 |---|---:|
-| LLMs | 64% |
-| Agents | 51% |
-| Evals | 38% |
-| Reasoning | 36% |
-| Efficiency | 31% |
+| LLMs | 66% |
+| Agents | 50% |
+| Evals | 34% |
+| Reasoning | 33% |
+| Multimodal | 31% |
+| Efficiency | 29% |
 | Fine-tuning | 28% |
-| Multimodal | 27% |
 | Open models | 24% |
-| Safety | 20% |
-| Coding | 13% |
-| Robotics | 9% |
-| RAG | 5% |
+| Safety | 19% |
+| Coding | 14% |
+| Robotics | 11% |
+| RAG | 7% |
 
 </details>
 
 ## Most mentioned this week
 
-**Anthropic** `21` · **OpenAI** `20` · **Google** `12` · **DeepSeek** `7` · **Microsoft** `3` · **NVIDIA** `3` · **Meta** `2` · **xAI** `2` · **Qwen** `2` · **Hugging Face** `1` · **Mistral** `1`
+**Anthropic** `21` · **OpenAI** `17` · **Google** `14` · **DeepSeek** `6` · **NVIDIA** `4` · **Meta** `3` · **Microsoft** `3` · **xAI** `2` · **Qwen** `2` · **Mistral** `1`
 
 ## Archive
 
 **Latest weekly roll-up:** [2026-W52](weekly/2026-W52.md)
 
+- [2026-12-31](digests/2026/12/2026-12-31.md)
 - [2026-12-30](digests/2026/12/2026-12-30.md)
 - [2026-12-29](digests/2026/12/2026-12-29.md)
 - [2026-12-28](digests/2026/12/2026-12-28.md)
 - [2026-12-27](digests/2026/12/2026-12-27.md)
 - [2026-12-26](digests/2026/12/2026-12-26.md)
 - [2026-12-25](digests/2026/12/2026-12-25.md)
-- [2026-12-24](digests/2026/12/2026-12-24.md)
 
 <details>
 <summary>All digests by month</summary>
 
-- [December 2026](digests/2026/12) · 20 digests
+- [December 2026](digests/2026/12) · 21 digests
 
 Weekly roll-ups: [2026-W52](weekly/2026-W52.md) · [2026-W51](weekly/2026-W51.md) · [2026-W50](weekly/2026-W50.md)
 
