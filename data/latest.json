@@ -1,76 +1,73 @@
 {
-  "date": "2026-12-31",
-  "items": 32,
+  "date": "2027-01-01",
+  "items": 37,
   "summary": {
-    "theme": "LLMs, Agents and Multimodal led today's coverage.",
+    "theme": "LLMs, Agents and Evals led today's coverage.",
     "takeaways": [
-      "arXiv cs.AI: MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark",
-      "arXiv cs.CL: Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings",
-      "arXiv cs.LG: Decoding Trajectory Forgetting: Continual Reinforcement Learning for Diffusion Large Language Models via Trajectory Alignment"
+      "Hacker News: Tell HN: Opus 5.5 is aggressively checking licenses",
+      "GitHub Trending: headroomlabs-ai/headroom",
+      "arXiv cs.AI: KnowledgeClaw: Towards Agentic Knowledge Engineering via Omnimodal Hypergraphs"
     ],
     "by": "keywords",
     "model": null
   },
   "top": [
     {
-      "title": "MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark",
-      "url": "https://arxiv.org/abs/2612.48363",
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "source": "Hacker News",
+      "topics": [
+        "LLMs",
+        "Agents"
+      ],
+      "points": 650
+    },
+    {
+      "title": "Ask HN: Good alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "source": "Hacker News",
+      "topics": [
+        "LLMs",
+        "Safety"
+      ],
+      "points": 381
+    },
+    {
+      "title": "headroomlabs-ai/headroom",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "source": "GitHub Trending",
+      "topics": [
+        "LLMs",
+        "Agents",
+        "RAG",
+        "Coding"
+      ],
+      "points": null
+    },
+    {
+      "title": "KnowledgeClaw: Towards Agentic Knowledge Engineering via Omnimodal Hypergraphs",
+      "url": "https://arxiv.org/abs/2611.24294",
+      "source": "arXiv cs.AI",
+      "topics": [
+        "LLMs",
+        "Agents",
+        "RAG",
+        "Evals",
+        "Reasoning",
+        "Multimodal"
+      ],
+      "points": null
+    },
+    {
+      "title": "FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control",
+      "url": "https://arxiv.org/abs/2612.49909",
       "source": "arXiv cs.AI",
       "topics": [
         "LLMs",
         "Agents",
         "Evals",
-        "Reasoning",
-        "Safety"
-      ],
-      "points": null
-    },
-    {
-      "title": "VisuoSelf: Embodied Self-Recognition via Visuomotor Contingencies",
-      "url": "https://arxiv.org/abs/2612.48206",
-      "source": "arXiv cs.AI",
-      "topics": [
-        "LLMs",
-        "Evals",
-        "Reasoning",
-        "Multimodal",
-        "Robotics"
-      ],
-      "points": null
-    },
-    {
-      "title": "Revisiting Cross-Lingual Alignment in the Era of Multilingual LLM Embeddings",
-      "url": "https://arxiv.org/abs/2612.47643",
-      "source": "arXiv cs.CL",
-      "topics": [
-        "LLMs",
-        "RAG",
-        "Evals",
-        "Safety"
-      ],
-      "points": null
-    },
-    {
-      "title": "Benchmarking and Improving GraphRAG Methods Under Polysemous Scenarios",
-      "url": "https://arxiv.org/abs/2612.48147",
-      "source": "arXiv cs.CL",
-      "topics": [
-        "LLMs",
-        "RAG",
-        "Evals",
-        "Reasoning"
-      ],
-      "points": null
-    },
-    {
-      "title": "Decoding Trajectory Forgetting: Continual Reinforcement Learning for Diffusion Large Language Models via Trajectory Alignment",
-      "url": "https://arxiv.org/abs/2612.47884",
-      "source": "arXiv cs.LG",
-      "topics": [
-        "LLMs",
-        "Multimodal",
         "Fine-tuning",
-        "Safety"
+        "Robotics"
       ],
       "points": null
     }
