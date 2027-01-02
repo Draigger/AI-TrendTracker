@@ -4,22 +4,22 @@
 <img src="assets/banner.svg" alt="AI-TrendTracker: what the AI field published and discussed, every day" width="100%">
 
 <a href="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml"><img alt="Daily digest" src="https://github.com/Draigger/AI-TrendTracker/actions/workflows/daily.yml/badge.svg"></a>
-<img alt="updated: 2027-01-01" src="https://img.shields.io/badge/updated-2027--01--01-257de0?style=flat-square">
-<img alt="items tracked: 716" src="https://img.shields.io/badge/items%20tracked-716-00b894?style=flat-square">
-<img alt="days running: 22" src="https://img.shields.io/badge/days%20running-22-f47230?style=flat-square">
+<img alt="updated: 2027-01-02" src="https://img.shields.io/badge/updated-2027--01--02-257de0?style=flat-square">
+<img alt="items tracked: 743" src="https://img.shields.io/badge/items%20tracked-743-00b894?style=flat-square">
+<img alt="days running: 23" src="https://img.shields.io/badge/days%20running-23-f47230?style=flat-square">
 <img alt="dependencies: none" src="https://img.shields.io/badge/dependencies-none-6a4ce2?style=flat-square&logo=python">
 
 </div>
 
 ## Today in AI
 
-<sub>2027-01-01 · 37 new items · [read the full digest](digests/2027/01/2027-01-01.md)</sub>
+<sub>2027-01-02 · 27 new items · [read the full digest](digests/2027/01/2027-01-02.md)</sub>
 
-> **LLMs, Agents and Evals led today's coverage.**
+> **Agents, LLMs and Evals led today's coverage.**
 >
-> - Hacker News: Tell HN: Opus 5.5 is aggressively checking licenses
-> - GitHub Trending: headroomlabs-ai/headroom
-> - arXiv cs.AI: KnowledgeClaw: Towards Agentic Knowledge Engineering via Omnimodal Hypergraphs
+> - Hacker News: Ask HN: What tools are you using to avoid AI lock in?
+> - arXiv cs.AI: Awakening Verbalizer Forensics: Training-Free Readout Alignment for AI-Generated Image Detection in MLLMs
+> - arXiv cs.LG: Procedo: Learning Process References from Passing Runs to Evaluate Computer-Use Agents
 
 <sub>Keyword summary · add a `GEMINI_API_KEY` secret for AI-written takeaways.</sub>
 
@@ -27,11 +27,11 @@
 
 | # | Item | Source | Topics |
 |:-:|---|---|---|
-| 1 | [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671) | Hacker News · 650 pts | `LLMs` `Agents` |
-| 2 | [Ask HN: Good alternatives to Claude?](https://news.ycombinator.com/item?id=51139409) | Hacker News · 381 pts | `LLMs` `Safety` |
-| 3 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | GitHub Trending | `LLMs` `Agents` `RAG` |
-| 4 | [KnowledgeClaw: Towards Agentic Knowledge Engineering via Omnimodal Hypergraphs](https://arxiv.org/abs/2611.24294) | arXiv cs.AI | `LLMs` `Agents` `RAG` |
-| 5 | [FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control](https://arxiv.org/abs/2612.49909) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
+| 1 | [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014) | Hacker News · 556 pts | `Agents` `Open models` `Coding` |
+| 2 | [Blood language: More sweat and tears than proper benchmarking](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1) | Hacker News · 225 pts | `Evals` `Coding` |
+| 3 | [Awakening Verbalizer Forensics: Training-Free Readout Alignment for AI-Generated Image Detection in MLLMs](https://arxiv.org/abs/2612.49913) | arXiv cs.AI | `LLMs` `Multimodal` `Fine-tuning` |
+| 4 | [PSG-Agent: Personalized Safety Guardrails for LLM-based Agents](https://arxiv.org/abs/2509.23614) | arXiv cs.AI | `LLMs` `Agents` `Evals` |
+| 5 | [Procedo: Learning Process References from Passing Runs to Evaluate Computer-Use Agents](https://arxiv.org/abs/2612.50281) | arXiv cs.LG | `LLMs` `Agents` `Evals` |
 
 ## Trends
 
@@ -51,9 +51,9 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Evals | 38% | +13.7 pts |
-| Multimodal | 27% | +8.4 pts |
-| LLMs | 67% | +8.3 pts |
+| Evals | 41% | +15.0 pts |
+| LLMs | 67% | +6.2 pts |
+| Multimodal | 25% | +5.8 pts |
 
 </td><td valign="top">
 
@@ -61,52 +61,52 @@
 
 | Topic | Share | Change |
 |---|---:|---:|
-| Safety | 18% | -0.4 pts |
+| Safety | 18% | -0.7 pts |
 | Reasoning | 30% | -0.4 pts |
-| Open models | 25% | -0.3 pts |
+| Open models | 24% | -0.3 pts |
 
 </td></tr></table>
 
 <details>
 <summary>Chart data: topic share, last 7 days</summary>
 
-| Topic | Share of 169 items |
+| Topic | Share of 184 items |
 |---|---:|
 | LLMs | 67% |
-| Agents | 52% |
-| Evals | 38% |
+| Agents | 54% |
+| Evals | 41% |
 | Reasoning | 30% |
-| Efficiency | 28% |
 | Fine-tuning | 28% |
-| Multimodal | 27% |
-| Open models | 25% |
+| Efficiency | 26% |
+| Multimodal | 25% |
+| Open models | 24% |
 | Safety | 18% |
 | Coding | 14% |
-| Robotics | 11% |
+| Robotics | 10% |
 | RAG | 9% |
 
 </details>
 
 ## Most mentioned this week
 
-**Anthropic** `21` · **OpenAI** `17` · **Google** `14` · **NVIDIA** `5` · **DeepSeek** `5` · **xAI** `3` · **Qwen** `3` · **Meta** `3` · **Microsoft** `2` · **Mistral** `1` · **Hugging Face** `1`
+**Anthropic** `21` · **OpenAI** `16` · **Google** `13` · **NVIDIA** `6` · **DeepSeek** `5` · **Qwen** `4` · **Meta** `4` · **Microsoft** `2` · **xAI** `2` · **Hugging Face** `2` · **Mistral** `1`
 
 ## Archive
 
 **Latest weekly roll-up:** [2026-W52](weekly/2026-W52.md)
 
+- [2027-01-02](digests/2027/01/2027-01-02.md)
 - [2027-01-01](digests/2027/01/2027-01-01.md)
 - [2026-12-31](digests/2026/12/2026-12-31.md)
 - [2026-12-30](digests/2026/12/2026-12-30.md)
 - [2026-12-29](digests/2026/12/2026-12-29.md)
 - [2026-12-28](digests/2026/12/2026-12-28.md)
 - [2026-12-27](digests/2026/12/2026-12-27.md)
-- [2026-12-26](digests/2026/12/2026-12-26.md)
 
 <details>
 <summary>All digests by month</summary>
 
-- [January 2027](digests/2027/01) · 1 digest
+- [January 2027](digests/2027/01) · 2 digests
 - [December 2026](digests/2026/12) · 21 digests
 
 Weekly roll-ups: [2026-W52](weekly/2026-W52.md) · [2026-W51](weekly/2026-W51.md) · [2026-W50](weekly/2026-W50.md)

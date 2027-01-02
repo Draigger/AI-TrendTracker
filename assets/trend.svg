@@ -21,22 +21,22 @@
 <text x="36.0" y="144.5" fill="#656d76" font-size="11" text-anchor="end" font-weight="normal">52%</text>
 <line x1="44" x2="720" y1="84.0" y2="84.0" stroke="#e7e7e7" stroke-width="1"/>
 <text x="36.0" y="88.0" fill="#656d76" font-size="11" text-anchor="end" font-weight="normal">70%</text>
-<text x="44.0" y="332.0" fill="#656d76" font-size="11" text-anchor="start" font-weight="normal">Dec 03</text>
-<text x="393.7" y="332.0" fill="#656d76" font-size="11" text-anchor="middle" font-weight="normal">Dec 18</text>
-<text x="720.0" y="332.0" fill="#656d76" font-size="11" text-anchor="end" font-weight="normal">Jan 01</text>
-<path d="M230.5,166.0 L253.8,179.6 L277.1,191.2 L300.4,184.5 L323.7,173.1 L347.0,162.6 L370.3,152.3 L393.7,143.4 L417.0,136.6 L440.3,126.4 L463.6,122.4 L486.9,119.4 L510.2,113.0 L533.5,121.8 L556.8,119.1 L580.1,114.3 L603.4,111.3 L626.8,103.1 L650.1,102.1 L673.4,101.8 L696.7,97.3 L720.0,92.2" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="720.0" cy="92.2" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
-<path d="M230.5,180.9 L253.8,167.2 L277.1,180.9 L300.4,182.7 L323.7,177.4 L347.0,176.0 L370.3,177.0 L393.7,178.1 L417.0,183.1 L440.3,178.5 L463.6,172.0 L486.9,177.8 L510.2,170.5 L533.5,161.6 L556.8,154.1 L580.1,151.8 L603.4,147.7 L626.8,149.5 L650.1,142.2 L673.4,145.7 L696.7,149.5 L720.0,141.9" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="720.0" cy="141.9" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
-<path d="M230.5,200.7 L253.8,226.2 L277.1,237.7 L300.4,228.8 L323.7,220.6 L347.0,216.2 L370.3,212.4 L393.7,219.7 L417.0,218.3 L440.3,216.3 L463.6,217.6 L486.9,233.1 L510.2,243.3 L533.5,236.6 L556.8,232.1 L580.1,226.8 L603.4,223.9 L626.8,230.7 L650.1,207.9 L673.4,187.7 L696.7,201.7 L720.0,187.7" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="720.0" cy="187.7" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
-<path d="M230.5,285.2 L253.8,288.3 L277.1,289.3 L300.4,282.3 L323.7,271.1 L347.0,268.6 L370.3,253.2 L393.7,238.3 L417.0,233.4 L440.3,231.9 L463.6,220.3 L486.9,228.5 L510.2,213.0 L533.5,219.7 L556.8,211.4 L580.1,210.5 L603.4,209.0 L626.8,213.3 L650.1,191.4 L673.4,195.4 L696.7,203.7 L720.0,212.6" fill="none" stroke="#f2a600" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="720.0" cy="212.6" r="4" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
-<path d="M230.5,250.4 L253.8,263.4 L277.1,268.7 L300.4,245.4 L323.7,242.3 L347.0,236.9 L370.3,237.1 L393.7,226.7 L417.0,223.3 L440.3,218.9 L463.6,228.6 L486.9,234.7 L510.2,234.2 L533.5,228.9 L556.8,233.7 L580.1,226.8 L603.4,228.9 L626.8,223.0 L650.1,206.0 L673.4,210.7 L696.7,215.3 L720.0,218.3" fill="none" stroke="#ee7fac" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="720.0" cy="218.3" r="4" fill="#ee7fac" stroke="#ffffff" stroke-width="2"/>
-<text x="730.0" y="96.2" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">LLMs 67%</text>
-<text x="730.0" y="145.9" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">Agents 52%</text>
-<text x="730.0" y="191.7" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">Evals 38%</text>
-<text x="730.0" y="216.6" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">Reasoning 30%</text>
-<text x="730.0" y="231.6" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">Efficiency 28%</text>
+<text x="44.0" y="332.0" fill="#656d76" font-size="11" text-anchor="start" font-weight="normal">Dec 04</text>
+<text x="393.7" y="332.0" fill="#656d76" font-size="11" text-anchor="middle" font-weight="normal">Dec 19</text>
+<text x="720.0" y="332.0" fill="#656d76" font-size="11" text-anchor="end" font-weight="normal">Jan 02</text>
+<path d="M207.2,166.0 L230.5,179.6 L253.8,191.2 L277.1,184.5 L300.4,173.1 L323.7,162.6 L347.0,152.3 L370.3,143.4 L393.7,136.6 L417.0,126.4 L440.3,122.4 L463.6,119.4 L486.9,113.0 L510.2,121.8 L533.5,119.1 L556.8,114.3 L580.1,111.3 L603.4,103.1 L626.8,102.1 L650.1,101.8 L673.4,97.3 L696.7,92.2 L720.0,94.2" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="720.0" cy="94.2" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<path d="M207.2,180.9 L230.5,167.2 L253.8,180.9 L277.1,182.7 L300.4,177.4 L323.7,176.0 L347.0,177.0 L370.3,178.1 L393.7,183.1 L417.0,178.5 L440.3,172.0 L463.6,177.8 L486.9,170.5 L510.2,161.6 L533.5,154.1 L556.8,151.8 L580.1,147.7 L603.4,149.5 L626.8,142.2 L650.1,145.7 L673.4,149.5 L696.7,141.9 L720.0,134.5" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="720.0" cy="134.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<path d="M207.2,200.7 L230.5,226.2 L253.8,237.7 L277.1,228.8 L300.4,220.6 L323.7,216.2 L347.0,212.4 L370.3,219.7 L393.7,218.3 L417.0,216.3 L440.3,217.6 L463.6,233.1 L486.9,243.3 L510.2,236.6 L533.5,232.1 L556.8,226.8 L580.1,223.9 L603.4,230.7 L626.8,207.9 L650.1,187.7 L673.4,201.7 L696.7,187.7 L720.0,178.4" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="720.0" cy="178.4" r="4" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<path d="M207.2,285.2 L230.5,288.3 L253.8,289.3 L277.1,282.3 L300.4,271.1 L323.7,268.6 L347.0,253.2 L370.3,238.3 L393.7,233.4 L417.0,231.9 L440.3,220.3 L463.6,228.5 L486.9,213.0 L510.2,219.7 L533.5,211.4 L556.8,210.5 L580.1,209.0 L603.4,213.3 L626.8,191.4 L650.1,195.4 L673.4,203.7 L696.7,212.6 L720.0,211.7" fill="none" stroke="#f2a600" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="720.0" cy="211.7" r="4" fill="#f2a600" stroke="#ffffff" stroke-width="2"/>
+<path d="M207.2,250.4 L230.5,263.4 L253.8,268.7 L277.1,245.4 L300.4,242.3 L323.7,236.9 L347.0,237.1 L370.3,226.7 L393.7,223.3 L417.0,218.9 L440.3,228.6 L463.6,234.7 L486.9,234.2 L510.2,228.9 L533.5,233.7 L556.8,226.8 L580.1,228.9 L603.4,223.0 L626.8,206.0 L650.1,210.7 L673.4,215.3 L696.7,218.3 L720.0,225.8" fill="none" stroke="#ee7fac" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="720.0" cy="225.8" r="4" fill="#ee7fac" stroke="#ffffff" stroke-width="2"/>
+<text x="730.0" y="98.2" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">LLMs 67%</text>
+<text x="730.0" y="138.5" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">Agents 54%</text>
+<text x="730.0" y="182.4" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">Evals 41%</text>
+<text x="730.0" y="215.7" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">Reasoning 30%</text>
+<text x="730.0" y="230.7" fill="#1f2328" font-size="12" text-anchor="start" font-weight="normal">Efficiency 26%</text>
 </svg>

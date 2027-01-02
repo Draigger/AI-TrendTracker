@@ -1,73 +1,70 @@
 {
-  "date": "2027-01-01",
-  "items": 37,
+  "date": "2027-01-02",
+  "items": 27,
   "summary": {
-    "theme": "LLMs, Agents and Evals led today's coverage.",
+    "theme": "Agents, LLMs and Evals led today's coverage.",
     "takeaways": [
-      "Hacker News: Tell HN: Opus 5.5 is aggressively checking licenses",
-      "GitHub Trending: headroomlabs-ai/headroom",
-      "arXiv cs.AI: KnowledgeClaw: Towards Agentic Knowledge Engineering via Omnimodal Hypergraphs"
+      "Hacker News: Ask HN: What tools are you using to avoid AI lock in?",
+      "arXiv cs.AI: Awakening Verbalizer Forensics: Training-Free Readout Alignment for AI-Generated Image Detection in MLLMs",
+      "arXiv cs.LG: Procedo: Learning Process References from Passing Runs to Evaluate Computer-Use Agents"
     ],
     "by": "keywords",
     "model": null
   },
   "top": [
     {
-      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "url": "https://news.ycombinator.com/item?id=51139671",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
       "source": "Hacker News",
       "topics": [
-        "LLMs",
-        "Agents"
-      ],
-      "points": 650
-    },
-    {
-      "title": "Ask HN: Good alternatives to Claude?",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "source": "Hacker News",
-      "topics": [
-        "LLMs",
-        "Safety"
-      ],
-      "points": 381
-    },
-    {
-      "title": "headroomlabs-ai/headroom",
-      "url": "https://github.com/headroomlabs-ai/headroom",
-      "source": "GitHub Trending",
-      "topics": [
-        "LLMs",
         "Agents",
-        "RAG",
+        "Open models",
         "Coding"
       ],
-      "points": null
+      "points": 556
     },
     {
-      "title": "KnowledgeClaw: Towards Agentic Knowledge Engineering via Omnimodal Hypergraphs",
-      "url": "https://arxiv.org/abs/2611.24294",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "source": "Hacker News",
+      "topics": [
+        "Evals",
+        "Coding"
+      ],
+      "points": 225
+    },
+    {
+      "title": "Awakening Verbalizer Forensics: Training-Free Readout Alignment for AI-Generated Image Detection in MLLMs",
+      "url": "https://arxiv.org/abs/2612.49913",
       "source": "arXiv cs.AI",
       "topics": [
         "LLMs",
-        "Agents",
-        "RAG",
-        "Evals",
-        "Reasoning",
-        "Multimodal"
+        "Multimodal",
+        "Fine-tuning",
+        "Safety"
       ],
       "points": null
     },
     {
-      "title": "FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control",
-      "url": "https://arxiv.org/abs/2612.49909",
+      "title": "PSG-Agent: Personalized Safety Guardrails for LLM-based Agents",
+      "url": "https://arxiv.org/abs/2509.23614",
       "source": "arXiv cs.AI",
       "topics": [
         "LLMs",
         "Agents",
         "Evals",
-        "Fine-tuning",
-        "Robotics"
+        "Safety"
+      ],
+      "points": null
+    },
+    {
+      "title": "Procedo: Learning Process References from Passing Runs to Evaluate Computer-Use Agents",
+      "url": "https://arxiv.org/abs/2612.50281",
+      "source": "arXiv cs.LG",
+      "topics": [
+        "LLMs",
+        "Agents",
+        "Evals"
       ],
       "points": null
     }
